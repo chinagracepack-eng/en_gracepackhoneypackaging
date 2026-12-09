@@ -3,17 +3,17 @@ import { ArrowRight } from "lucide-react";
 
 const overview:[string,string][]=[
  ['Designed for','Honey brands and contract packers that need a tall, straight-sided PET bottle with a narrow dispensing outlet and a practical wraparound label area.'],
- ['Functional focus','Two stock bodies in 250 ml and 180 ml, both based on a 42-400 neck route and supplied with a model-matched PP dispensing closure.'],
+ ['Functional focus','Two stock bodies in 250 ml and 180 ml. A71 uses a 41-400 PP and silicone dispensing closure; A72 follows its own model-specific closure route.'],
  ['Available customization','Cap color, nozzle and tip configuration, wrap-label dimensions, bottle decoration, assembled samples and export-carton planning.']
 ];
 
 const specifications:[string,string,string][]=[
- ['250 ml bottle · A71','Approx. 350 g honey; 23.1 g PET body; 8.8 g PP cap; 162 mm overall height; 135 mm body height; 54 mm diameter; 42 mm mouth reference; 42-400 neck route','Standard MOQ 72,000 pieces; 420 units per reference carton; 80.5 × 48.5 × 42.0 cm; 9.70 kg net / 10.90 kg gross. Confirm the outlet, protective tip and assembled closure before production.'],
+ ['250 ml bottle · A71','250 ml water capacity; 265 ml brimful capacity; 23 g PET body; 8.4 g PP cap; 161.8 mm overall height; 134 mm body height; 54 mm diameter; 41-400 neck route','MOQ 5,000 pieces; 420 bottles per reference carton; 80.5 × 48.5 × 42.0 cm; 9.70 kg net / 10.90 kg gross. Confirm honey net weight, silicone outlet, induction liner and assembled closure before production.'],
  ['180 ml bottle · A72','Approx. 210 g honey; 22.8 g PET body; 8.7 g PP cap; 142 mm overall height; 114 mm body height; 51 mm diameter; 42 mm mouth reference; 42-400 neck route','MOQ confirmed with the quotation; 300 units per reference carton; 54.5 × 46.0 × 36.5 cm; 9.45 kg net / 10.95 kg gross. Confirm the outlet, protective tip and assembled closure before production.'],
  ['Body and closure materials','Clear PET bottle with matched PP dispensing closure','Confirm resin, cap color, nozzle opening, protective tip, sealing component and the applicable food-contact documents for the selected assembly.'],
  ['Dispensing outlet','Narrow pointed-nozzle format shown in the product sample','Test the actual outlet with the intended honey temperature and serving quantity; outlet size is confirmed with the approved cap sample.'],
  ['Label area','Straight cylindrical wall suited to a wraparound or front-and-back label layout','Proof artwork at actual size, allow a controlled back seam and keep clear of the shoulder, base radius and cap application area.'],
- ['Reference honey fills','Approx. 350 g for A71 and 210 g for A72','Set the declared net weight with the actual honey, fill temperature and required headspace; water capacity does not establish the final honey weight.'],
+ ['Reference honey fills','Confirm A71 with a filled sample; approximately 210 g for A72','Set the declared net weight with the actual honey, fill temperature and required headspace; water capacity does not establish the final honey weight.'],
  ['Filling conditions','Cold or validated warm fill; these stock PET bottles are not specified here as hot-fill packs','Share fill temperature, filling-nozzle diameter, line speed and cutoff behavior so bottle handling and neck cleanliness can be checked.']
 ];
 
@@ -61,7 +61,7 @@ const related:[string,string,string,string,string][]=[
 ];
 
 export default function CylindricalNozzleBottleSeriesDetail(){return <div className="bear320-detail">
- <section className="bear320-section bear320-overview" id="overview"><div className="wrap"><p className="section-label">PRODUCT OVERVIEW</p><h2>Cylindrical Honey Nozzle Bottles: Sizes, Outlets & Custom Options</h2><p className="bear320-lead">Models A71 and A72 provide two straight-sided clear PET formats for approximately 350 g and 210 g honey fills. We begin with the target fill and serving style, then confirm the bottle height, matched PP dispensing closure, nozzle outlet, label layout and protective carton around an approved assembled sample.</p><div className="bear320-three-grid">{overview.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
+ <section className="bear320-section bear320-overview" id="overview"><div className="wrap"><p className="section-label">PRODUCT OVERVIEW</p><h2>Cylindrical Honey Nozzle Bottles: Sizes, Outlets & Custom Options</h2><p className="bear320-lead">Models A71 and A72 provide two straight-sided clear PET formats in 250 ml and 180 ml capacities. We begin with the target fill and serving style, then confirm the bottle height, matched dispensing closure, outlet, label layout and protective carton around an approved assembled sample. <Link href="/products/250ml-pet-honey-squeeze-bottle/" className="text-link">View the detailed A71 specification</Link>.</p><div className="bear320-three-grid">{overview.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
 
  <section className="bear320-section bear320-specifications" id="specifications"><div className="wrap"><p className="section-label">PRODUCT SPECIFICATIONS</p><h2>Cylindrical Honey Nozzle Bottle Specifications</h2><p className="bear320-lead">The two stock models have separate dimensions, component weights and carton configurations. A71 has a recorded standard MOQ; A72 quantity and final closure details are confirmed with the quotation rather than estimated here.</p><div className="bear320-table-wrap" role="region" aria-label="Cylindrical honey nozzle bottle specifications" tabIndex={0}><table><thead><tr><th>Specification</th><th>Available specification</th><th>Order confirmation</th></tr></thead><tbody>{specifications.map(([name,value,confirmation])=><tr key={name}><th scope="row">{name}</th><td>{value}</td><td>{confirmation}</td></tr>)}</tbody></table></div></div></section>
 

@@ -264,13 +264,69 @@
     "specNotes": "Catalog capacities are reference values. Each model is quoted and sampled separately; request its drawing and assembled closure before approval."
   },
   {
+    "slug": "250ml-pet-honey-squeeze-bottle",
+    "title": "250 ml Clear PET Honey Squeeze Bottle with Silicone Dispensing Cap",
+    "model": "A71",
+    "material": "PET",
+    "image": "/assets/honey-gallery/250ml-pet-honey-squeeze-bottle/full.webp",
+    "categories": ["plastic", "squeeze"],
+    "description": "Model A71 is a 250 ml clear PET honey squeeze bottle supplied with a matched PP dispensing cap and silicone outlet for controlled portions of honey and other high-viscosity products. Its straight cylindrical body provides a practical label area, while the 41-400 neck, foamed induction liner, cap colour, fill conditions and export packing are confirmed as one assembled specification.",
+    "volume": "250 ml",
+    "honeyWeight": "Confirm with filled sample",
+    "neck": "41-400",
+    "gallery": [],
+    "variants": [
+      {
+        "model": "A71",
+        "volume": "250 ml",
+        "honeyWeight": "Confirm with filled sample",
+        "neck": "41-400",
+        "closure": "PP cap with silicone dispensing outlet",
+        "image": "/assets/honey-gallery/250ml-pet-honey-squeeze-bottle/full.webp",
+        "imageKind": "Dimensioned product image; confirm the approved bottle and cap with a physical sample",
+        "specId": "A71"
+      }
+    ],
+    "closure": "PP cap with silicone dispensing outlet",
+    "imageKind": "Dimensioned product image; confirm the approved bottle and cap with a physical sample",
+    "specNotes": "Water capacity and brimful capacity are volume references. Confirm the saleable honey net weight, headspace, dispensing performance and label fit with the intended product and approved assembled sample."
+  },
+  {
+    "slug": "360ml-pet-honey-squeeze-bottle-tamper-evident-cap",
+    "title": "360 mL Clear PET Honey Squeeze Bottle with Tamper-Evident Cap",
+    "model": "F-001",
+    "material": "PET",
+    "image": "/assets/honey-gallery/360ml-pet-honey-squeeze-bottle-tamper-evident-cap/full.webp",
+    "categories": ["plastic", "squeeze"],
+    "description": "Model F-001 is a clear 360 mL PET honey squeeze bottle supplied with a matched 37 mm double-wall tamper-evident PP cap and foamed induction liner. Its straight 58 mm body provides a generous wraparound label area, while the 38-410 neck, cap fit, seal, fill conditions and export packing are confirmed as one assembled specification.",
+    "volume": "360 mL",
+    "honeyWeight": "Approx. 500 g reference fill",
+    "neck": "38-410",
+    "gallery": [],
+    "variants": [
+      {
+        "model": "F-001",
+        "volume": "360 mL",
+        "honeyWeight": "Approx. 500 g reference fill",
+        "neck": "38-410",
+        "closure": "37 mm double-wall tamper-evident PP cap",
+        "image": "/assets/honey-gallery/360ml-pet-honey-squeeze-bottle-tamper-evident-cap/full.webp",
+        "imageKind": "Dimensioned product image; confirm the approved bottle, cap and liner with a physical sample",
+        "specId": "F-001"
+      }
+    ],
+    "closure": "37 mm double-wall tamper-evident PP cap",
+    "imageKind": "Dimensioned product image; confirm the approved bottle, cap and liner with a physical sample",
+    "specNotes": "Water and brimful capacities are volume references. Confirm the saleable honey net weight, headspace, seal, dispensing performance and label fit with the intended honey and approved assembled sample."
+  },
+  {
     "slug": "cylindrical-honey-nozzle-bottles",
     "title": "Cylindrical Honey Nozzle Bottles",
     "model": "A71 / A72",
     "material": "PET",
     "image": "catalog-a71-0",
     "categories": ["plastic", "squeeze"],
-    "description": "Models A71 and A72 are straight-sided clear PET honey bottles in 250 and 180 ml capacities, with approximate reference honey fills of 350 and 210 g. Both use a 42-400 neck route and are sampled with a matched PP dispensing closure, nozzle outlet, wrap-label dimensions and protective carton specification before production.",
+    "description": "Models A71 and A72 are straight-sided clear PET honey bottles in 250 and 180 ml capacities. A71 is available with a 41-400 PP and silicone dispensing closure; A72 follows its own model-specific closure route. Each assembly is sampled to confirm the outlet, label dimensions, fill performance and protective carton specification before production.",
     "volume": "250 ml / 180 ml",
     "honeyWeight": "350 g / 210 g",
     "neck": "See model specifications",
@@ -279,9 +335,9 @@
       {
         "model": "A71",
         "volume": "250 ml",
-        "honeyWeight": "350 g",
-        "neck": "42-400",
-        "closure": "PP cap",
+        "honeyWeight": "Confirm with filled sample",
+        "neck": "41-400",
+        "closure": "PP cap with silicone dispensing outlet",
         "image": "catalog-a71-0",
         "imageKind": "Product image; confirm the selected product with a physical sample",
         "specId": "0"

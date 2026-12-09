@@ -45,6 +45,8 @@ import InvertedHoneyBottleValveCapsDetail from "../../components/InvertedHoneyBo
 import PlasticScrewCapsHoneyJarsDetail from "../../components/PlasticScrewCapsHoneyJarsDetail";
 import MetalTwistOffHoneyJarLidsDetail from "../../components/MetalTwistOffHoneyJarLidsDetail";
 import AluminumScrewCapsHoneyJarsDetail from "../../components/AluminumScrewCapsHoneyJarsDetail";
+import PetHoneySqueezeBottle250Detail from "../../components/PetHoneySqueezeBottle250Detail";
+import PetHoneySqueezeBottle360Detail from "../../components/PetHoneySqueezeBottle360Detail";
 export const dynamicParams = false;
 export function generateStaticParams() {
   return products.map((p) => ({ slug: p.slug }));
@@ -52,6 +54,11 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { slug: string } }) {
   const p = products.find((p) => p.slug === params.slug);
   if (!p) return {};
+  const title = p.slug === "360ml-pet-honey-squeeze-bottle-tamper-evident-cap"
+    ? "360 mL PET Honey Squeeze Bottle with Tamper-Evident Cap"
+    : p.slug === "250ml-pet-honey-squeeze-bottle"
+    ? "250 mL PET Honey Squeeze Bottle with Silicone Cap"
+    : p.title;
   const description =
     p.slug === "aluminum-screw-caps-for-honey-jars"
       ? "Review lightweight aluminum screw caps for threaded PET honey jars, including complete finish matching, liner selection, torque, dent and surface-protection checks."
@@ -69,6 +76,10 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
       ? "Compare G-20 and G-21 oval PET honey bottles in 350 ml and 360 ml sizes for approximately 480 g and 500 g fills, with reviewed dimensions, PP cap routes and carton data."
       : p.slug === "honey-bottle-360ml"
       ? "Review the A54 360 ml clear PET honey bottle for approximately 500 g honey packs, including verified dimensions, PP closure matching, label planning and production checks."
+      : p.slug === "250ml-pet-honey-squeeze-bottle"
+      ? "Wholesale 250 ml clear PET honey squeeze bottle with a matched silicone dispensing cap, 41-400 neck, induction liner, custom decoration and export packing."
+      : p.slug === "360ml-pet-honey-squeeze-bottle-tamper-evident-cap"
+      ? "Wholesale 360 mL clear PET honey squeeze bottle with a 38-410 neck, 37 mm double-wall tamper-evident cap, induction liner, custom decoration and export packing."
       : p.slug === "mini-glass-honey-jar-shapes"
       ? "Compare three mini glass honey jar models in 80 and 100 ml sizes for approximately 110 g and 140 g fills, with verified dimensions, matched tin-lid routes and packing data."
       : p.slug === "round-pet-honey-jars"
@@ -106,7 +117,7 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
                               : p.slug === "small-wide-mouth-honey-jars"
                                 ? "Compare seven small wide-mouth PET honey jar models in 180–200 ml sizes, with 250–280 g reference fills, matched PP or PE caps and carton packing data."
                                 : `${p.description} Request samples and a wholesale quote.`;
-  return meta(p.title, description, `/products/${p.slug}/`, p.image);
+  return meta(title, description, `/products/${p.slug}/`, p.image);
 }
 export default function ProductPage({ params }: { params: { slug: string } }) {
   const p = products.find((p) => p.slug === params.slug);
@@ -119,6 +130,8 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
     isRoundPetJarSeries = p.slug === "round-pet-honey-jars",
     isMiniGlassJarShapes = p.slug === "mini-glass-honey-jar-shapes",
     isPetHoneyBottle360 = p.slug === "honey-bottle-360ml",
+    isPetHoneySqueezeBottle250 = p.slug === "250ml-pet-honey-squeeze-bottle",
+    isPetHoneySqueezeBottle360 = p.slug === "360ml-pet-honey-squeeze-bottle-tamper-evident-cap",
     isOvalPetBottleSeries = p.slug === "oval-honey-bottles",
     isFlipTopCapSeries = p.slug === "flip-top-honey-bottle-caps",
     isPointedNozzleCapSeries = p.slug === "pointed-nozzle-honey-caps",
@@ -150,6 +163,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
     isHandledJarSeries = p.slug === "honey-jars-with-handles",
     isSquarePetJarSeries = p.slug === "square-pet-honey-jars",
     isSmallWideMouthJarSeries = p.slug === "small-wide-mouth-honey-jars",
+    isLatestProductTemplate = isPetHoneySqueezeBottle250 || isPetHoneySqueezeBottle360,
     isEnhancedProduct =
       isAluminumScrewCapSeries ||
       isMetalTwistOffLidSeries ||
@@ -159,6 +173,8 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
       isFlipTopCapSeries ||
       isOvalPetBottleSeries ||
       isPetHoneyBottle360 ||
+      isPetHoneySqueezeBottle250 ||
+      isPetHoneySqueezeBottle360 ||
       isMiniGlassJarShapes ||
       isRoundPetJarSeries ||
       isAluminiumCapPetJarSeries ||
@@ -252,6 +268,10 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
       ? "Two clear oval PET formats for approximately 480 g and 500 g honey fills"
     : isPetHoneyBottle360
       ? "Clear upright packaging for approximately 500 g honey fills"
+    : isPetHoneySqueezeBottle250
+      ? "Matched 250 ml bottle and silicone outlet for controlled honey dispensing"
+    : isPetHoneySqueezeBottle360
+      ? "F-001 upright bottle with a 38-410 neck and double-wall tamper-evident cap"
     : isMiniGlassJarShapes
     ? "Three compact glass jar formats for approximately 110 g and 140 g honey fills"
     : isRoundPetJarSeries
@@ -377,6 +397,24 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
         "38 mm mouth reference",
         "Matched PP cap route",
       ]
+    : isPetHoneySqueezeBottle250
+      ? [
+          "Model A71",
+          "Clear PET",
+          "250 ml water capacity",
+          "41-400 neck finish",
+          "PP cap with silicone outlet",
+          "MOQ 5,000 pieces",
+        ]
+    : isPetHoneySqueezeBottle360
+      ? [
+          "Model F-001",
+          "Clear PET",
+          "360 mL water capacity",
+          "38-410 neck finish",
+          "37 mm tamper-evident PP cap",
+          "MOQ 5,000 pieces",
+        ]
     : isMiniGlassJarShapes
     ? ["3 stock models", "Food-contact glass", "80 / 100 ml", "Approx. 110 / 140 g honey", "45 / 51 mm mouth references", "Model-matched tin lids"]
     : isRoundPetJarSeries
@@ -605,20 +643,33 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
                                               ];
   return (
     <>
-      <div className="wrap">
-        <Breadcrumbs
-          items={[
-            { name: "Products", url: "/products/" },
-            { name: p.title, url: `/products/${p.slug}/` },
-          ]}
-        />
-        <div className="product-detail product-intro">
+      <section className={isLatestProductTemplate ? "a71-product-hero" : undefined} id={isLatestProductTemplate ? "product-inquiry" : undefined}>
+      <div className={isLatestProductTemplate ? "wrap a71-product-hero-shell" : "wrap"}>
+        {!isLatestProductTemplate && (
+          <Breadcrumbs
+            items={[
+              { name: "Products", url: "/products/" },
+              { name: p.title, url: `/products/${p.slug}/` },
+            ]}
+          />
+        )}
+        <div className={isLatestProductTemplate ? "product-detail product-intro a71-template-hero" : "product-detail product-intro"}>
           <div className="product-intro-visual">
             <ProductGallery slug={p.slug} title={p.title} />
           </div>
           <div className="product-intro-copy">
+            {isLatestProductTemplate && (
+              <Breadcrumbs
+                items={[
+                  { name: "Products", url: "/products/" },
+                  { name: p.title, url: `/products/${p.slug}/` },
+                ]}
+              />
+            )}
             <p className="meta">
-              {isClosure
+              {isLatestProductTemplate
+                ? "Product detail"
+                : isClosure
                 ? "Wholesale closures for honey packaging"
                 : "Wholesale honey packaging"}
             </p>
@@ -627,10 +678,14 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
               <h2 className="product-intro-subtitle">{productSubtitle}</h2>
             )}
             <p className="description">{p.description}</p>
-            <ul className="product-highlights" aria-label="Product highlights">
+            <ul className={isLatestProductTemplate ? "product-highlights a71-keyword-strip" : "product-highlights"} aria-label="Product highlights">
               {isEnhancedProduct ? (
                 <>
-                  {enhancedHighlights.map((item) => (
+                  {(isPetHoneySqueezeBottle250
+                    ? ["250 mL honey bottle", "Silicone dispensing cap", "Clear PET", "High-viscosity products"]
+                    : isPetHoneySqueezeBottle360
+                    ? ["360 mL honey bottle", "Tamper-evident cap", "Clear PET", "Approx. 500 g honey"]
+                    : enhancedHighlights).map((item) => (
                     <li key={item}>{item}</li>
                   ))}
                 </>
@@ -643,21 +698,36 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
                 </>
               )}
             </ul>
-            <a className="text-link full-spec-link" href="#specifications">
+            {isLatestProductTemplate && (
+              <div className="a71-spec-badges" aria-label={`${p.model} key specifications`}>
+                {enhancedHighlights.slice(0, 2).map((item) => <span key={item}>{item}</span>)}
+                <span>{isPetHoneySqueezeBottle250 ? "41-400 neck" : "38-410 neck"}</span>
+                <span>MOQ 5,000 sets</span>
+              </div>
+            )}
+            {!isLatestProductTemplate && <a className="text-link full-spec-link" href="#specifications">
               {isClosure
                 ? "View compatibility details"
                 : single
                   ? "View full specifications"
                   : "Compare sizes & specifications"}{" "}
               ↓
-            </a>
-            <Inquiry product={p.title} source="Product detail" compact lazy />
+            </a>}
+            {isLatestProductTemplate ? (
+              <div className="a71-hero-inquiry">
+                <Link className="button" href={`/contact/?product=${encodeURIComponent(p.title)}`}>Request a Quote</Link>
+                <p>Include your target fill, quantity, cap colour, decoration and destination so we can confirm the complete {p.model} pack.</p>
+              </div>
+            ) : (
+              <Inquiry product={p.title} source="Product detail" compact lazy />
+            )}
           </div>
         </div>
       </div>
+      </section>
       {isEnhancedProduct ? (
         <>
-          <nav
+          {!isLatestProductTemplate && <nav
             className="product-section-nav wrap"
             aria-label="Product details"
           >
@@ -666,7 +736,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
             <a href="#application">Applications</a>
             <a href="#product-quality">Why Gracepack</a>
             <a href="#ordering">FAQ</a>
-          </nav>
+          </nav>}
           {isAluminumScrewCapSeries ? (
             <AluminumScrewCapsHoneyJarsDetail />
           ) : isMetalTwistOffLidSeries ? (
@@ -683,6 +753,10 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
             <OvalPetHoneyBottlesDetail />
           ) : isPetHoneyBottle360 ? (
             <PetHoneyBottle360Detail />
+          ) : isPetHoneySqueezeBottle250 ? (
+            <PetHoneySqueezeBottle250Detail />
+          ) : isPetHoneySqueezeBottle360 ? (
+            <PetHoneySqueezeBottle360Detail />
           ) : isMiniGlassJarShapes ? (
             <MiniGlassHoneyJarShapesDetail />
           ) : isRoundPetJarSeries ? (
@@ -794,9 +868,11 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
           "@context": "https://schema.org",
           "@type": "Product",
           name: p.title,
+          sku: p.model,
+          mpn: p.model,
           description: p.description,
           material: p.material,
-          image: ["full", "closure", "body", "application"].map(
+          image: (isLatestProductTemplate ? ["full", "closure", "application"] : ["full", "closure", "body", "application"]).map(
             (view) => siteUrl + `/assets/honey-gallery/${p.slug}/${view}.webp`,
           ),
           url: siteUrl + `/products/${p.slug}/`,

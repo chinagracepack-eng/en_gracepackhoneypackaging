@@ -26,7 +26,11 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
   const isClosure=closureProducts.has(slug);
   const isA71=slug==='250ml-pet-honey-squeeze-bottle';
   const isF001=slug==='360ml-pet-honey-squeeze-bottle-tamper-evident-cap';
-  const isLatestTemplate=isA71||isF001;
+  const isFD95=slug==='180ml-pet-honey-jar-tamper-evident-cap';
+  const isG02=slug==='160ml-pet-honey-bear-bottle-flip-top-cap';
+  const isG09=slug==='720ml-ldpe-honey-squeeze-bottle-flip-top-cap';
+  const isG104=slug==='320ml-pet-inverted-honey-squeeze-bottle-valve-cap';
+  const isLatestTemplate=isA71||isF001||isFD95||isG02||isG09||isG104;
   const views=isA71
     ? [
         {key:'full',label:'Product Detail',detail:'dimensioned bottle and cap view'},
@@ -39,14 +43,38 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
           {key:'closure',label:'Closure Detail',detail:'37 mm double-wall tamper-evident PP cap detail'},
           {key:'application',label:'Honey Application',detail:'filled F-001 360 mL clear PET honey squeeze bottle beside a breakfast bowl'}
         ]
+    : isFD95
+      ? [
+          {key:'full',label:'Product Detail',detail:'dimensioned FD-95 180 mL clear PET honey jar with white tamper-evident cap'},
+          {key:'closure',label:'Closure Detail',detail:'white GZ-89 tamper-evident cap dimensions and 57 mm liner route'},
+          {key:'application',label:'Honey Application',detail:'filled FD-95 clear PET honey jar beside toast and honey'}
+        ]
+    : isG02
+      ? [
+          {key:'full',label:'Product Detail',detail:'dimensioned G-02 160 mL clear PET honey bear bottle with yellow flip-top cap'},
+          {key:'closure',label:'Closure Detail',detail:'yellow 40 mm PP flip-top dispensing cap dimensions'},
+          {key:'application',label:'Honey Application',detail:'filled G-02 clear PET honey bear bottle beside waffles and blueberries'}
+        ]
+    : isG09
+      ? [
+          {key:'full',label:'Product Detail',detail:'dimensioned G-09 720 mL natural LDPE honey squeeze bottle with yellow flip-top cap'},
+          {key:'closure',label:'Closure Detail',detail:'yellow 40 mm PP flip-top dispensing cap dimensions'},
+          {key:'application',label:'Honey Application',detail:'filled G-09 natural LDPE honey squeeze bottle beside honey and breakfast food'}
+        ]
+    : isG104
+      ? [
+          {key:'full',label:'Product Detail',detail:'dimensioned G-104 320 mL clear PET inverted honey squeeze bottle with black valve cap'},
+          {key:'closure',label:'Closure Detail',detail:'black stand-up PP closure with silicone valve dimensions'},
+          {key:'application',label:'Honey Application',detail:'filled G-104 clear PET inverted honey bottle standing cap-down on a black valve closure'}
+        ]
     : isClosure?closureViews:containerViews;
   const [selected,setSelected]=useState(0);
   const active=views[selected];
   const source=(key:string)=>`/assets/honey-gallery/${slug}/${key}.webp`;
   const fullWidth=isF001?1024:1254;
-  const imageSource=(key:string)=>isLatestTemplate?`${source(key)}?v=20261209c`:source(key);
+  const imageSource=(key:string)=>isLatestTemplate?`${source(key)}?v=20261209d`:source(key);
   const imageSourceSet=(key:string)=>isLatestTemplate
-    ? `/assets/honey-gallery/${slug}/${key}-480.webp?v=20261209c 480w, /assets/honey-gallery/${slug}/${key}-768.webp?v=20261209c 768w, ${source(key)}?v=20261209c ${fullWidth}w`
+    ? `/assets/honey-gallery/${slug}/${key}-480.webp?v=20261209d 480w, /assets/honey-gallery/${slug}/${key}-768.webp?v=20261209d 768w, ${source(key)}?v=20261209d ${fullWidth}w`
     : responsiveImageSet(source(key));
   return <div className="honey-gallery" aria-label={`${title} image gallery`}>
     <figure className="honey-gallery-stage">
@@ -59,6 +87,6 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
         <span>{view.label}</span>
       </button>)}
     </div>
-    <p className="note product-image-caption">{isA71?`Model A71 is supplied as a matched bottle, PP cap, silicone dispensing outlet and liner assembly.`:isF001?`Model F-001 is supplied as a matched PET bottle, double-wall tamper-evident PP cap and induction-liner assembly.`:isClosure?`${title} is matched to the selected container by its complete finish, liner or valve and assembled fit.`:`The ${title} drawing and physical sample define the selected shape, dimensions and closure.`}</p>
+    <p className="note product-image-caption">{isA71?`Model A71 is supplied as a matched bottle, PP cap, silicone dispensing outlet and liner assembly.`:isF001?`Model F-001 is supplied as a matched PET bottle, double-wall tamper-evident PP cap and induction-liner assembly.`:isFD95?`Model FD-95 is supplied as a matched PET jar, wide-mouth tamper-evident PE cap and selected 57 mm liner assembly.`:isG02?`Model G-02 is supplied as a matched clear PET bear bottle, yellow PP flip-top cap and 37 mm foamed induction-liner assembly.`:isG09?`Model G-09 pairs a natural LDPE bottle with a yellow PP flip-top cap and 37 mm foamed induction liner; supply is subject to private-mould availability.`:isG104?`Model G-104 is supplied as a matched clear PET inverted bottle and black PP stand-up cap with a silicone dispensing valve.`:isClosure?`${title} is matched to the selected container by its complete finish, liner or valve and assembled fit.`:`The ${title} drawing and physical sample define the selected shape, dimensions and closure.`}</p>
   </div>;
 }

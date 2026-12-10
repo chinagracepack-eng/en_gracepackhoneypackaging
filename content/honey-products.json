@@ -1,5 +1,33 @@
 [
   {
+    "slug": "320ml-pet-inverted-honey-squeeze-bottle-valve-cap",
+    "title": "320 mL Clear PET Inverted Honey Squeeze Bottle with Valve Cap",
+    "model": "G-104",
+    "material": "PET",
+    "image": "/assets/honey-gallery/320ml-pet-inverted-honey-squeeze-bottle-valve-cap/full.webp",
+    "categories": ["plastic", "squeeze", "inverted"],
+    "description": "Model G-104 is a 320 mL clear PET inverted honey squeeze bottle supplied with a matched black PP stand-up cap and silicone dispensing valve. The cap-down format keeps viscous honey close to the outlet, while the 28-400 neck, valve performance, filling conditions, decoration and export packing are confirmed as one assembled specification.",
+    "volume": "320 mL",
+    "honeyWeight": "Approx. 450 g reference fill",
+    "neck": "28-400",
+    "gallery": [],
+    "variants": [
+      {
+        "model": "G-104",
+        "volume": "320 mL",
+        "honeyWeight": "Approx. 450 g reference fill",
+        "neck": "28-400",
+        "closure": "Black PP stand-up cap with silicone valve",
+        "image": "/assets/honey-gallery/320ml-pet-inverted-honey-squeeze-bottle-valve-cap/full.webp",
+        "imageKind": "Dimensioned product image; confirm the approved bottle, cap and silicone valve with a physical sample",
+        "specId": "G-104-320"
+      }
+    ],
+    "closure": "Black PP stand-up cap with silicone valve",
+    "imageKind": "Dimensioned product image; confirm the approved bottle, cap and silicone valve with a physical sample",
+    "specNotes": "Water and brimful capacities are volume references. Confirm the saleable honey net weight, cap-down stability, valve flow, leakage, filling temperature and label fit with the intended honey and approved assembled sample."
+  },
+  {
     "slug": "pet-honey-bear-bottle-320ml",
     "title": "320 ml PET Honey Bear Bottle",
     "model": "G-05",
@@ -264,6 +292,62 @@
     "specNotes": "Catalog capacities are reference values. Each model is quoted and sampled separately; request its drawing and assembled closure before approval."
   },
   {
+    "slug": "720ml-ldpe-honey-squeeze-bottle-flip-top-cap",
+    "title": "720 mL Natural LDPE Honey Squeeze Bottle with Flip-Top Cap",
+    "model": "G-09",
+    "material": "LDPE",
+    "image": "/assets/honey-gallery/720ml-ldpe-honey-squeeze-bottle-flip-top-cap/full.webp",
+    "categories": ["plastic", "squeeze"],
+    "description": "Model G-09 is a 720 mL natural LDPE honey squeeze bottle paired with a yellow PP flip-top cap and 37 mm foamed induction liner. Its flexible, semi-transparent body provides a generous wraparound label area for larger honey packs. This model uses a restricted private mould, so supply status must be confirmed before samples, artwork or production are planned.",
+    "volume": "720 mL",
+    "honeyWeight": "Confirm with filled sample",
+    "neck": "37-400",
+    "gallery": [],
+    "variants": [
+      {
+        "model": "G-09",
+        "volume": "720 mL",
+        "honeyWeight": "Confirm with filled sample",
+        "neck": "37-400",
+        "closure": "Yellow PP flip-top cap",
+        "image": "/assets/honey-gallery/720ml-ldpe-honey-squeeze-bottle-flip-top-cap/full.webp",
+        "imageKind": "Dimensioned product image; confirm availability and the approved bottle, cap and liner with a physical sample",
+        "specId": "G-09"
+      }
+    ],
+    "closure": "Yellow PP flip-top cap",
+    "imageKind": "Dimensioned product image; confirm availability and the approved bottle, cap and liner with a physical sample",
+    "specNotes": "This model uses a restricted private mould and is not offered as a standard open-sale item. Confirm availability before planning a programme. Water and brimful capacities are volume references; verify fill weight, hot-fill conditions, seal and label fit with the actual contents and approved assembled sample."
+  },
+  {
+    "slug": "160ml-pet-honey-bear-bottle-flip-top-cap",
+    "title": "160 mL Clear PET Honey Bear Bottle with Flip-Top Cap",
+    "model": "G-02",
+    "material": "PET",
+    "image": "/assets/honey-gallery/160ml-pet-honey-bear-bottle-flip-top-cap/full.webp",
+    "categories": ["plastic", "bear", "squeeze"],
+    "description": "Model G-02 is a compact 160 mL clear PET honey bear bottle supplied with a matched yellow PP flip-top cap and 37 mm foamed induction liner. The familiar bear shape gives honey an instantly recognisable presentation, while the 37-400 neck, cap fit, seal, decoration and export packing are confirmed as one assembled specification.",
+    "volume": "160 mL",
+    "honeyWeight": "Approx. 225 g reference fill",
+    "neck": "37-400",
+    "gallery": [],
+    "variants": [
+      {
+        "model": "G-02",
+        "volume": "160 mL",
+        "honeyWeight": "Approx. 225 g reference fill",
+        "neck": "37-400",
+        "closure": "Yellow PP flip-top cap",
+        "image": "/assets/honey-gallery/160ml-pet-honey-bear-bottle-flip-top-cap/full.webp",
+        "imageKind": "Dimensioned product image; confirm the approved bottle, cap and liner with a physical sample",
+        "specId": "G-02-160"
+      }
+    ],
+    "closure": "Yellow PP flip-top cap",
+    "imageKind": "Dimensioned product image; confirm the approved bottle, cap and liner with a physical sample",
+    "specNotes": "Water and brimful capacities are volume references. Confirm the saleable honey net weight, headspace, seal, dispensing performance and label fit with the intended honey and approved assembled sample."
+  },
+  {
     "slug": "250ml-pet-honey-squeeze-bottle",
     "title": "250 ml Clear PET Honey Squeeze Bottle with Silicone Dispensing Cap",
     "model": "A71",
@@ -318,6 +402,34 @@
     "closure": "37 mm double-wall tamper-evident PP cap",
     "imageKind": "Dimensioned product image; confirm the approved bottle, cap and liner with a physical sample",
     "specNotes": "Water and brimful capacities are volume references. Confirm the saleable honey net weight, headspace, seal, dispensing performance and label fit with the intended honey and approved assembled sample."
+  },
+  {
+    "slug": "180ml-pet-honey-jar-tamper-evident-cap",
+    "title": "180 mL Clear PET Honey Jar with Tamper-Evident Cap",
+    "model": "FD-95",
+    "material": "PET",
+    "image": "/assets/honey-gallery/180ml-pet-honey-jar-tamper-evident-cap/full.webp",
+    "categories": ["plastic", "plastic-jars"],
+    "description": "Model FD-95 is a compact 180 mL clear PET honey jar supplied with a matched wide-mouth tamper-evident PE cap and selected 57 mm liner. Its low, straight-sided format presents honey clearly and suits approximately 250 g retail packs, while the cap fit, seal, decoration and export packing are confirmed as one assembled specification.",
+    "volume": "180 mL",
+    "honeyWeight": "Approx. 250 g reference fill",
+    "neck": "57 mm neck reference",
+    "gallery": [],
+    "variants": [
+      {
+        "model": "FD-95",
+        "volume": "180 mL",
+        "honeyWeight": "Approx. 250 g reference fill",
+        "neck": "57 mm neck reference",
+        "closure": "Wide-mouth tamper-evident PE cap",
+        "image": "/assets/honey-gallery/180ml-pet-honey-jar-tamper-evident-cap/full.webp",
+        "imageKind": "Dimensioned product image; confirm the approved jar, cap and liner with a physical sample",
+        "specId": "fd-95"
+      }
+    ],
+    "closure": "Wide-mouth tamper-evident PE cap",
+    "imageKind": "Dimensioned product image; confirm the approved jar, cap and liner with a physical sample",
+    "specNotes": "Water and brimful capacities are volume references. Confirm the saleable honey net weight, headspace, seal, label fit and packing with the intended honey and approved assembled sample."
   },
   {
     "slug": "cylindrical-honey-nozzle-bottles",

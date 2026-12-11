@@ -1,5 +1,33 @@
 [
   {
+    "slug": "360ml-pet-inverted-honey-squeeze-bottle-stand-up-cap",
+    "title": "360 mL Clear PET Inverted Honey Squeeze Bottle with Stand-Up Cap",
+    "model": "G-105",
+    "material": "PET",
+    "image": "/assets/honey-gallery/360ml-pet-inverted-honey-squeeze-bottle-stand-up-cap/full.webp",
+    "categories": ["plastic", "squeeze", "inverted"],
+    "description": "Model G-105 is a restricted private-mould 360 mL clear PET inverted honey squeeze bottle paired with a yellow PP supporting closure. It is not offered as a standard open-sale item; availability, sampling and production must be confirmed. The cap-down format, 28 mm neck reference, filling conditions, decoration and export packing are reviewed as one assembled specification.",
+    "volume": "360 mL",
+    "honeyWeight": "Approx. 500 g reference fill",
+    "neck": "28 mm reference",
+    "gallery": [],
+    "variants": [
+      {
+        "model": "G-105",
+        "volume": "360 mL",
+        "honeyWeight": "Approx. 500 g reference fill",
+        "neck": "28 mm reference",
+        "closure": "Yellow PP supporting stand-up cap",
+        "image": "/assets/honey-gallery/360ml-pet-inverted-honey-squeeze-bottle-stand-up-cap/full.webp",
+        "imageKind": "Dimensioned product image; confirm the approved bottle and stand-up closure with a physical sample",
+        "specId": "G-105-360"
+      }
+    ],
+    "closure": "Yellow PP supporting stand-up cap",
+    "imageKind": "Dimensioned product image; confirm the selected product with an authorized physical sample",
+    "specNotes": "This restricted private-mould model is not a standard open-sale item. Confirm supply authorization, final honey net weight, complete neck finish, cap-down stability, leakage, filling temperature and label fit with the intended honey and approved assembled sample."
+  },
+  {
     "slug": "320ml-pet-inverted-honey-squeeze-bottle-valve-cap",
     "title": "320 mL Clear PET Inverted Honey Squeeze Bottle with Valve Cap",
     "model": "G-104",

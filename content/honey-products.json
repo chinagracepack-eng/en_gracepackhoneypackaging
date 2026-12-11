@@ -1,5 +1,33 @@
 [
   {
+    "slug": "250ml-pet-honey-bear-bottle-flip-top-cap",
+    "title": "250 mL Clear PET Honey Bear Bottle with Flip-Top Cap",
+    "model": "G-111",
+    "material": "PET",
+    "image": "/assets/honey-gallery/250ml-pet-honey-bear-bottle-flip-top-cap/full.webp",
+    "categories": ["plastic", "squeeze"],
+    "description": "Model G-111 is a 250 mL clear PET honey bear bottle supplied with a matched yellow PP flip-top cap and 37 mm foamed aluminium induction liner. Its character-shaped body suits compact retail honey packs, while the 37-400 neck, dispensing performance, filling conditions, decoration and export packing are confirmed as one assembled specification.",
+    "volume": "250 mL",
+    "honeyWeight": "Approx. 350 g reference fill",
+    "neck": "37-400",
+    "gallery": [],
+    "variants": [
+      {
+        "model": "G-111",
+        "volume": "250 mL",
+        "honeyWeight": "Approx. 350 g reference fill",
+        "neck": "37-400",
+        "closure": "Yellow PP flip-top cap with 37 mm induction liner",
+        "image": "/assets/honey-gallery/250ml-pet-honey-bear-bottle-flip-top-cap/full.webp",
+        "imageKind": "Dimensioned product image; confirm the approved bottle, cap and induction liner with a physical sample",
+        "specId": "G-111-250"
+      }
+    ],
+    "closure": "Yellow PP flip-top cap with 37 mm induction liner",
+    "imageKind": "Dimensioned product image; confirm the approved bottle, cap and induction liner with a physical sample",
+    "specNotes": "Water and brimful capacities are volume references. Confirm the saleable honey net weight, complete neck finish, cap flow, induction seal, filling temperature and label fit with the intended honey and approved assembled sample."
+  },
+  {
     "slug": "180ml-pet-honey-squeeze-bottle-flip-top-cap",
     "title": "180 mL Clear PET Honey Squeeze Bottle with Flip-Top Cap",
     "model": "G-109",

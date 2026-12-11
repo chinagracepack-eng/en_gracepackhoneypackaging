@@ -1,5 +1,33 @@
 [
   {
+    "slug": "290ml-pet-honey-squeeze-bottle-silicone-valve-flip-top-cap",
+    "title": "290 mL Clear PET Honey Squeeze Bottle with White Silicone Valve Flip-Top Cap",
+    "model": "GF-037",
+    "material": "PET",
+    "image": "/assets/honey-gallery/290ml-pet-honey-squeeze-bottle-silicone-valve-flip-top-cap/full.webp",
+    "categories": ["plastic", "squeeze"],
+    "description": "Model GF-037 is a slim 290 mL clear PET honey squeeze bottle supplied with a matched white PP hinged flip-top cap and T3 silicone dispensing valve. Its straight-sided profile suits approximately 400 g reference honey fills, while the closure, valve, optional liner, decoration and export packing are confirmed as one assembled specification.",
+    "volume": "290 mL",
+    "honeyWeight": "Approx. 400 g reference fill",
+    "neck": "38 mm closure reference",
+    "gallery": [],
+    "variants": [
+      {
+        "model": "GF-037",
+        "volume": "290 mL",
+        "honeyWeight": "Approx. 400 g reference fill",
+        "neck": "38 mm closure reference",
+        "closure": "White PP flip-top cap with T3 silicone valve",
+        "image": "/assets/honey-gallery/290ml-pet-honey-squeeze-bottle-silicone-valve-flip-top-cap/full.webp",
+        "imageKind": "Dimensioned product image; confirm the approved bottle, cap, silicone valve and liner route with a physical sample",
+        "specId": "GF-037-290"
+      }
+    ],
+    "closure": "White PP flip-top cap with T3 silicone valve",
+    "imageKind": "Dimensioned product image; confirm the approved bottle, cap, silicone valve and liner route with a physical sample",
+    "specNotes": "Water and brimful capacities are volume references. Confirm the saleable honey net weight, complete neck and cap fit, silicone-valve flow, selected liner route, filling temperature and label fit with the intended honey and approved assembled sample."
+  },
+  {
     "slug": "730ml-pet-honey-squeeze-bottle-flip-top-cap",
     "title": "730 mL Clear PET Honey Squeeze Bottle with Yellow Flip-Top Cap",
     "model": "GF-019",

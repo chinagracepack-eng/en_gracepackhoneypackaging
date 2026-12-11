@@ -789,31 +789,31 @@
   },
   {
     "slug": "oval-inverted-honey-bottle",
-    "title": "360 ml Oval Inverted Honey Bottle",
+    "title": "360 mL Clear PET Oval Inverted Honey Bottle with Stand-Up Cap",
     "model": "G-12",
     "material": "PET",
-    "image": "catalog-g-12-30",
+    "image": "/assets/honey-gallery/oval-inverted-honey-bottle/full.webp",
     "categories": ["plastic", "squeeze", "inverted"],
-    "description": "Model G-12 is a clear 360 ml oval PET bottle developed for cap-down honey dispensing. Its shallow body, broad side faces and 28-400 neck support an approximately 500 g reference honey fill; the PP closure, outlet or valve, label orientation and filled-pack leakage performance are approved as one assembly.",
-    "volume": "360 ml",
-    "honeyWeight": "500 g",
-    "neck": "See model specifications",
+    "description": "Model G-12 is a 360 mL clear PET oval inverted honey bottle supplied with a matched yellow PP supporting stand-up cap. Its cap-down format keeps high-viscosity honey close to the outlet, while the 28 mm neck reference, dispensing and sealing performance, filling conditions, decoration and export packing are confirmed as one assembled specification.",
+    "volume": "360 mL",
+    "honeyWeight": "Approx. 500 g reference fill",
+    "neck": "28 mm reference",
     "gallery": [],
     "variants": [
       {
         "model": "G-12",
-        "volume": "360 ml",
-        "honeyWeight": "500 g",
-        "neck": "28-400",
-        "closure": "PP cap",
-        "image": "catalog-g-12-30",
-        "imageKind": "Product image; confirm the selected product with a physical sample",
-        "specId": "30"
+        "volume": "360 mL",
+        "honeyWeight": "Approx. 500 g reference fill",
+        "neck": "28 mm reference",
+        "closure": "Yellow PP supporting stand-up cap",
+        "image": "/assets/honey-gallery/oval-inverted-honey-bottle/full.webp",
+        "imageKind": "Dimensioned product image; confirm the approved bottle and stand-up closure with a physical sample",
+        "specId": "G-12-360"
       }
     ],
-    "closure": "PP cap",
-    "imageKind": "Product image; confirm the selected product with a physical sample",
-    "specNotes": "Evaluate label placement on both sides and confirm dispensing, resealing and standing stability with the selected cap."
+    "closure": "Yellow PP supporting stand-up cap",
+    "imageKind": "Dimensioned product image; confirm the approved bottle and stand-up closure with a physical sample",
+    "specNotes": "Water and brimful capacities are volume references. Confirm the saleable honey net weight, complete neck and cap geometry, outlet or valve, cap-down stability, leakage, filling temperature and label fit with the intended honey and approved assembled sample."
   },
   {
     "slug": "honey-jars-with-handles",

@@ -34,7 +34,8 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
   const isG109=slug==='180ml-pet-honey-squeeze-bottle-flip-top-cap';
   const isG111=slug==='250ml-pet-honey-bear-bottle-flip-top-cap';
   const isG112=slug==='720ml-pet-inverted-honey-bottle-tamper-evident-cap';
-  const isLatestTemplate=isA71||isF001||isFD95||isG02||isG09||isG104||isG105||isG109||isG111||isG112;
+  const isG12=slug==='oval-inverted-honey-bottle';
+  const isLatestTemplate=isA71||isF001||isFD95||isG02||isG09||isG104||isG105||isG109||isG111||isG112||isG12;
   const views=isA71
     ? [
         {key:'full',label:'Product Detail',detail:'dimensioned bottle and cap view'},
@@ -95,12 +96,18 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
           {key:'closure',label:'Closure Detail',detail:'orange wide PP stand-up tamper-evident cap dimensions for the G-112 bottle'},
           {key:'application',label:'Honey Application',detail:'filled G-112 clear PET inverted honey bottle standing cap-down beside breakfast food'}
         ]
+    : isG12
+      ? [
+          {key:'full',label:'Product Detail',detail:'dimensioned G-12 360 mL clear PET oval inverted honey bottle with yellow stand-up cap'},
+          {key:'closure',label:'Closure Detail',detail:'yellow PP supporting stand-up cap dimensions for the G-12 inverted bottle'},
+          {key:'application',label:'Honey Application',detail:'filled G-12 clear PET oval inverted honey bottle standing cap-down beside breakfast food'}
+        ]
     : isClosure?closureViews:containerViews;
   const [selected,setSelected]=useState(0);
   const active=views[selected];
   const source=(key:string)=>`/assets/honey-gallery/${slug}/${key}.webp`;
   const fullWidth=isF001?1024:1254;
-  const assetVersion=isG104||isG105||isG109||isG111||isG112?'20261211a':'20261209d';
+  const assetVersion=isG104||isG105||isG109||isG111||isG112||isG12?'20261211b':'20261209d';
   const imageSource=(key:string)=>isLatestTemplate?`${source(key)}?v=${assetVersion}`:source(key);
   const imageSourceSet=(key:string)=>isLatestTemplate
     ? `/assets/honey-gallery/${slug}/${key}-480.webp?v=${assetVersion} 480w, /assets/honey-gallery/${slug}/${key}-768.webp?v=${assetVersion} 768w, ${source(key)}?v=${assetVersion} ${fullWidth}w`
@@ -116,6 +123,6 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
         <span>{view.label}</span>
       </button>)}
     </div>
-    <p className="note product-image-caption">{isA71?`Model A71 is supplied as a matched bottle, PP cap, silicone dispensing outlet and liner assembly.`:isF001?`Model F-001 is supplied as a matched PET bottle, double-wall tamper-evident PP cap and induction-liner assembly.`:isFD95?`Model FD-95 is supplied as a matched PET jar, wide-mouth tamper-evident PE cap and selected 57 mm liner assembly.`:isG02?`Model G-02 is supplied as a matched clear PET bear bottle, yellow PP flip-top cap and 37 mm foamed induction-liner assembly.`:isG09?`Model G-09 pairs a natural LDPE bottle with a yellow PP flip-top cap and 37 mm foamed induction liner; supply is subject to private-mould availability.`:isG104?`Model G-104 is supplied as a matched clear PET inverted bottle and black PP stand-up cap with a silicone dispensing valve.`:isG105?`Model G-105 pairs a clear PET inverted bottle with a yellow PP supporting closure; this restricted private-mould model is not offered as a standard open-sale item.`:isG109?`Model G-109 is supplied as a matched clear PET bottle, yellow PP flip-top cap and 37 mm foamed aluminium induction-liner assembly.`:isG111?`Model G-111 is supplied as a matched clear PET honey bear bottle, yellow PP flip-top cap and 37 mm foamed aluminium induction-liner assembly.`:isG112?`Model G-112 pairs a clear PET inverted bottle with a wide orange PP stand-up tamper-evident cap; this restricted private-mould model is not offered as a standard open-sale item.`:isClosure?`${title} is matched to the selected container by its complete finish, liner or valve and assembled fit.`:`The ${title} drawing and physical sample define the selected shape, dimensions and closure.`}</p>
+    <p className="note product-image-caption">{isA71?`Model A71 is supplied as a matched bottle, PP cap, silicone dispensing outlet and liner assembly.`:isF001?`Model F-001 is supplied as a matched PET bottle, double-wall tamper-evident PP cap and induction-liner assembly.`:isFD95?`Model FD-95 is supplied as a matched PET jar, wide-mouth tamper-evident PE cap and selected 57 mm liner assembly.`:isG02?`Model G-02 is supplied as a matched clear PET bear bottle, yellow PP flip-top cap and 37 mm foamed induction-liner assembly.`:isG09?`Model G-09 pairs a natural LDPE bottle with a yellow PP flip-top cap and 37 mm foamed induction liner; supply is subject to private-mould availability.`:isG104?`Model G-104 is supplied as a matched clear PET inverted bottle and black PP stand-up cap with a silicone dispensing valve.`:isG105?`Model G-105 pairs a clear PET inverted bottle with a yellow PP supporting closure; this restricted private-mould model is not offered as a standard open-sale item.`:isG109?`Model G-109 is supplied as a matched clear PET bottle, yellow PP flip-top cap and 37 mm foamed aluminium induction-liner assembly.`:isG111?`Model G-111 is supplied as a matched clear PET honey bear bottle, yellow PP flip-top cap and 37 mm foamed aluminium induction-liner assembly.`:isG112?`Model G-112 pairs a clear PET inverted bottle with a wide orange PP stand-up tamper-evident cap; this restricted private-mould model is not offered as a standard open-sale item.`:isG12?`Model G-12 is supplied as a matched clear oval PET inverted bottle and yellow PP supporting stand-up cap; approve the outlet and sealing route with the filled pack.`:isClosure?`${title} is matched to the selected container by its complete finish, liner or valve and assembled fit.`:`The ${title} drawing and physical sample define the selected shape, dimensions and closure.`}</p>
   </div>;
 }

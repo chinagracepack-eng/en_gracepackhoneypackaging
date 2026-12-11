@@ -64,6 +64,8 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
   if (!p) return {};
   const title = p.slug === "720ml-pet-inverted-honey-bottle-tamper-evident-cap"
     ? "720 mL PET Inverted Honey Bottle with Tamper-Evident Cap"
+    : p.slug === "oval-inverted-honey-bottle"
+    ? "360 mL PET Oval Inverted Honey Bottle with Stand-Up Cap"
     : p.slug === "250ml-pet-honey-bear-bottle-flip-top-cap"
     ? "250 mL PET Honey Bear Bottle with Flip-Top Cap"
     : p.slug === "180ml-pet-honey-squeeze-bottle-flip-top-cap"
@@ -86,6 +88,8 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
   const description =
     p.slug === "720ml-pet-inverted-honey-bottle-tamper-evident-cap"
       ? "Restricted G-112 720 mL clear PET inverted honey bottle with orange stand-up tamper-evident cap, approx. 1 kg honey fill and export packing data."
+      : p.slug === "oval-inverted-honey-bottle"
+      ? "Wholesale G-12 360 mL clear PET oval inverted honey bottle with yellow stand-up cap, approx. 500 g honey fill, custom decoration and export packing."
       : p.slug === "250ml-pet-honey-bear-bottle-flip-top-cap"
       ? "Wholesale 250 mL clear PET honey bear bottle with a yellow flip-top cap, 37-400 neck, induction liner, custom decoration and export packing."
       : p.slug === "180ml-pet-honey-squeeze-bottle-flip-top-cap"
@@ -149,7 +153,7 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
                       : p.slug === "compact-inverted-honey-bottles"
                         ? "Compare eight compact inverted PET honey bottle models in 250–380 ml sizes, with cap-down closures, verified dimensions and carton packing data."
                         : p.slug === "oval-inverted-honey-bottle"
-                          ? "Review the G-12 360 ml oval inverted PET honey bottle, including 28-400 neck, dimensions, matched PP closure, MOQ and carton data."
+                          ? "Wholesale G-12 360 mL clear PET oval inverted honey bottle with yellow stand-up cap, approximate 500 g honey fill and export packing data."
                           : p.slug === "honey-jars-with-handles"
                             ? "Compare seven PET honey jars with carry handles in 500–2,200 ml sizes, with verified dimensions, matched PP closures and carton data."
                             : p.slug === "square-pet-honey-jars"
@@ -211,7 +215,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
     isHandledJarSeries = p.slug === "honey-jars-with-handles",
     isSquarePetJarSeries = p.slug === "square-pet-honey-jars",
     isSmallWideMouthJarSeries = p.slug === "small-wide-mouth-honey-jars",
-    isLatestProductTemplate = isPetHoneySqueezeBottle250 || isPetHoneySqueezeBottle360 || isPetHoneyJar180 || isPetHoneyBearBottle160 || isLdpeHoneySqueezeBottle720 || isPetInvertedHoneyBottle320 || isPetInvertedHoneyBottle360 || isPetHoneySqueezeBottle180 || isPetHoneySqueezeBottle250FlipTop || isPetInvertedHoneyBottle720,
+    isLatestProductTemplate = isPetHoneySqueezeBottle250 || isPetHoneySqueezeBottle360 || isPetHoneyJar180 || isPetHoneyBearBottle160 || isLdpeHoneySqueezeBottle720 || isPetInvertedHoneyBottle320 || isPetInvertedHoneyBottle360 || isPetHoneySqueezeBottle180 || isPetHoneySqueezeBottle250FlipTop || isPetInvertedHoneyBottle720 || isOvalInverted360,
     isEnhancedProduct =
       isAluminumScrewCapSeries ||
       isMetalTwistOffLidSeries ||
@@ -344,6 +348,8 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
       ? "G-111 honey bear bottle with a 37-400 neck and matched yellow flip-top cap"
     : isPetInvertedHoneyBottle720
       ? "G-112 cap-down bottle with a 37-400 neck and wide orange tamper-evident stand-up cap"
+    : isOvalInverted360
+      ? "G-12 oval cap-down bottle with a 28 mm neck reference and matched yellow supporting closure"
     : isMiniGlassJarShapes
     ? "Three compact glass jar formats for approximately 110 g and 140 g honey fills"
     : isRoundPetJarSeries
@@ -745,10 +751,10 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
                                       ? [
                                           "Model G-12",
                                           "Clear PET",
-                                          "360 ml",
-                                          "Approx. 500 g honey",
-                                          "28-400 neck",
-                                          "Matched PP supporting cap",
+                                          "360 mL water capacity",
+                                          "Approx. 500 g reference fill",
+                                          "28 mm neck reference",
+                                          "Yellow PP stand-up cap",
                                         ]
                                       : isHandledJarSeries
                                         ? [
@@ -861,7 +867,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
             {isLatestProductTemplate && (
               <div className="a71-spec-badges" aria-label={`${p.model} key specifications`}>
                 {enhancedHighlights.slice(0, 2).map((item) => <span key={item}>{item}</span>)}
-                <span>{isPetHoneySqueezeBottle250 ? "41-400 neck" : isPetHoneySqueezeBottle360 ? "38-410 neck" : isPetInvertedHoneyBottle320 ? "28-400 neck" : isPetInvertedHoneyBottle360 ? "28 mm neck reference" : isPetHoneyBearBottle160 || isLdpeHoneySqueezeBottle720 || isPetHoneySqueezeBottle180 || isPetHoneySqueezeBottle250FlipTop || isPetInvertedHoneyBottle720 ? "37-400 neck" : "57 mm neck"}</span>
+                <span>{isPetHoneySqueezeBottle250 ? "41-400 neck" : isPetHoneySqueezeBottle360 ? "38-410 neck" : isPetInvertedHoneyBottle320 ? "28-400 neck" : isPetInvertedHoneyBottle360 || isOvalInverted360 ? "28 mm neck reference" : isPetHoneyBearBottle160 || isLdpeHoneySqueezeBottle720 || isPetHoneySqueezeBottle180 || isPetHoneySqueezeBottle250FlipTop || isPetInvertedHoneyBottle720 ? "37-400 neck" : "57 mm neck"}</span>
                 <span>{isLdpeHoneySqueezeBottle720 || isPetInvertedHoneyBottle360 || isPetInvertedHoneyBottle720 ? "Confirm availability" : "MOQ 5,000 sets"}</span>
               </div>
             )}

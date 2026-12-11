@@ -72,9 +72,10 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
   const active=views[selected];
   const source=(key:string)=>`/assets/honey-gallery/${slug}/${key}.webp`;
   const fullWidth=isF001?1024:1254;
-  const imageSource=(key:string)=>isLatestTemplate?`${source(key)}?v=20261209d`:source(key);
+  const assetVersion=isG104?'20261211a':'20261209d';
+  const imageSource=(key:string)=>isLatestTemplate?`${source(key)}?v=${assetVersion}`:source(key);
   const imageSourceSet=(key:string)=>isLatestTemplate
-    ? `/assets/honey-gallery/${slug}/${key}-480.webp?v=20261209d 480w, /assets/honey-gallery/${slug}/${key}-768.webp?v=20261209d 768w, ${source(key)}?v=20261209d ${fullWidth}w`
+    ? `/assets/honey-gallery/${slug}/${key}-480.webp?v=${assetVersion} 480w, /assets/honey-gallery/${slug}/${key}-768.webp?v=${assetVersion} 768w, ${source(key)}?v=${assetVersion} ${fullWidth}w`
     : responsiveImageSet(source(key));
   return <div className="honey-gallery" aria-label={`${title} image gallery`}>
     <figure className="honey-gallery-stage">

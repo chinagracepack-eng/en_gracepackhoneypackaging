@@ -1,5 +1,33 @@
 [
   {
+    "slug": "355ml-pet-inverted-honey-bottle-tamper-evident-stand-up-cap",
+    "title": "355 mL Clear PET Inverted Honey Bottle with Tamper-Evident Stand-Up Cap",
+    "model": "G-35",
+    "material": "PET",
+    "image": "/assets/honey-gallery/355ml-pet-inverted-honey-bottle-tamper-evident-stand-up-cap/full.webp",
+    "categories": ["plastic", "squeeze", "inverted"],
+    "description": "Model G-35 is a restricted private-mould 355 mL clear PET inverted honey bottle paired with a wide yellow PP stand-up tamper-evident cap. It is not offered as a standard open-sale item; mould authorisation, the 28 mm neck reference, dispensing and sealing performance, filling conditions and export packing must be confirmed before supply.",
+    "volume": "355 mL",
+    "honeyWeight": "Approx. 500 g reference fill",
+    "neck": "28 mm reference",
+    "gallery": [],
+    "variants": [
+      {
+        "model": "G-35",
+        "volume": "355 mL",
+        "honeyWeight": "Approx. 500 g reference fill",
+        "neck": "28 mm reference",
+        "closure": "Wide yellow PP stand-up tamper-evident cap",
+        "image": "/assets/honey-gallery/355ml-pet-inverted-honey-bottle-tamper-evident-stand-up-cap/full.webp",
+        "imageKind": "Dimensioned private-mould product image; confirm authorised bottle and closure availability",
+        "specId": "G-35-355"
+      }
+    ],
+    "closure": "Wide yellow PP stand-up tamper-evident cap",
+    "imageKind": "Dimensioned private-mould product image; confirm authorised bottle and closure availability",
+    "specNotes": "Restricted private-mould reference; not offered as a standard open-sale item. Water and brimful capacities are volume references. Confirm mould authorisation, saleable honey net weight, complete neck and closure, sealing route, filling temperature and label fit with an approved assembled sample."
+  },
+  {
     "slug": "720ml-pet-inverted-honey-bottle-tamper-evident-cap",
     "title": "720 mL Clear PET Inverted Honey Bottle with Tamper-Evident Cap",
     "model": "G-112",

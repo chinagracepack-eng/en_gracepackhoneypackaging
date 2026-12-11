@@ -1,5 +1,22 @@
 [
   {
+    "slug": "45ml-pet-mini-honey-bear-bottle-yellow-screw-cap",
+    "title": "45 mL Clear PET Mini Honey Bear Bottle with Yellow Screw Cap",
+    "model": "YGS-SPP1651",
+    "material": "PET",
+    "image": "/assets/honey-gallery/45ml-pet-mini-honey-bear-bottle-yellow-screw-cap/full.webp",
+    "categories": ["plastic", "bear", "mini"],
+    "description": "Model YGS-SPP1651 is a 45 mL clear PET mini honey bear bottle supplied with a matched yellow PP screw cap. Its compact character shape suits approximately 60 g reference honey fills for samples, gifts, hospitality and events, while the cap, selected liner, decoration and export packing are confirmed as one assembled specification.",
+    "volume": "45 mL",
+    "honeyWeight": "Approx. 60 g reference fill",
+    "neck": "24-410 reference",
+    "gallery": [],
+    "variants": [{"model":"YGS-SPP1651","volume":"45 mL","honeyWeight":"Approx. 60 g reference fill","neck":"24-410 reference","closure":"Yellow PP screw cap; liner route to be confirmed","image":"/assets/honey-gallery/45ml-pet-mini-honey-bear-bottle-yellow-screw-cap/full.webp","imageKind":"Dimensioned product image; confirm the approved bottle, cap and liner with a physical sample","specId":"YGS-SPP1651-45"}],
+    "closure": "Yellow PP screw cap; liner route to be confirmed",
+    "imageKind": "Dimensioned product image; confirm the approved bottle, cap and liner with a physical sample",
+    "specNotes": "Water and brimful capacities are volume references. Confirm the saleable honey net weight, complete 24-410 finish reference, cap torque, selected liner, filling temperature and decoration with the intended honey and approved assembled sample."
+  },
+  {
     "slug": "300ml-pet-honey-squeeze-bottle-white-nozzle-cap",
     "title": "300 mL Clear PET Honey Squeeze Bottle with White Nozzle Cap",
     "model": "YGS-SPP0819",

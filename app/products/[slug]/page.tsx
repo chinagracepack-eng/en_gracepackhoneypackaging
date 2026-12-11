@@ -880,10 +880,14 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
               ↓
             </a>}
             {isLatestProductTemplate ? (
-              <div className="a71-hero-inquiry">
-                <Link className="button" href={`/contact/?product=${encodeURIComponent(p.title)}`}>{isLdpeHoneySqueezeBottle720 || isPetInvertedHoneyBottle360 ? "Check Availability" : "Request a Quote"}</Link>
-                <p>{isLdpeHoneySqueezeBottle720 || isPetInvertedHoneyBottle360 ? "This private-mould model is not a standard open-sale item. Tell us your application and we can confirm access or suggest a comparable open-sale bottle." : <>Include your target fill, quantity, cap colour, decoration and destination so we can confirm the complete {p.model} pack.</>}</p>
-              </div>
+              isOvalInverted360 ? (
+                <Inquiry product={p.title} source="G-12 product detail" compact lazy />
+              ) : (
+                <div className="a71-hero-inquiry">
+                  <Link className="button" href={`/contact/?product=${encodeURIComponent(p.title)}`}>{isLdpeHoneySqueezeBottle720 || isPetInvertedHoneyBottle360 ? "Check Availability" : "Request a Quote"}</Link>
+                  <p>{isLdpeHoneySqueezeBottle720 || isPetInvertedHoneyBottle360 ? "This private-mould model is not a standard open-sale item. Tell us your application and we can confirm access or suggest a comparable open-sale bottle." : <>Include your target fill, quantity, cap colour, decoration and destination so we can confirm the complete {p.model} pack.</>}</p>
+                </div>
+              )
             ) : (
               <Inquiry product={p.title} source="Product detail" compact lazy />
             )}

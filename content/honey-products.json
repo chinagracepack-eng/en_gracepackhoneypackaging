@@ -1,5 +1,33 @@
 [
   {
+    "slug": "720ml-pet-inverted-honey-bottle-tamper-evident-cap",
+    "title": "720 mL Clear PET Inverted Honey Bottle with Tamper-Evident Cap",
+    "model": "G-112",
+    "material": "PET",
+    "image": "/assets/honey-gallery/720ml-pet-inverted-honey-bottle-tamper-evident-cap/full.webp",
+    "categories": ["plastic", "squeeze", "inverted"],
+    "description": "Model G-112 is a restricted private-mould 720 mL clear PET inverted honey bottle paired with a wide orange PP stand-up tamper-evident cap. It is not offered as a standard open-sale item; mould authorisation, the 37-400 neck, dispensing and sealing performance, filling conditions and export packing must be confirmed before supply.",
+    "volume": "720 mL",
+    "honeyWeight": "Approx. 1 kg reference fill",
+    "neck": "37-400",
+    "gallery": [],
+    "variants": [
+      {
+        "model": "G-112",
+        "volume": "720 mL",
+        "honeyWeight": "Approx. 1 kg reference fill",
+        "neck": "37-400",
+        "closure": "Wide orange PP stand-up tamper-evident cap",
+        "image": "/assets/honey-gallery/720ml-pet-inverted-honey-bottle-tamper-evident-cap/full.webp",
+        "imageKind": "Dimensioned private-mould product image; confirm authorised bottle and closure availability",
+        "specId": "G-112-720"
+      }
+    ],
+    "closure": "Wide orange PP stand-up tamper-evident cap",
+    "imageKind": "Dimensioned private-mould product image; confirm authorised bottle and closure availability",
+    "specNotes": "Restricted private-mould reference; not offered as a standard open-sale item. Water and brimful capacities are volume references. Confirm mould authorisation, saleable honey net weight, complete neck and closure, sealing route, filling temperature and label fit with an approved assembled sample."
+  },
+  {
     "slug": "250ml-pet-honey-bear-bottle-flip-top-cap",
     "title": "250 mL Clear PET Honey Bear Bottle with Flip-Top Cap",
     "model": "G-111",

@@ -1,5 +1,22 @@
 [
   {
+    "slug": "300ml-pet-honey-squeeze-bottle-white-nozzle-cap",
+    "title": "300 mL Clear PET Honey Squeeze Bottle with White Nozzle Cap",
+    "model": "YGS-SPP0819",
+    "material": "PET",
+    "image": "/assets/honey-gallery/300ml-pet-honey-squeeze-bottle-white-nozzle-cap/full.webp",
+    "categories": ["plastic", "squeeze"],
+    "description": "Model YGS-SPP0819 is a tall 300 mL clear PET honey squeeze bottle supplied with a matched white PP pointed-nozzle closure and removable protective cover. Its cylindrical profile suits approximately 420 g reference honey fills, while the 38-400 finish, dispensing, sealing, decoration and export packing are confirmed as one assembled specification.",
+    "volume": "300 mL",
+    "honeyWeight": "Approx. 420 g reference fill",
+    "neck": "38-400",
+    "gallery": [],
+    "variants": [{"model":"YGS-SPP0819","volume":"300 mL","honeyWeight":"Approx. 420 g reference fill","neck":"38-400","closure":"White PP pointed-nozzle cap with protective cover","image":"/assets/honey-gallery/300ml-pet-honey-squeeze-bottle-white-nozzle-cap/full.webp","imageKind":"Dimensioned product image; confirm the approved bottle and complete nozzle closure with a physical sample","specId":"YGS-SPP0819-300"}],
+    "closure": "White PP pointed-nozzle cap with protective cover",
+    "imageKind": "Dimensioned product image; confirm the approved bottle and complete nozzle closure with a physical sample",
+    "specNotes": "Water and brimful capacities are volume references. Confirm the saleable honey net weight, complete 38-400 fit, nozzle flow, cover retention, sealing, filling temperature and label fit with the intended honey and approved assembled sample."
+  },
+  {
     "slug": "490ml-pet-honey-squeeze-bottle-flip-top-cap",
     "title": "490 mL Clear PET Honey Squeeze Bottle with Yellow Flip-Top Cap",
     "model": "YGS-SPP0519",

@@ -64,6 +64,7 @@ import PetHoneySqueezeBottle290Detail from "../../components/PetHoneySqueezeBott
 import PetHoneySqueezeBottle490Detail from "../../components/PetHoneySqueezeBottle490Detail";
 import PetHoneySqueezeBottle300NozzleDetail from "../../components/PetHoneySqueezeBottle300NozzleDetail";
 import MiniPetHoneyBearBottle45Detail from "../../components/MiniPetHoneyBearBottle45Detail";
+import PetHoneyBearBottle250Spp2051Detail from "../../components/PetHoneyBearBottle250Spp2051Detail";
 export const dynamicParams = false;
 export function generateStaticParams() {
   return products.map((p) => ({ slug: p.slug }));
@@ -71,7 +72,9 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { slug: string } }) {
   const p = products.find((p) => p.slug === params.slug);
   if (!p) return {};
-  const title = p.slug === "45ml-pet-mini-honey-bear-bottle-yellow-screw-cap"
+  const title = p.slug === "250ml-clear-pet-honey-bear-bottle-yellow-flip-top-cap"
+    ? "250 mL PET Honey Bear Bottle with Yellow Flip-Top Cap"
+    : p.slug === "45ml-pet-mini-honey-bear-bottle-yellow-screw-cap"
     ? "45 mL PET Mini Honey Bear Bottle with Yellow Screw Cap"
     : p.slug === "300ml-pet-honey-squeeze-bottle-white-nozzle-cap"
     ? "300 mL PET Honey Squeeze Bottle with White Nozzle Cap"
@@ -113,7 +116,9 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
     ? "250 mL PET Honey Squeeze Bottle with Silicone Cap"
     : p.title;
   const description =
-    p.slug === "45ml-pet-mini-honey-bear-bottle-yellow-screw-cap"
+    p.slug === "250ml-clear-pet-honey-bear-bottle-yellow-flip-top-cap"
+      ? "Wholesale YGS-SPP2051 250 mL clear PET honey bear bottle with yellow flip-top cap, 38-400 neck, induction liner, approx. 350 g honey fill and export packing."
+      : p.slug === "45ml-pet-mini-honey-bear-bottle-yellow-screw-cap"
       ? "Wholesale YGS-SPP1651 45 mL clear PET mini honey bear bottle with yellow screw cap, 24-410 reference finish, approx. 60 g honey fill and export packing."
       : p.slug === "300ml-pet-honey-squeeze-bottle-white-nozzle-cap"
       ? "Wholesale YGS-SPP0819 300 mL clear PET honey squeeze bottle with white covered nozzle cap, 38-400 finish, approx. 420 g reference fill and export packing."
@@ -238,6 +243,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
     isPetHoneySqueezeBottle490 = p.slug === "490ml-pet-honey-squeeze-bottle-flip-top-cap",
     isPetHoneySqueezeBottle300Nozzle = p.slug === "300ml-pet-honey-squeeze-bottle-white-nozzle-cap",
     isMiniPetHoneyBearBottle45 = p.slug === "45ml-pet-mini-honey-bear-bottle-yellow-screw-cap",
+    isPetHoneyBearBottle250Spp2051 = p.slug === "250ml-clear-pet-honey-bear-bottle-yellow-flip-top-cap",
     isOvalPetBottleSeries = p.slug === "oval-honey-bottles",
     isFlipTopCapSeries = p.slug === "flip-top-honey-bottle-caps",
     isPointedNozzleCapSeries = p.slug === "pointed-nozzle-honey-caps",
@@ -269,7 +275,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
     isHandledJarSeries = p.slug === "honey-jars-with-handles",
     isSquarePetJarSeries = p.slug === "square-pet-honey-jars",
     isSmallWideMouthJarSeries = p.slug === "small-wide-mouth-honey-jars",
-    isLatestProductTemplate = isPetHoneySqueezeBottle250 || isPetHoneySqueezeBottle360 || isPetHoneyJar180 || isPetHoneyBearBottle160 || isLdpeHoneySqueezeBottle720 || isPetInvertedHoneyBottle320 || isPetInvertedHoneyBottle360 || isPetHoneySqueezeBottle180 || isPetHoneySqueezeBottle250FlipTop || isPetInvertedHoneyBottle720 || isPetInvertedHoneyBottle355 || isPetHoneySqueezeBottle230 || isPetHoneySqueezeBottle186 || isPetHoneySqueezeBottle365 || isPetHoneySqueezeBottle730 || isPetHoneySqueezeBottle290 || isPetHoneySqueezeBottle490 || isPetHoneySqueezeBottle300Nozzle || isMiniPetHoneyBearBottle45 || isOvalInverted360,
+    isLatestProductTemplate = isPetHoneySqueezeBottle250 || isPetHoneySqueezeBottle360 || isPetHoneyJar180 || isPetHoneyBearBottle160 || isLdpeHoneySqueezeBottle720 || isPetInvertedHoneyBottle320 || isPetInvertedHoneyBottle360 || isPetHoneySqueezeBottle180 || isPetHoneySqueezeBottle250FlipTop || isPetInvertedHoneyBottle720 || isPetInvertedHoneyBottle355 || isPetHoneySqueezeBottle230 || isPetHoneySqueezeBottle186 || isPetHoneySqueezeBottle365 || isPetHoneySqueezeBottle730 || isPetHoneySqueezeBottle290 || isPetHoneySqueezeBottle490 || isPetHoneySqueezeBottle300Nozzle || isMiniPetHoneyBearBottle45 || isPetHoneyBearBottle250Spp2051 || isOvalInverted360,
     isEnhancedProduct =
       isAluminumScrewCapSeries ||
       isMetalTwistOffLidSeries ||
@@ -298,6 +304,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
       isPetHoneySqueezeBottle490 ||
       isPetHoneySqueezeBottle300Nozzle ||
       isMiniPetHoneyBearBottle45 ||
+      isPetHoneyBearBottle250Spp2051 ||
       isMiniGlassJarShapes ||
       isRoundPetJarSeries ||
       isAluminiumCapPetJarSeries ||
@@ -429,6 +436,8 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
       ? "YGS-SPP0819 tall bottle with a 38-400 finish and white covered nozzle closure"
     : isMiniPetHoneyBearBottle45
       ? "YGS-SPP1651 mini bear bottle with a 24-410 reference finish and yellow screw cap"
+    : isPetHoneyBearBottle250Spp2051
+      ? "YGS-SPP2051 honey bear bottle with a 38-400 neck, yellow flip-top cap and induction liner"
     : isOvalInverted360
       ? "G-12 oval cap-down bottle with a 28 mm neck reference and matched yellow supporting closure"
     : isMiniGlassJarShapes
@@ -726,6 +735,15 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
           "Approx. 60 g reference fill",
           "Yellow PP screw cap",
           "Selected liner route",
+        ]
+    : isPetHoneyBearBottle250Spp2051
+      ? [
+          "Model YGS-SPP2051",
+          "Clear PET",
+          "250 mL water capacity",
+          "Approx. 350 g reference fill",
+          "Yellow PP flip-top cap",
+          "37 mm induction liner",
         ]
     : isMiniGlassJarShapes
     ? ["3 stock models", "Food-contact glass", "80 / 100 ml", "Approx. 110 / 140 g honey", "45 / 51 mm mouth references", "Model-matched tin lids"]
@@ -1031,6 +1049,8 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
                     ? ["300 mL honey squeeze bottle", "White nozzle cap", "Clear PET", "Approx. 420 g honey"]
                     : isMiniPetHoneyBearBottle45
                     ? ["45 mL mini honey bear bottle", "Yellow screw cap", "Clear PET", "Approx. 60 g honey"]
+                    : isPetHoneyBearBottle250Spp2051
+                    ? ["250 mL honey bear bottle", "Yellow flip-top cap", "Clear PET", "Approx. 350 g honey"]
                     : enhancedHighlights).map((item) => (
                     <li key={item}>{item}</li>
                   ))}
@@ -1047,7 +1067,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
             {isLatestProductTemplate && (
               <div className="a71-spec-badges" aria-label={`${p.model} key specifications`}>
                 {enhancedHighlights.slice(0, 2).map((item) => <span key={item}>{item}</span>)}
-                <span>{isMiniPetHoneyBearBottle45 ? "24-410 reference" : isPetHoneySqueezeBottle250 ? "41-400 neck" : isPetHoneySqueezeBottle360 ? "38-410 neck" : isPetHoneySqueezeBottle290 ? "38 mm closure reference" : isPetHoneySqueezeBottle490 || isPetHoneySqueezeBottle300Nozzle ? "38-400 neck" : isPetInvertedHoneyBottle320 ? "28-400 neck" : isPetInvertedHoneyBottle360 || isPetInvertedHoneyBottle355 || isOvalInverted360 ? "28 mm neck reference" : isPetHoneySqueezeBottle230 || isPetHoneySqueezeBottle186 || isPetHoneySqueezeBottle365 || isPetHoneySqueezeBottle730 || isPetHoneyBearBottle160 || isLdpeHoneySqueezeBottle720 || isPetHoneySqueezeBottle180 || isPetHoneySqueezeBottle250FlipTop || isPetInvertedHoneyBottle720 ? "37-400 neck" : "57 mm neck"}</span>
+                <span>{isMiniPetHoneyBearBottle45 ? "24-410 reference" : isPetHoneyBearBottle250Spp2051 ? "38-400 neck" : isPetHoneySqueezeBottle250 ? "41-400 neck" : isPetHoneySqueezeBottle360 ? "38-410 neck" : isPetHoneySqueezeBottle290 ? "38 mm closure reference" : isPetHoneySqueezeBottle490 || isPetHoneySqueezeBottle300Nozzle ? "38-400 neck" : isPetInvertedHoneyBottle320 ? "28-400 neck" : isPetInvertedHoneyBottle360 || isPetInvertedHoneyBottle355 || isOvalInverted360 ? "28 mm neck reference" : isPetHoneySqueezeBottle230 || isPetHoneySqueezeBottle186 || isPetHoneySqueezeBottle365 || isPetHoneySqueezeBottle730 || isPetHoneyBearBottle160 || isLdpeHoneySqueezeBottle720 || isPetHoneySqueezeBottle180 || isPetHoneySqueezeBottle250FlipTop || isPetInvertedHoneyBottle720 ? "37-400 neck" : "57 mm neck"}</span>
                 <span>{isLdpeHoneySqueezeBottle720 || isPetInvertedHoneyBottle360 || isPetInvertedHoneyBottle720 || isPetInvertedHoneyBottle355 ? "Confirm availability" : "MOQ 5,000 sets"}</span>
               </div>
             )}
@@ -1060,8 +1080,8 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
               ↓
             </a>}
             {isLatestProductTemplate ? (
-              isOvalInverted360 || isPetInvertedHoneyBottle355 || isPetHoneySqueezeBottle230 || isPetHoneySqueezeBottle186 || isPetHoneySqueezeBottle365 || isPetHoneySqueezeBottle730 || isPetHoneySqueezeBottle290 || isPetHoneySqueezeBottle490 || isPetHoneySqueezeBottle300Nozzle || isMiniPetHoneyBearBottle45 ? (
-                <Inquiry product={p.title} source={isMiniPetHoneyBearBottle45 ? "YGS-SPP1651 product detail" : isPetHoneySqueezeBottle300Nozzle ? "YGS-SPP0819 product detail" : isPetHoneySqueezeBottle490 ? "YGS-SPP0519 product detail" : isPetHoneySqueezeBottle290 ? "GF-037 product detail" : isPetHoneySqueezeBottle730 ? "GF-019 product detail" : isPetHoneySqueezeBottle365 ? "GF-018 product detail" : isPetHoneySqueezeBottle186 ? "G-017 product detail" : isPetHoneySqueezeBottle230 ? "G-41 230 mL product detail" : isPetInvertedHoneyBottle355 ? "G-35 product detail" : "G-12 product detail"} compact lazy />
+              isOvalInverted360 || isPetInvertedHoneyBottle355 || isPetHoneySqueezeBottle230 || isPetHoneySqueezeBottle186 || isPetHoneySqueezeBottle365 || isPetHoneySqueezeBottle730 || isPetHoneySqueezeBottle290 || isPetHoneySqueezeBottle490 || isPetHoneySqueezeBottle300Nozzle || isMiniPetHoneyBearBottle45 || isPetHoneyBearBottle250Spp2051 ? (
+                <Inquiry product={p.title} source={isPetHoneyBearBottle250Spp2051 ? "YGS-SPP2051 product detail" : isMiniPetHoneyBearBottle45 ? "YGS-SPP1651 product detail" : isPetHoneySqueezeBottle300Nozzle ? "YGS-SPP0819 product detail" : isPetHoneySqueezeBottle490 ? "YGS-SPP0519 product detail" : isPetHoneySqueezeBottle290 ? "GF-037 product detail" : isPetHoneySqueezeBottle730 ? "GF-019 product detail" : isPetHoneySqueezeBottle365 ? "GF-018 product detail" : isPetHoneySqueezeBottle186 ? "G-017 product detail" : isPetHoneySqueezeBottle230 ? "G-41 230 mL product detail" : isPetInvertedHoneyBottle355 ? "G-35 product detail" : "G-12 product detail"} compact lazy />
               ) : (
                 <div className="a71-hero-inquiry">
                   <Link className="button" href={`/contact/?product=${encodeURIComponent(p.title)}`}>{isLdpeHoneySqueezeBottle720 || isPetInvertedHoneyBottle360 ? "Check Availability" : "Request a Quote"}</Link>
@@ -1141,6 +1161,8 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
             <PetHoneySqueezeBottle300NozzleDetail />
           ) : isMiniPetHoneyBearBottle45 ? (
             <MiniPetHoneyBearBottle45Detail />
+          ) : isPetHoneyBearBottle250Spp2051 ? (
+            <PetHoneyBearBottle250Spp2051Detail />
           ) : isMiniGlassJarShapes ? (
             <MiniGlassHoneyJarShapesDetail />
           ) : isRoundPetJarSeries ? (

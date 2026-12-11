@@ -1,5 +1,33 @@
 [
   {
+    "slug": "186ml-pet-honey-squeeze-bottle-flip-top-cap",
+    "title": "186 mL Clear PET Honey Squeeze Bottle with Yellow Flip-Top Cap",
+    "model": "G-017",
+    "material": "PET",
+    "image": "/assets/honey-gallery/186ml-pet-honey-squeeze-bottle-flip-top-cap/full.webp",
+    "categories": ["plastic", "squeeze"],
+    "description": "Model G-017 is a compact 186 mL clear PET honey squeeze bottle supplied with a matched yellow PP flip-top cap and 37 mm foamed aluminium induction liner. Its rounded upright profile suits approximately 260 g reference honey fills, while the 37-400 neck, dispensing, sealing, decoration and export packing are confirmed as one assembled specification.",
+    "volume": "186 mL",
+    "honeyWeight": "Approx. 260 g reference fill",
+    "neck": "37-400",
+    "gallery": [],
+    "variants": [
+      {
+        "model": "G-017",
+        "volume": "186 mL",
+        "honeyWeight": "Approx. 260 g reference fill",
+        "neck": "37-400",
+        "closure": "Yellow PP flip-top cap with 37 mm induction liner",
+        "image": "/assets/honey-gallery/186ml-pet-honey-squeeze-bottle-flip-top-cap/full.webp",
+        "imageKind": "Dimensioned product image; confirm the approved bottle, cap and induction liner with a physical sample",
+        "specId": "G-017-186"
+      }
+    ],
+    "closure": "Yellow PP flip-top cap with 37 mm induction liner",
+    "imageKind": "Dimensioned product image; confirm the approved bottle, cap and induction liner with a physical sample",
+    "specNotes": "Water and brimful capacities are volume references. Confirm the saleable honey net weight, complete neck finish, cap flow, induction seal, filling temperature and label fit with the intended honey and approved assembled sample."
+  },
+  {
     "slug": "230ml-pet-honey-squeeze-bottle-flip-top-cap",
     "title": "230 mL Clear PET Honey Squeeze Bottle with Yellow Flip-Top Cap",
     "model": "G-41",

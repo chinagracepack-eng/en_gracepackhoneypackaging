@@ -54,7 +54,8 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
   const isA26=slug==='290ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap';
   const isA53=slug==='357ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap';
   const isA72=slug==='183ml-clear-pet-honey-squeeze-bottle-red-silicone-valve-flip-top-cap';
-  const isLatestTemplate=isA71||isF001||isFD95||isG02||isG09||isG104||isG105||isG109||isG111||isG112||isG12||isG35||isG41_230||isG017||isGF018||isGF019||isGF037||isSPP0519||isSPP0819||isSPP1651||isSPP2051||isSPP2279||isSPP2827||isSPP2848||isG107||isG113||isKH2||isA26||isA53||isA72;
+  const isSPP1230=slug==='247ml-clear-pet-inverted-honey-squeeze-bottle-gold-silicone-valve-cap';
+  const isLatestTemplate=isA71||isF001||isFD95||isG02||isG09||isG104||isG105||isG109||isG111||isG112||isG12||isG35||isG41_230||isG017||isGF018||isGF019||isGF037||isSPP0519||isSPP0819||isSPP1651||isSPP2051||isSPP2279||isSPP2827||isSPP2848||isG107||isG113||isKH2||isA26||isA53||isA72||isSPP1230;
   const views=isA71
     ? [
         {key:'full',label:'Product Detail',detail:'dimensioned bottle and cap view'},
@@ -169,6 +170,12 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
           {key:'closure',label:'Closure Detail',detail:'white 61 mm PP pointed-nozzle closure and removable protective cover dimensions'},
           {key:'application',label:'Honey Application',detail:'filled YGS-SPP0819 300 mL clear PET honey squeeze bottle with white nozzle cap beside honey toast'}
         ]
+    : isSPP1230
+      ? [
+          {key:'full',label:'Product Detail',detail:'dimensioned YGS-SPP1230 247 mL clear PET inverted honey squeeze bottle with deep-gold stand-up cap'},
+          {key:'closure',label:'Closure Detail',detail:'deep-gold 67.5 mm PP stand-up cap with silicone dispensing valve for YGS-SPP1230'},
+          {key:'application',label:'Honey Application',detail:'filled YGS-SPP1230 247 mL clear PET inverted honey bottle standing cap-down beside honey toast'}
+        ]
     : isA72
       ? [
           {key:'full',label:'Product Detail',detail:'dimensioned A72 183 mL clear PET honey squeeze bottle with red flip-top dispensing cap'},
@@ -240,7 +247,7 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
   const active=views[selected];
   const source=(key:string)=>`/assets/honey-gallery/${slug}/${key}.webp`;
   const fullWidth=isF001?1024:1254;
-  const assetVersion=isA72?'20261212h':isA53?'20261212g':isA26?'20261212f':isKH2?'20261212e':isG113?'20261212d':isG107?'20261212c':isSPP2848?'20261212b':isSPP2827?'20261212a':isSPP2279?'20261211m':isSPP2051?'20261211l':isSPP1651?'20261211k':isSPP0819?'20261211j':isSPP0519?'20261211i':isGF037?'20261211h':isGF019?'20261211g':isGF018?'20261211f':isG017?'20261211e':isG41_230?'20261211d':isG35?'20261211c':isG104||isG105||isG109||isG111||isG112||isG12?'20261211b':'20261209d';
+  const assetVersion=isSPP1230?'20261212i':isA72?'20261212h':isA53?'20261212g':isA26?'20261212f':isKH2?'20261212e':isG113?'20261212d':isG107?'20261212c':isSPP2848?'20261212b':isSPP2827?'20261212a':isSPP2279?'20261211m':isSPP2051?'20261211l':isSPP1651?'20261211k':isSPP0819?'20261211j':isSPP0519?'20261211i':isGF037?'20261211h':isGF019?'20261211g':isGF018?'20261211f':isG017?'20261211e':isG41_230?'20261211d':isG35?'20261211c':isG104||isG105||isG109||isG111||isG112||isG12?'20261211b':'20261209d';
   const imageSource=(key:string)=>isLatestTemplate?`${source(key)}?v=${assetVersion}`:source(key);
   const imageSourceSet=(key:string)=>isLatestTemplate
     ? `/assets/honey-gallery/${slug}/${key}-480.webp?v=${assetVersion} 480w, /assets/honey-gallery/${slug}/${key}-768.webp?v=${assetVersion} 768w, ${source(key)}?v=${assetVersion} ${fullWidth}w`

@@ -1,5 +1,22 @@
 [
   {
+    "slug": "952ml-clear-pet-honey-bottle-yellow-wide-dispensing-cap",
+    "title": "952 mL Clear PET Honey Bottle with Yellow Wide Dispensing Cap",
+    "model": "KH-2",
+    "material": "PET",
+    "image": "/assets/honey-gallery/952ml-clear-pet-honey-bottle-yellow-wide-dispensing-cap/full.webp",
+    "categories": ["plastic", "squeeze"],
+    "description": "Model KH-2 is a barrel-profile 952 mL clear PET honey bottle paired with a wide yellow PP GZ-131 dispensing cap. It suits approximately 1.3 kg reference honey fills, but the source sheet identifies it as a Becky private-mould pack that is not available for standard sale.",
+    "volume": "952 mL",
+    "honeyWeight": "Approx. 1.3 kg reference fill",
+    "neck": "62 mm finish reference",
+    "gallery": [],
+    "variants": [{"model":"KH-2","volume":"952 mL","honeyWeight":"Approx. 1.3 kg reference fill","neck":"62 mm finish reference","closure":"Yellow GZ-131 wide dispensing cap; select and validate the 63 mm liner route","image":"/assets/honey-gallery/952ml-clear-pet-honey-bottle-yellow-wide-dispensing-cap/full.webp","imageKind":"Dimensioned product image; restricted Becky private-mould model, confirm availability or an open-sale alternative","specId":"KH-2-952"}],
+    "closure": "Yellow GZ-131 wide dispensing cap; select and validate the 63 mm liner route",
+    "imageKind": "Dimensioned product image; restricted Becky private-mould model, confirm availability or an open-sale alternative",
+    "specNotes": "The source sheet marks this Becky private-mould model as not available for standard sale. Confirm whether supply is authorised or request an open-sale alternative. Capacity and honey weight are references; any approved route still requires complete finish, outlet flow, selected liner, cap retention, leakage, filling-temperature, decoration and transport validation."
+  },
+  {
     "slug": "730ml-clear-pet-inverted-honey-squeeze-bottle-white-silicone-valve-cap",
     "title": "730 mL Clear PET Inverted Honey Squeeze Bottle with White Silicone Valve Cap",
     "model": "G-113",

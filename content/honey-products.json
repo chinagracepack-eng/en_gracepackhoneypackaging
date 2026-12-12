@@ -1,5 +1,22 @@
 [
   {
+    "slug": "183ml-clear-pet-honey-squeeze-bottle-red-silicone-valve-flip-top-cap",
+    "title": "183 mL Clear PET Honey Squeeze Bottle with Red Silicone Valve Flip-Top Cap",
+    "model": "A72",
+    "material": "PET",
+    "image": "/assets/honey-gallery/183ml-clear-pet-honey-squeeze-bottle-red-silicone-valve-flip-top-cap/full.webp",
+    "categories": ["plastic", "squeeze"],
+    "description": "Model A72 is a compact 183 mL clear PET honey squeeze bottle paired with a red PP flip-top dispensing cap and optional silicone valve. It suits approximately 250 g reference honey fills and supports selectable liner, decoration and export-packing routes.",
+    "volume": "183 mL",
+    "honeyWeight": "Approx. 250 g reference fill",
+    "neck": "42-400",
+    "gallery": [],
+    "variants": [{"model":"A72","volume":"183 mL","honeyWeight":"Approx. 250 g reference fill","neck":"42-400","closure":"Red PP flip-top dispensing cap with optional silicone valve; select and validate one liner route","image":"/assets/honey-gallery/183ml-clear-pet-honey-squeeze-bottle-red-silicone-valve-flip-top-cap/full.webp","imageKind":"Dimensioned product image; confirm the approved bottle, optional valve and complete closure assembly","specId":"A72-183"}],
+    "closure": "Red PP flip-top dispensing cap with optional silicone valve; select and validate one liner route",
+    "imageKind": "Dimensioned product image; confirm the approved bottle, optional valve and complete closure assembly",
+    "specNotes": "Water and brimful capacities are volume references. Confirm the saleable honey net weight, complete 42-400 fit, silicone-valve requirement, dispensing flow, selected liner, leakage, filling temperature and decoration with the intended honey and approved assembled sample."
+  },
+  {
     "slug": "357ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap",
     "title": "357 mL Clear PET Honey Squeeze Bottle with Yellow Pointed-Nozzle Cap",
     "model": "A53",

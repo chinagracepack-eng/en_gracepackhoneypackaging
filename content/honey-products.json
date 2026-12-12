@@ -1,5 +1,22 @@
 [
   {
+    "slug": "375ml-clear-pet-honey-squeeze-bottle-orange-pointed-nozzle-cap",
+    "title": "375 mL Clear PET Honey Squeeze Bottle with Orange Pointed-Nozzle Cap",
+    "model": "A54",
+    "material": "PET",
+    "image": "/assets/honey-gallery/375ml-clear-pet-honey-squeeze-bottle-orange-pointed-nozzle-cap/full.webp",
+    "categories": ["plastic", "squeeze"],
+    "description": "Model A54 is a 375 mL clear PET honey squeeze bottle with a cylindrical body, honeycomb-textured base and an orange PP pointed-nozzle cap. Its 41-410 finish suits honey, sauces and compatible viscous foods.",
+    "volume": "375 mL",
+    "honeyWeight": "Confirm with actual honey density and fill level",
+    "neck": "41-410",
+    "gallery": [],
+    "variants": [{"model":"A54","volume":"375 mL","honeyWeight":"Confirm with actual honey density and fill level","neck":"41-410","closure":"Orange PP pointed-nozzle dispensing cap with listed foamed foil liner","image":"/assets/honey-gallery/375ml-clear-pet-honey-squeeze-bottle-orange-pointed-nozzle-cap/full.webp","imageKind":"Dimensioned product image; confirm the approved bottle, cap and liner with a physical sample","specId":"A54-375"}],
+    "closure": "Orange PP pointed-nozzle dispensing cap with listed foamed foil liner",
+    "imageKind": "Dimensioned product image; confirm the approved bottle, cap and liner with a physical sample",
+    "specNotes": "Water and brimful capacities are volume references. No honey net weight is stated on the source specification. Confirm saleable net weight, complete 41-410 fit, liner compatibility, cap application torque, nozzle flow, leakage, filling temperature, label fit and transport performance with the intended honey or sauce and an approved assembled sample. Reference MOQ is 5,000 pieces."
+  },
+  {
     "slug": "183ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap",
     "title": "183 mL Clear PET Honey Squeeze Bottle with Yellow Pointed-Nozzle Cap",
     "model": "A52",

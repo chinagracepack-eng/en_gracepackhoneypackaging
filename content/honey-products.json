@@ -1,5 +1,22 @@
 [
   {
+    "slug": "498ml-clear-pet-honey-jar-black-perforated-screw-cap",
+    "title": "498 mL Clear PET Honey Jar with Black Perforated Screw Cap",
+    "model": "AD-10",
+    "material": "PET",
+    "image": "/assets/honey-gallery/498ml-clear-pet-honey-jar-black-perforated-screw-cap/full.webp",
+    "categories": ["plastic", "plastic-jars"],
+    "description": "Model AD-10 is a restricted Felice private-mould 498 mL clear PET honey jar with a barrel-inspired ribbed profile and black PP perforated screw cap. Its wide 63 mm finish and centre opening require complete pack validation.",
+    "volume": "498 mL",
+    "honeyWeight": "Confirm with actual honey density and fill level",
+    "neck": "63 mm reference",
+    "gallery": [],
+    "variants": [{"model":"AD-10","volume":"498 mL","honeyWeight":"Confirm with actual honey density and fill level","neck":"63 mm reference","closure":"Black PP ribbed screw cap with central straw-marked opening; select and validate one liner route","image":"/assets/honey-gallery/498ml-clear-pet-honey-jar-black-perforated-screw-cap/full.webp","imageKind":"Dimensioned product image; confirm private-mould authorisation and the approved jar, cap, liner and centre-opening use","specId":"AD-10-498"}],
+    "closure": "Black PP ribbed screw cap with central straw-marked opening; select and validate one liner route",
+    "imageKind": "Dimensioned product image; confirm private-mould authorisation and the approved jar, cap, liner and centre-opening use",
+    "specNotes": "Restricted Felice private-mould model; the source sheet states not for sale. Water and brimful capacities are volume references. No honey net weight is stated. Confirm authorisation, saleable net weight, complete 63 mm fit, centre-opening use, liner compatibility, cap application torque, leakage, filling temperature, label fit and transport performance with an approved assembled sample. The source records conflicting 135 mm bottle and 134.48 mm assembled-height values. Reference MOQ is 5,000 pieces subject to authorisation."
+  },
+  {
     "slug": "375ml-clear-pet-honey-squeeze-bottle-orange-pointed-nozzle-cap",
     "title": "375 mL Clear PET Honey Squeeze Bottle with Orange Pointed-Nozzle Cap",
     "model": "A54",

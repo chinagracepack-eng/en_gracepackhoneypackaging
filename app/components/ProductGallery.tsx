@@ -63,8 +63,15 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
   const isA52=slug==='183ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap';
   const isA54=slug==='375ml-clear-pet-honey-squeeze-bottle-orange-pointed-nozzle-cap';
   const isAD10=slug==='498ml-clear-pet-honey-jar-black-perforated-screw-cap';
-  const isLatestTemplate=isA71||isF001||isFD95||isG02||isG09||isG104||isG105||isG109||isG111||isG112||isG12||isG35||isG41_230||isG017||isGF018||isGF019||isGF037||isSPP0519||isSPP0819||isSPP1651||isSPP2051||isSPP2279||isSPP2827||isSPP2848||isG107||isG113||isKH2||isA26||isA53||isA72||isSPP1230||isSPP1468||isSPP1642||isSPP1712||isA421||isA51||isA52||isA54||isAD10;
-  const views=isAD10
+  const isAD4=slug==='220ml-clear-pet-honey-jar-gold-57mm-screw-lid';
+  const isLatestTemplate=isA71||isF001||isFD95||isG02||isG09||isG104||isG105||isG109||isG111||isG112||isG12||isG35||isG41_230||isG017||isGF018||isGF019||isGF037||isSPP0519||isSPP0819||isSPP1651||isSPP2051||isSPP2279||isSPP2827||isSPP2848||isG107||isG113||isKH2||isA26||isA53||isA72||isSPP1230||isSPP1468||isSPP1642||isSPP1712||isA421||isA51||isA52||isA54||isAD10||isAD4;
+  const views=isAD4
+    ? [
+        {key:'full',label:'Product Detail',detail:'dimensioned AD-4 220 mL clear PET rounded honey jar with gold 57 mm screw lid'},
+        {key:'closure',label:'Lid Detail',detail:'gold PP GZ-75 screw lid with 60 mm outside-diameter and 16 mm height references'},
+        {key:'application',label:'Honey Application',detail:'AD-4 clear PET rounded jar filled with amber honey and fitted with a gold screw lid in a bright breakfast setting'}
+      ]
+    : isAD10
     ? [
         {key:'full',label:'Product Detail',detail:'dimensioned AD-10 498 mL clear PET barrel-profile honey jar with black perforated screw cap'},
         {key:'closure',label:'Closure Detail',detail:'black ribbed PP screw cap with central straw-marked opening, 65.42 mm diameter and 17.04 mm height references'},
@@ -303,7 +310,7 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
   const active=views[selected];
   const source=(key:string)=>`/assets/honey-gallery/${slug}/${key}.webp`;
   const fullWidth=isF001?1024:1254;
-  const assetVersion=isAD10?'20261212q':isA54?'20261212p':isA52?'20261212o':isA51?'20261212n':isA421?'20261212m':isSPP1712?'20261212l':isSPP1642?'20261212k':isSPP1468?'20261212j':isSPP1230?'20261212i':isA72?'20261212h':isA53?'20261212g':isA26?'20261212f':isKH2?'20261212e':isG113?'20261212d':isG107?'20261212c':isSPP2848?'20261212b':isSPP2827?'20261212a':isSPP2279?'20261211m':isSPP2051?'20261211l':isSPP1651?'20261211k':isSPP0819?'20261211j':isSPP0519?'20261211i':isGF037?'20261211h':isGF019?'20261211g':isGF018?'20261211f':isG017?'20261211e':isG41_230?'20261211d':isG35?'20261211c':isG104||isG105||isG109||isG111||isG112||isG12?'20261211b':'20261209d';
+  const assetVersion=isAD4?'20261212r':isAD10?'20261212q':isA54?'20261212p':isA52?'20261212o':isA51?'20261212n':isA421?'20261212m':isSPP1712?'20261212l':isSPP1642?'20261212k':isSPP1468?'20261212j':isSPP1230?'20261212i':isA72?'20261212h':isA53?'20261212g':isA26?'20261212f':isKH2?'20261212e':isG113?'20261212d':isG107?'20261212c':isSPP2848?'20261212b':isSPP2827?'20261212a':isSPP2279?'20261211m':isSPP2051?'20261211l':isSPP1651?'20261211k':isSPP0819?'20261211j':isSPP0519?'20261211i':isGF037?'20261211h':isGF019?'20261211g':isGF018?'20261211f':isG017?'20261211e':isG41_230?'20261211d':isG35?'20261211c':isG104||isG105||isG109||isG111||isG112||isG12?'20261211b':'20261209d';
   const imageSource=(key:string)=>isLatestTemplate?`${source(key)}?v=${assetVersion}`:source(key);
   const imageSourceSet=(key:string)=>isLatestTemplate
     ? `/assets/honey-gallery/${slug}/${key}-480.webp?v=${assetVersion} 480w, /assets/honey-gallery/${slug}/${key}-768.webp?v=${assetVersion} 768w, ${source(key)}?v=${assetVersion} ${fullWidth}w`

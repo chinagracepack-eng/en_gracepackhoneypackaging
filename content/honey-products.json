@@ -1,5 +1,22 @@
 [
   {
+    "slug": "290ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap",
+    "title": "290 mL Clear PET Honey Squeeze Bottle with Yellow Pointed-Nozzle Cap",
+    "model": "A26",
+    "material": "PET",
+    "image": "/assets/honey-gallery/290ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap/full.webp",
+    "categories": ["plastic", "squeeze"],
+    "description": "Model A26 is a tapered 290 mL clear PET honey squeeze bottle paired with a yellow PP GZ-43 pointed-nozzle cap and transparent protective overcap. It suits approximately 400 g reference honey fills and supports selectable liner, decoration and export-packing routes.",
+    "volume": "290 mL",
+    "honeyWeight": "Approx. 400 g reference fill",
+    "neck": "30 mm finish reference",
+    "gallery": [],
+    "variants": [{"model":"A26","volume":"290 mL","honeyWeight":"Approx. 400 g reference fill","neck":"30 mm finish reference","closure":"Yellow GZ-43 pointed-nozzle cap with transparent overcap; select and validate one liner route","image":"/assets/honey-gallery/290ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap/full.webp","imageKind":"Dimensioned product image; complete pack and label area require sample approval","specId":"A26-290"}],
+    "closure": "Yellow GZ-43 pointed-nozzle cap with transparent overcap; select and validate one liner route",
+    "imageKind": "Dimensioned product image; complete pack and label area require sample approval",
+    "specNotes": "Capacity and honey weight are references. The source records a 30 mm finish and 30/33.5 mm neck diameters but also includes a conflicting 26 mm opening note; confirm the complete physical assembly. Validate outlet flow, cap retention, selected liner, leakage, filling temperature, decoration and transport before production."
+  },
+  {
     "slug": "952ml-clear-pet-honey-bottle-yellow-wide-dispensing-cap",
     "title": "952 mL Clear PET Honey Bottle with Yellow Wide Dispensing Cap",
     "model": "KH-2",

@@ -1,82 +1,41 @@
-import Link from 'next/link';
-import { ArrowRight } from "lucide-react";
+import Link from "next/link";
 
-const overview:[string,string][]=[
- ['Designed for','Compact branded honey packs that need an easy-to-grip squeeze bottle, a defined label panel and direct flip-top dispensing.'],
- ['Functional focus','Approximately 250 g reference honey fill, ribbed sidewalls, 28-400 neck and a matched PP flip-top closure.'],
- ['Available customization','Bottle and cap color review, label-panel sizing, outlet selection, samples and export-carton planning.']
-];
+const related = [
+  {href:"/products/183ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap/",image:"/assets/honey-gallery/183ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap/full.webp",meta:"PET · 183 mL",title:"183 mL PET Pointed-Nozzle Bottle",text:"A tapered clear PET bottle with a yellow directional dispensing cap."},
+  {href:"/products/183ml-clear-pet-honey-squeeze-bottle-red-silicone-valve-flip-top-cap/",image:"/assets/honey-gallery/183ml-clear-pet-honey-squeeze-bottle-red-silicone-valve-flip-top-cap/full.webp",meta:"PET · 183 mL",title:"183 mL PET Red Valve-Cap Bottle",text:"A straight-sided squeeze bottle with a protected red silicone valve closure."},
+  {href:"/products/225ml-clear-pet-honey-squeeze-bottle-dual-colour-silicone-valve-cap/",image:"/assets/honey-gallery/225ml-clear-pet-honey-squeeze-bottle-dual-colour-silicone-valve-cap/full.webp",meta:"PET · 225 mL",title:"225 mL PET Silicone-Valve Bottle",text:"A slim clear PET pack with a protected dual-colour valve closure."},
+] as const;
 
-const specifications:[string,string,string][]=[
- ['Product model','G-07','Quote and sample the G-07 bottle body and its selected cap as one assembly.'],
- ['Water capacity','180 ml','Use the catalog capacity as a volume reference; establish the production honey fill by weight.'],
- ['Reference honey fill','Approx. 250 g','Confirm final net weight and headspace with the actual honey, fill temperature and label declaration.'],
- ['Bottle and cap materials','Clear PET bottle with matched PP flip-top cap','Confirm bottle color, cap color, dispensing outlet and any liner or seal in the quotation.'],
- ['Neck finish','28-400; 28 mm mouth reference','Approve thread engagement, sealing-land contact, plug clearance and reclosure on the assembled sample.'],
- ['Bottle dimensions','134 mm overall height; 123 mm body height; approx. 77 mm width × 35 mm depth','Use the approved drawing and physical sample for line guides, shelf planning and artwork.'],
- ['Body and label area','Oval ribbed body with a flat front label panel','Measure the physical panel and keep artwork clear of the curved shoulders and ribbed grip zones.'],
- ['Dispensing setup','Flip-top outlet selected with the approved cap','Test flow, cutoff, hinge clearance and resealing with the intended honey viscosity.'],
- ['MOQ and carton packing','Confirmed with the selected color, cap and order route','Carton count, dimensions and weights are issued with the approved bottle-and-cap specification.'],
- ['Filling conditions','Cold or validated warm fill; this stock PET bottle is not specified here as a hot-fill pack','Share filling temperature, nozzle diameter and line speed so the filled sample can be checked before production.']
-];
+const info = [
+  ["Part Number","G-07"],["Water / Brimful Capacity","183 mL / 190 mL"],["Honey Net Weight","Confirm with actual honey density, temperature, headspace and fill level"],["Bottle / Cap Material","Clear PET / yellow PP with silicone valve"],
+  ["Bottle / Cap Weight","21.8 g ± 1 g / 4.5 g ± 0.5 g"],["Bottle / Shoulder Height","123.2 mm / 106.6 mm"],["Assembled Height","Approximately 134 mm"],["Assembled Envelope","Approximately H134 × W77.4 × F34.5 mm; C31 finish reference"],
+  ["Neck Finish","31-400"],["Recorded Neck Inner / Outer Diameter","31 / 33.4 mm"],["Closure","Yellow PP flip-top cap with silicone dispensing valve"],["Closure Envelope","Approximately H20 × Ø33.4 mm"],
+  ["Liner Route","PET-backed foamed aluminium-foil liner listed; validate for the intended product"],["Label Reference","Irregular panel; final usable area and die line require sample approval"],["Recommended Contents","Honey, sauces and compatible high-viscosity liquids"],["Recommended Filling Temperature","Below 60°C / 140°F"],
+  ["Maximum Bottle Temperature","Approximately 67°C / 153°F"],["Bottle Case Pack / Carton","420 bottles / 71 × 50 × 40 cm"],["Cap Case Pack / Carton","2,000 caps / 50 × 40 × 28 cm"],["Reference MOQ","5,000 pieces"],
+] as const;
 
-const packagingLinks:[string,string,string][]=[
- ['More Honey Squeeze Bottles','Compare ribbed, bear, pointed-nozzle and inverted PET dispensing formats.','/honey-squeeze-bottles/'],
- ['Honey Caps, Lids & Seals','Review compatible flip-top caps, outlets, liners and sealing options.','/honey-jar-lids-and-caps/'],
- ['Custom Honey Packaging','Plan colors, labels, samples or a custom bottle route when a stock model does not fit.','/custom-honey-packaging/'],
- ['Quality & Documents','Review available manufacturing certificates and PET or PP sample reports.','/quality/']
-];
+const benefits = [
+  "183 mL water capacity with approximately 190 mL brimful capacity",
+  "Compact oval body gives the bottle a broad front presentation and comfortable squeeze profile",
+  "Clear PET presents honey colour and fill level",
+  "Yellow silicone valve supports controlled dispensing and cleaner cut-off",
+  "Hinged flip-top keeps the dispensing outlet covered between uses",
+  "31-400 finish and matched closure are specified as one G-07 assembly",
+  "Bottle or cap colours, labels, silk screen, heat transfer and shrink decoration are listed options",
+] as const;
 
-const programs:[string,string][]=[
- ['Honey brands','A compact upright squeeze format with grip ribs and a front label panel for branded shelf lines.'],
- ['Contract packers','A defined bottle-and-cap assembly that can be tested for filling, capping, labeling and repeat production.'],
- ['Importers and packaging distributors','A stock-model route with model-specific dimensions, closure matching and sample approval.'],
- ['Private-label honey lines','A coordinated bottle, cap color, label area and packing specification prepared around the target fill.']
-];
-
-const support:[string,string[]][]=[
- ['Applications',['Approx. 250 g honey packs','Upright squeeze dispensing','Compact branded shelf lines','Contract filling programs']],
- ['Key features',['Clear PET oval body','Ribbed side grip','Flat front label panel','28-400 matched flip-top']],
- ['Customization',['Bottle and cap color review','Label-panel sizing','Outlet and seal confirmation','Sample and carton planning']]
-];
-
-const advantages:[string,string][]=[
- ['Stock G-07 bottle route','Begin with the existing 180 ml model before considering the time and cost of new tooling.'],
- ['Matched body and closure','We coordinate the PET body, 28-400 neck, PP flip-top and any liner or seal as one assembly.'],
- ['Honey-specific dispensing trial','Fill with your honey to assess squeeze force, flow rate, cutoff, reclosure and leakage.'],
- ['Grip and recovery checks','Repeated squeezes confirm that the ribbed body returns without permanent creasing or loss of shelf stability.'],
- ['Label and line planning','Use the approved sample and dimensions to set artwork, filling-nozzle position, guides and cap application.']
-];
-
-const questions:[string,string][]=[
- ['How much honey does the 180 ml bottle hold?','The catalog reference is approximately 250 g. Final net weight depends on honey density, temperature and required headspace, so confirm it with a filling trial.'],
- ['Does every 28-400 flip-top fit this bottle?','No. Thread engagement, sealing surface, cap depth, plug clearance and outlet geometry must be checked on the G-07 assembled sample.'],
- ['How should the front label be sized?','Keep the label within the flat panel and away from the ribs and curved shoulder. Approve the final outline on the physical bottle before printing.'],
- ['Can the bottle run on an automatic filling line?','Yes, subject to a line trial. Check bottle handling, nozzle centering, fill speed, cap application and label placement with production equipment.'],
- ['What should be tested before ordering?','Test fill weight, headspace, grip, squeeze recovery, honey flow, cutoff, cap resealing, filled-pack leakage and carton protection.']
-];
-
-const related:[string,string,string,string,string][]=[
- ['/products/pet-honey-bear-bottle-320ml/','/assets/honey-gallery/pet-honey-bear-bottle-320ml/full-768.webp','PET · 320 ML','320 ml PET Honey Bear Bottle','A larger clear PET bear bottle with an approximate 450 g reference honey fill.'],
- ['/products/pet-honey-bear-bottle-250ml/','/assets/honey-gallery/pet-honey-bear-bottle-250ml/full-768.webp','PET · 250 ML','250 ml PET Honey Bear Bottle','A compact molded bear format with an approximate 350 g reference honey fill.'],
- ['/products/hexagon-honey-squeeze-bottle-360ml/','/assets/honey-gallery/hexagon-honey-squeeze-bottle-360ml/full-768.webp','PET · 360 ML','360 ml Hexagon Honey Squeeze Bottle','A faceted 500 g-class PET bottle with broad panels and a pointed dispensing cap.'],
- ['/products/pointed-cap-honey-bottles/','/assets/honey-gallery/pointed-cap-honey-bottles/full-768.webp','PET · MULTIPLE SIZES','Pointed-Cap PET Honey Bottles','Round and tapered bottle formats for controlled directional honey dispensing.']
-];
-
-export default function RibbedBottle180Detail(){return <div className="bear320-detail">
- <section className="bear320-section bear320-overview" id="overview"><div className="wrap"><p className="section-label">PRODUCT OVERVIEW</p><h2>180 ml Ribbed Honey Squeeze Bottle: Uses, Closure & Custom Options</h2><p className="bear320-lead">Model G-07 combines a clear oval PET body, ribbed side grips, a flat front label panel and matched flip-top closure for compact honey packs. We begin with the target net weight and filling conditions, then confirm the cap, artwork and export pack around one approved bottle sample.</p><div className="bear320-three-grid">{overview.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
-
- <section className="bear320-section bear320-specifications" id="specifications"><div className="wrap"><p className="section-label">PRODUCT SPECIFICATIONS</p><h2>180 ml Ribbed Honey Squeeze Bottle Specifications</h2><p className="bear320-lead">The confirmed dimensions below come from Gracepack’s product record for model G-07. Commercial and packing fields without an approved value remain order-confirmation items rather than estimated claims.</p><div className="bear320-table-wrap" role="region" aria-label="180 ml ribbed honey squeeze bottle specifications" tabIndex={0}><table><thead><tr><th>Specification</th><th>Available specification</th><th>Order confirmation</th></tr></thead><tbody>{specifications.map(([name,value,confirmation])=><tr key={name}><th scope="row">{name}</th><td>{value}</td><td>{confirmation}</td></tr>)}</tbody></table></div></div></section>
-
- <section className="bear320-section bear320-explore"><div className="wrap bear320-explore-layout"><div><p className="section-label">EXPLORE PACKAGING OPTIONS</p><h2>Explore Related Honey Packaging Solutions</h2></div><div className="bear320-link-grid">{packagingLinks.map(([title,text,href])=><Link href={href} key={href}><div><h3>{title}</h3><p>{text}</p></div><ArrowRight className="bear320-link-arrow" aria-hidden="true" /></Link>)}</div></div></section>
-
- <section className="bear320-section bear320-programs" id="application"><div className="wrap bear320-program-layout"><div><p className="section-label">BEST-FIT USE</p><h2>180 ml Ribbed Honey Bottle Programs We Supply</h2><p>We supply the G-07 as a defined PET body-and-cap set for honey brands, contract packers, importers and private-label programs. The compact oval footprint, grip ribs and front label panel support direct squeeze dispensing without relying on a novelty-shaped bottle.</p></div><div className="bear320-program-grid">{programs.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
-
- <section className="bear320-section bear320-support"><div className="wrap bear320-three-grid">{support.map(([title,items])=><article key={title}><h2>{title}</h2><ul>{items.map(item=><li key={item}>{item}</li>)}</ul></article>)}</div></section>
-
- <section className="bear320-section bear320-advantages" id="product-quality"><div className="wrap bear320-advantage-layout"><div><p className="section-label">GRACEPACK ADVANTAGES</p><h2>Why Source the 180 ml Ribbed Honey Bottle from Gracepack</h2><p>We coordinate the G-07 bottle body, matched closure, sample checks, label reference and export packing as one product specification. This gives filling trials, production and repeat orders a clear approved reference.</p></div><div className="bear320-advantage-grid">{advantages.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
-
- <section className="bear320-section bear320-faq" id="ordering"><div className="wrap"><div className="bear320-centered"><h2>180 ml Ribbed Honey Squeeze Bottle FAQ</h2></div><div className="bear320-faq-grid">{questions.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
-
- <section className="bear320-section bear320-related"><div className="wrap"><div className="bear320-centered"><h2>Related Products</h2></div><div className="bear320-related-grid">{related.map(([href,image,meta,title,text])=><Link href={href} key={href}><img src={image} width="768" height="512" loading="lazy" alt={title}/><div><p className="meta">{meta}</p><h3>{title}</h3><p>{text}</p><span className="text-link">View specifications</span></div></Link>)}</div></div></section>
- </div>}
+export default function RibbedBottle180Detail(){return <>
+  <section className="a71-specification-region" id="specifications" aria-labelledby="g07-specifications-heading"><div className="wrap a71-specification-shell">
+    <nav className="a71-specification-tabs" aria-label="G-07 product information"><a className="active" href="#specifications">Specifications</a></nav>
+    <div className="a71-specification-panel"><article className="a71-product-copy">
+      <section><h2 id="g07-specifications-heading">Product Specifications</h2><p>Model G-07 is a compact 183 mL clear PET honey squeeze bottle supplied with a yellow PP flip-top cap and silicone dispensing valve. Its oval profile, transparent body and covered valve suit honey, sauces and other compatible high-viscosity liquids where controlled, direct dispensing is important.</p><p>The stated 183 mL capacity is measured with water and brimful capacity is approximately 190 mL. No honey net weight is stated on the source specification. Final saleable net weight must be confirmed with the customer&apos;s honey density, temperature, headspace and approved fill level.</p></section>
+      <section><h3>Key Benefits</h3><ul>{benefits.map(x=><li key={x}>{x}</li>)}</ul></section>
+      <section><h3>Compact Oval Bottle and Label Area</h3><p>The assembled pack is approximately 134 mm high, 77.4 mm wide and 34.5 mm deep. The bottle itself is approximately 123.2 mm high, with the shoulder at about 106.6 mm. This low, broad format is easy to grip while giving the filled honey a generous front-facing presentation.</p><p>The source identifies the label area as irregular rather than supplying a rectangular maximum size. Confirm the usable panel, curvature, seam allowance, label material, adhesion and final die line on an approved physical sample before artwork release.</p></section>
+      <section><h3>Yellow Silicone-Valve Flip-Top Cap</h3><p>The matched closure is a yellow PP flip-top cap with a silicone dispensing valve, approximately 20 mm high and 33.4 mm in outside diameter. The source records a 31-400 finish and neck inner / outer diameter values of 31 / 33.4 mm. The listed closure assembly includes the valve and liner.</p><p>Confirm thread fit, application torque, hinge cycling, valve opening force, flow rate, cut-off, inversion and leakage resistance with the intended honey viscosity and temperature before production. The source warns that a pressure-sensitive liner should not be used as the primary liquid seal for honey, other liquids or high-oil condiments.</p></section>
+      <section><h3>PET Material and Temperature Limits</h3><p>The PET bottle weighs approximately 21.8 g and the closure approximately 4.5 g. Keep machine filling below <strong>60°C / 140°F</strong>; the recorded maximum bottle-temperature reference is approximately <strong>67°C / 153°F</strong>. This pack is not intended for hot filling. Protect empty PET bottles from prolonged sunlight, temperatures above about 35°C / 95°F and heavy stacking pressure.</p></section>
+      <section><h3>Packing and Customisation</h3><p>Reference bottle packing is 420 pieces per 71 × 50 × 40 cm carton. Reference cap packing is 2,000 pieces per 50 × 40 × 28 cm carton. Reconfirm carton counts, dimensions and gross / net weights with the final bottle-and-cap order before shipping documents are issued.</p><p>Listed customisation routes include bottle or cap colours, labels, silk-screen printing, heat-transfer printing and shrink decoration. For a quote, include the intended contents, target net weight, quantity, decoration, destination port and delivery date.</p></section>
+      <div className="a71-detail-cta" id="ordering"><p>Share your honey density, target net weight and dispensing requirements so we can validate the complete G-07 bottle, liner and valve-cap combination.</p><div><a href="#product-inquiry">Request a Quote</a><a href="#product-inquiry">Request Samples</a><a href="#product-inquiry">Discuss Valve Tests</a></div></div>
+    </article><aside className="a71-additional-information" aria-labelledby="g07-additional-heading"><h2 id="g07-additional-heading">Additional Information</h2><div className="a71-spec-table-wrap"><table><tbody>{info.map(([l,v])=><tr key={l}><th scope="row">{l}</th><td>{v}</td></tr>)}</tbody></table></div></aside></div>
+  </div></section>
+  <section className="a71-related-section" aria-labelledby="g07-related-heading"><div className="wrap"><div className="bear320-centered"><h2 id="g07-related-heading">Related PET Honey Squeeze Bottles</h2></div><div className="a71-related-grid">{related.map(p=><Link href={p.href} key={p.href}><img src={p.image} width="768" height="512" loading="lazy" alt={p.title}/><div><p className="meta">{p.meta}</p><h3>{p.title}</h3><p>{p.text}</p><span className="text-link">View specifications</span></div></Link>)}</div></div></section>
+</>}

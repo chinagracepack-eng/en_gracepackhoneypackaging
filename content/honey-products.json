@@ -852,31 +852,31 @@
   },
   {
     "slug": "ribbed-honey-squeeze-bottle-180ml",
-    "title": "180 ml Ribbed Honey Squeeze Bottle",
+    "title": "183 mL Clear PET Honey Squeeze Bottle with Yellow Silicone Valve Flip-Top Cap",
     "model": "G-07",
     "material": "PET",
-    "image": "squeeze-g07",
+    "image": "/assets/honey-gallery/ribbed-honey-squeeze-bottle-180ml/full.webp",
     "categories": ["plastic", "squeeze"],
-    "description": "Model G-07 is a clear 180 ml PET honey squeeze bottle with ribbed side grips, a flat front label panel and matched 28-400 PP flip-top cap. Its approximate 250 g reference honey fill suits compact branded honey packs; final net weight, headspace, label size, outlet configuration and carton packing are confirmed with the sample and quotation.",
-    "volume": "180 ml",
-    "honeyWeight": "250 g",
-    "neck": "28-400",
-    "gallery": ["squeeze-g07-use"],
+    "description": "Model G-07 is a 183 mL clear PET honey squeeze bottle with a compact oval body and a yellow PP flip-top cap containing a silicone dispensing valve. Water capacity is 183 mL and brimful capacity is approximately 190 mL. Final honey net weight, headspace, valve performance, label die line and sealing arrangement must be confirmed with the customer's honey and an approved filled sample.",
+    "volume": "183 mL",
+    "honeyWeight": "Confirm by filling trial",
+    "neck": "31-400",
+    "gallery": [],
     "variants": [
       {
         "model": "G-07",
-        "volume": "180 ml",
-        "honeyWeight": "250 g",
-        "neck": "28-400",
-        "closure": "PP cap",
-        "image": "catalog-g-07-59",
-        "imageKind": "Product image; confirm the selected product with a physical sample",
-        "specId": "59"
+        "volume": "183 mL",
+        "honeyWeight": "Confirm by filling trial",
+        "neck": "31-400",
+        "closure": "Yellow PP flip-top cap with silicone valve",
+        "image": "/assets/honey-gallery/ribbed-honey-squeeze-bottle-180ml/full.webp",
+        "imageKind": "Dimensioned product image; confirm the approved bottle, valve closure, liner and filled-pack performance with a physical sample",
+        "specId": "G-07-183"
       }
     ],
-    "closure": "PP cap",
-    "imageKind": "Product image; confirm the selected product with a physical sample",
-    "specNotes": "Catalog capacities are reference values. Each model is quoted and sampled separately; request its drawing and assembled closure before approval."
+    "closure": "Yellow PP flip-top cap with silicone valve",
+    "imageKind": "Dimensioned product image; confirm the approved bottle, valve closure, liner and filled-pack performance with a physical sample",
+    "specNotes": "Water capacity is 183 mL and brimful capacity is approximately 190 mL. Final honey net weight and valve performance depend on honey density, temperature, headspace and fill level; approve the complete bottle, cap, valve and liner assembly before production."
   },
   {
     "slug": "hexagon-honey-squeeze-bottle-360ml",

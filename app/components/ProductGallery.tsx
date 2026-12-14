@@ -69,8 +69,15 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
   const isFD98=slug==='750ml-clear-pet-honey-jar-white-82mm-tamper-evident-cap';
   const isFD99=slug==='170ml-clear-pet-honey-jar-black-57mm-tamper-evident-cap';
   const isFD99Z=slug==='170ml-brown-pet-honey-jar-black-57mm-tamper-evident-cap';
-  const isLatestTemplate=isA71||isF001||isFD95||isG02||isG09||isG104||isG105||isG109||isG111||isG112||isG12||isG35||isG41_230||isG017||isGF018||isGF019||isGF037||isSPP0519||isSPP0819||isSPP1651||isSPP2051||isSPP2279||isSPP2827||isSPP2848||isG107||isG113||isKH2||isA26||isA53||isA72||isSPP1230||isSPP1468||isSPP1642||isSPP1712||isA421||isA51||isA52||isA54||isAD10||isAD4||isF003||isFD85||isFD98||isFD99||isFD99Z;
-  const views=isFD99Z
+  const isG07=slug==='ribbed-honey-squeeze-bottle-180ml';
+  const isLatestTemplate=isA71||isF001||isFD95||isG02||isG09||isG104||isG105||isG109||isG111||isG112||isG12||isG35||isG41_230||isG017||isGF018||isGF019||isGF037||isSPP0519||isSPP0819||isSPP1651||isSPP2051||isSPP2279||isSPP2827||isSPP2848||isG107||isG113||isKH2||isA26||isA53||isA72||isSPP1230||isSPP1468||isSPP1642||isSPP1712||isA421||isA51||isA52||isA54||isAD10||isAD4||isF003||isFD85||isFD98||isFD99||isFD99Z||isG07;
+  const views=isG07
+    ? [
+        {key:'full',label:'Product Detail',detail:'dimensioned G-07 183 mL clear PET oval honey squeeze bottle with yellow silicone-valve flip-top cap'},
+        {key:'closure',label:'Closure Detail',detail:'yellow PP 31-400 flip-top cap with silicone dispensing valve, 33.4 mm outside-diameter and 20 mm height references'},
+        {key:'application',label:'Honey Application',detail:'G-07 clear PET oval squeeze bottle filled with amber honey beside pancakes in a bright breakfast setting'}
+      ]
+    : isFD99Z
     ? [
         {key:'full',label:'Product Detail',detail:'dimensioned FD-99Z 170 mL brown PET cylindrical honey jar with black 57 mm GZ-89 tamper-evident screw cap'},
         {key:'closure',label:'Cap Detail',detail:'black PE GZ-89 tamper-evident screw cap with 62 mm outside-diameter and 20 mm height references'},
@@ -345,7 +352,7 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
   const active=views[selected];
   const source=(key:string)=>`/assets/honey-gallery/${slug}/${key}.webp`;
   const fullWidth=isF001?1024:1254;
-  const assetVersion=isFD98?'20261212u':isFD85?'20261212t':isF003?'20261212s':isAD4?'20261212r':isAD10?'20261212q':isA54?'20261212p':isA52?'20261212o':isA51?'20261212n':isA421?'20261212m':isSPP1712?'20261212l':isSPP1642?'20261212k':isSPP1468?'20261212j':isSPP1230?'20261212i':isA72?'20261212h':isA53?'20261212g':isA26?'20261212f':isKH2?'20261212e':isG113?'20261212d':isG107?'20261212c':isSPP2848?'20261212b':isSPP2827?'20261212a':isSPP2279?'20261211m':isSPP2051?'20261211l':isSPP1651?'20261211k':isSPP0819?'20261211j':isSPP0519?'20261211i':isGF037?'20261211h':isGF019?'20261211g':isGF018?'20261211f':isG017?'20261211e':isG41_230?'20261211d':isG35?'20261211c':isG104||isG105||isG109||isG111||isG112||isG12?'20261211b':'20261209d';
+  const assetVersion=isG07?'20261214a':isFD98?'20261212u':isFD85?'20261212t':isF003?'20261212s':isAD4?'20261212r':isAD10?'20261212q':isA54?'20261212p':isA52?'20261212o':isA51?'20261212n':isA421?'20261212m':isSPP1712?'20261212l':isSPP1642?'20261212k':isSPP1468?'20261212j':isSPP1230?'20261212i':isA72?'20261212h':isA53?'20261212g':isA26?'20261212f':isKH2?'20261212e':isG113?'20261212d':isG107?'20261212c':isSPP2848?'20261212b':isSPP2827?'20261212a':isSPP2279?'20261211m':isSPP2051?'20261211l':isSPP1651?'20261211k':isSPP0819?'20261211j':isSPP0519?'20261211i':isGF037?'20261211h':isGF019?'20261211g':isGF018?'20261211f':isG017?'20261211e':isG41_230?'20261211d':isG35?'20261211c':isG104||isG105||isG109||isG111||isG112||isG12?'20261211b':'20261209d';
   const imageSource=(key:string)=>isLatestTemplate?`${source(key)}?v=${assetVersion}`:source(key);
   const imageSourceSet=(key:string)=>isLatestTemplate
     ? `/assets/honey-gallery/${slug}/${key}-480.webp?v=${assetVersion} 480w, /assets/honey-gallery/${slug}/${key}-768.webp?v=${assetVersion} 768w, ${source(key)}?v=${assetVersion} ${fullWidth}w`

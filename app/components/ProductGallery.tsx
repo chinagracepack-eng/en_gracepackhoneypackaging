@@ -68,8 +68,15 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
   const isFD85=slug==='325ml-clear-pet-honey-jar-white-63-410-tamper-evident-cap';
   const isFD98=slug==='750ml-clear-pet-honey-jar-white-82mm-tamper-evident-cap';
   const isFD99=slug==='170ml-clear-pet-honey-jar-black-57mm-tamper-evident-cap';
-  const isLatestTemplate=isA71||isF001||isFD95||isG02||isG09||isG104||isG105||isG109||isG111||isG112||isG12||isG35||isG41_230||isG017||isGF018||isGF019||isGF037||isSPP0519||isSPP0819||isSPP1651||isSPP2051||isSPP2279||isSPP2827||isSPP2848||isG107||isG113||isKH2||isA26||isA53||isA72||isSPP1230||isSPP1468||isSPP1642||isSPP1712||isA421||isA51||isA52||isA54||isAD10||isAD4||isF003||isFD85||isFD98||isFD99;
-  const views=isFD99
+  const isFD99Z=slug==='170ml-brown-pet-honey-jar-black-57mm-tamper-evident-cap';
+  const isLatestTemplate=isA71||isF001||isFD95||isG02||isG09||isG104||isG105||isG109||isG111||isG112||isG12||isG35||isG41_230||isG017||isGF018||isGF019||isGF037||isSPP0519||isSPP0819||isSPP1651||isSPP2051||isSPP2279||isSPP2827||isSPP2848||isG107||isG113||isKH2||isA26||isA53||isA72||isSPP1230||isSPP1468||isSPP1642||isSPP1712||isA421||isA51||isA52||isA54||isAD10||isAD4||isF003||isFD85||isFD98||isFD99||isFD99Z;
+  const views=isFD99Z
+    ? [
+        {key:'full',label:'Product Detail',detail:'dimensioned FD-99Z 170 mL brown PET cylindrical honey jar with black 57 mm GZ-89 tamper-evident screw cap'},
+        {key:'closure',label:'Cap Detail',detail:'black PE GZ-89 tamper-evident screw cap with 62 mm outside-diameter and 20 mm height references'},
+        {key:'application',label:'Honey Application',detail:'FD-99Z compact brown PET honey jar beside honeycomb and a wooden honey dipper in a warm sunlit setting'}
+      ]
+    : isFD99
     ? [
         {key:'full',label:'Product Detail',detail:'dimensioned FD-99 170 mL clear PET cylindrical honey jar with black 57 mm GZ-89 tamper-evident screw cap'},
         {key:'closure',label:'Cap Detail',detail:'black PE GZ-89 tamper-evident screw cap with 62 mm outside-diameter and 20 mm height references'},

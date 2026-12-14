@@ -1,5 +1,22 @@
 [
   {
+    "slug": "354ml-clear-pet-inverted-honey-squeeze-bottle-yellow-stand-up-flip-top-cap",
+    "title": "354 mL Clear PET Inverted Honey Squeeze Bottle with Yellow Stand-Up Flip-Top Cap",
+    "model": "G-32",
+    "material": "PET",
+    "image": "/assets/honey-gallery/354ml-clear-pet-inverted-honey-squeeze-bottle-yellow-stand-up-flip-top-cap/full.webp",
+    "categories": ["plastic", "squeeze", "inverted"],
+    "description": "Model G-32 is a 354 mL clear PET inverted honey squeeze bottle with a wide yellow PP stand-up flip-top cap. Water capacity is 354 mL and brimful capacity is approximately 364 mL. The cap-down format keeps honey close to the outlet for ready dispensing; final honey net weight, closure fit, outlet performance, label die line and filled-pack leakage must be approved with the customer's honey.",
+    "volume": "354 mL",
+    "honeyWeight": "Confirm with actual honey density and fill level",
+    "neck": "26 mm finish reference",
+    "gallery": [],
+    "variants": [{"model":"G-32","volume":"354 mL","honeyWeight":"Confirm with actual honey density and fill level","neck":"26 mm finish reference","closure":"Yellow PP wide stand-up flip-top dispensing cap; no liner listed","image":"/assets/honey-gallery/354ml-clear-pet-inverted-honey-squeeze-bottle-yellow-stand-up-flip-top-cap/full.webp","imageKind":"Dimensioned product image; confirm the approved bottle, closure, outlet and cap-down leakage performance with a physical filled sample","specId":"G-32-354"}],
+    "closure": "Yellow PP wide stand-up flip-top dispensing cap; no liner listed",
+    "imageKind": "Dimensioned product image; confirm the approved bottle, closure, outlet and cap-down leakage performance with a physical filled sample",
+    "specNotes": "Water and brimful capacities are volume references. No honey net weight is stated on the source specification. Confirm saleable net weight, complete 26 mm finish reference, closure application, outlet flow and cut-off, cap-down leakage, filling temperature, label fit and transport performance with the intended honey and an approved assembled sample. Reference MOQ is 5,000 pieces."
+  },
+  {
     "slug": "170ml-brown-pet-honey-jar-black-57mm-tamper-evident-cap",
     "title": "170 mL Brown PET Honey Jar with Black 57 mm Tamper-Evident Cap",
     "model": "FD-99Z",
@@ -1351,8 +1368,8 @@
     "material": "PET",
     "image": "catalog-g-106-32",
     "categories": ["plastic", "squeeze", "inverted"],
-    "description": "Choose from eight clear PET cap-down honey bottle models in 250–380 ml capacities. We match the selected body with its supporting PP closure, outlet or valve, label orientation and carton configuration, then test the assembled pack with your honey.",
-    "volume": "288 ml / 290 ml / 380 ml / 280 ml / 340 ml / 320 ml / 250 ml",
+    "description": "Choose from eight clear PET cap-down honey bottle models in 250–354 ml capacities. We match the selected body with its supporting PP closure, outlet or valve, label orientation and carton configuration, then test the assembled pack with your honey.",
+    "volume": "288 ml / 290 ml / 354 ml / 280 ml / 340 ml / 320 ml / 250 ml",
     "honeyWeight": "400 g / 500 g / 480 g / Confirm by filling trial / 460 g",
     "neck": "See model specifications",
     "gallery": [],
@@ -1379,13 +1396,13 @@
       },
       {
         "model": "G-32",
-        "volume": "380 ml",
-        "honeyWeight": "500 g",
-        "neck": "28-400",
-        "closure": "PP cap",
-        "image": "catalog-g-32-39",
-        "imageKind": "Product image; confirm the selected product with a physical sample",
-        "specId": "39"
+        "volume": "354 mL",
+        "honeyWeight": "Confirm with actual honey density and fill level",
+        "neck": "26 mm finish reference",
+        "closure": "Yellow PP wide stand-up flip-top cap",
+        "image": "/assets/honey-gallery/354ml-clear-pet-inverted-honey-squeeze-bottle-yellow-stand-up-flip-top-cap/full.webp",
+        "imageKind": "Dimensioned product image; confirm the selected bottle and closure with a filled sample",
+        "specId": "G-32-354"
       },
       {
         "model": "G-31",

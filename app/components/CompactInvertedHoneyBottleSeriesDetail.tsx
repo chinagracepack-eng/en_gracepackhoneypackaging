@@ -3,14 +3,14 @@ import { ArrowRight } from "lucide-react";
 
 const overview:[string,string][]=[
  ['Designed for','Honey brands, contract packers and packaging distributors that need cap-down PET bottles for gravity-fed, one-handed dispensing.'],
- ['Functional focus','Eight stock bodies from 250 to 380 ml with broad supporting closures, compact shelf footprints and model-specific label orientations.'],
+ ['Functional focus','Eight stock bodies from 250 to 354 ml with broad supporting closures, compact shelf footprints and model-specific label orientations.'],
  ['Available customization','Bottle and cap color review, outlet or valve selection, label-panel sizing, assembled samples, leakage trials and export-carton planning.']
 ];
 
 const specifications:[string,string,string][]=[
  ['G-106 · 288 ml','Approx. 400 g honey; 23 g PET body; 10 g PP cap; 62 × 44 mm body; 28 mm mouth reference; 28-400 neck','MOQ 10,000 pieces; 288 units per reference carton; 74.5 × 48.5 × 43.0 cm; 6.70 kg net / 8.20 kg gross. Recorded height notation requires reconfirmation, so height is withheld.'],
  ['G-104 · 290 ml','Approx. 400 g honey; 27.5 g PET body; 10 g PP cap; 143 mm overall height; 75 × 45 mm body; 28 mm mouth reference; 28-400 neck','MOQ 5,000 pieces; 300 units per reference carton; 76.5 × 43.5 × 47.0 cm; 8.10 kg net / 9.30 kg gross.'],
- ['G-32 · 380 ml','Approx. 500 g honey; 29 g PET body; 10 g PP cap; 160 mm overall height; 78 × 52 mm body; 28 mm mouth reference; 28-400 neck','MOQ confirmed with the quotation; 270 units per reference carton; 79.0 × 47.5 × 45.0 cm; 7.80 kg net / 9.30 kg gross.'],
+ ['G-32 · 354 mL','364 mL brimful capacity; honey net weight confirmed by filling trial; 28.9 g PET body; 10 g PP cap; 160.4 mm assembled height; 77.1 × 49.6 mm profile; 26 mm finish reference','MOQ 5,000 pieces; 270 bottles per 79.0 × 47.5 × 45.0 cm reference carton; 7.80 kg net / 9.30 kg gross. Wide yellow stand-up flip-top cap supplied separately at 550 caps per carton.'],
  ['G-31 · 280 ml','Approx. 400 g honey; 26 g PET body; 10 g PP cap; 150 mm overall height; 82 × 52 mm body; 28 mm mouth reference; 28-400 neck','MOQ confirmed with the quotation; 180 units per reference carton; 59.0 × 39.5 × 40.5 cm; 4.70 kg net / 6.20 kg gross.'],
  ['G-30 · 340 ml','Approx. 480 g honey; 29.5 g PET body; 10 g PP cap; 155 mm overall height; 86 × 48 mm body; 28 mm mouth reference; 28-400 neck','MOQ confirmed with the quotation; 180 units per reference carton; 72 × 50 × 33 cm; 7.02 kg net / 8.52 kg gross. Body height is withheld because the recorded value requires reconfirmation.'],
  ['YGS-SPP1120 · 320 ml','Reference honey fill confirmed by filling trial; 27.5 g PET body; 9 g PP cap; 165 mm overall height; 81 × 40 mm body; 28 mm mouth reference','MOQ 5,000 pieces; 336 units per reference carton; 71.0 × 51.0 × 48.0 cm; 9.20 kg net / 10.70 kg gross. Confirm the complete neck finish and closure assembly from the selected sample.'],
@@ -36,7 +36,7 @@ const programs:[string,string][]=[
 
 const support:[string,string[]][]=[
  ['Applications',['Approx. 400–500 g class honey packs','Cap-down gravity-fed dispensing','One-handed kitchen use','Contract filling programs']],
- ['Key features',['Eight clear PET stock bodies','Broad supporting cap footprint','250–380 ml capacity range','Model-specific label orientation']],
+ ['Key features',['Eight clear PET stock bodies','Broad supporting cap footprint','250–354 ml capacity range','Model-specific label orientation']],
  ['Customization',['Bottle and cap color review','Outlet or valve selection','Label-panel sizing','Leakage and carton trials']]
 ];
 
@@ -64,7 +64,7 @@ const related:[string,string,string,string,string][]=[
 ];
 
 export default function CompactInvertedHoneyBottleSeriesDetail(){return <div className="bear320-detail">
- <section className="bear320-section bear320-overview" id="overview"><div className="wrap"><p className="section-label">PRODUCT OVERVIEW</p><h2>Compact Inverted Honey Bottles: Sizes, Closures & Custom Options</h2><p className="bear320-lead">This cap-down range covers eight clear PET bottle models from 250 to 380 ml. We begin with the intended honey fill, dispensing behavior and shelf footprint, then confirm the exact body, supporting PP closure, outlet or valve, label orientation and export carton around an approved assembled sample.</p><div className="bear320-three-grid">{overview.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
+ <section className="bear320-section bear320-overview" id="overview"><div className="wrap"><p className="section-label">PRODUCT OVERVIEW</p><h2>Compact Inverted Honey Bottles: Sizes, Closures & Custom Options</h2><p className="bear320-lead">This cap-down range covers eight clear PET bottle models from 250 to 354 ml. We begin with the intended honey fill, dispensing behavior and shelf footprint, then confirm the exact body, supporting PP closure, outlet or valve, label orientation and export carton around an approved assembled sample.</p><div className="bear320-three-grid">{overview.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
 
  <section className="bear320-section bear320-specifications" id="specifications"><div className="wrap"><p className="section-label">PRODUCT SPECIFICATIONS</p><h2>Compact Inverted Honey Bottle Specifications</h2><p className="bear320-lead">Each model has its own body profile, component weights and carton record. Where the master record does not confirm an MOQ, height, carton weight or complete neck finish, that item is deliberately left for quotation or sample confirmation.</p><div className="bear320-table-wrap" role="region" aria-label="Compact inverted honey bottle specifications" tabIndex={0}><table><thead><tr><th>Specification</th><th>Available specification</th><th>Order confirmation</th></tr></thead><tbody>{specifications.map(([name,value,confirmation])=><tr key={name}><th scope="row">{name}</th><td>{value}</td><td>{confirmation}</td></tr>)}</tbody></table></div></div></section>
 

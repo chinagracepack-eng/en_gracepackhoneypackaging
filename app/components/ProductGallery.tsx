@@ -71,8 +71,15 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
   const isFD99Z=slug==='170ml-brown-pet-honey-jar-black-57mm-tamper-evident-cap';
   const isG07=slug==='ribbed-honey-squeeze-bottle-180ml';
   const isG32=slug==='354ml-clear-pet-inverted-honey-squeeze-bottle-yellow-stand-up-flip-top-cap';
-  const isLatestTemplate=isA71||isF001||isFD95||isG02||isG09||isG104||isG105||isG109||isG111||isG112||isG12||isG35||isG41_230||isG017||isGF018||isGF019||isGF037||isSPP0519||isSPP0819||isSPP1651||isSPP2051||isSPP2279||isSPP2827||isSPP2848||isG107||isG113||isKH2||isA26||isA53||isA72||isSPP1230||isSPP1468||isSPP1642||isSPP1712||isA421||isA51||isA52||isA54||isAD10||isAD4||isF003||isFD85||isFD98||isFD99||isFD99Z||isG07||isG32;
-  const views=isG32
+  const isGF025=slug==='264ml-clear-pet-honey-squeeze-bottle-yellow-silicone-valve-flip-top-cap';
+  const isLatestTemplate=isA71||isF001||isFD95||isG02||isG09||isG104||isG105||isG109||isG111||isG112||isG12||isG35||isG41_230||isG017||isGF018||isGF019||isGF037||isSPP0519||isSPP0819||isSPP1651||isSPP2051||isSPP2279||isSPP2827||isSPP2848||isG107||isG113||isKH2||isA26||isA53||isA72||isSPP1230||isSPP1468||isSPP1642||isSPP1712||isA421||isA51||isA52||isA54||isAD10||isAD4||isF003||isFD85||isFD98||isFD99||isFD99Z||isG07||isG32||isGF025;
+  const views=isGF025
+    ? [
+        {key:'full',label:'Product Detail',detail:'dimensioned GF-025 264 mL clear PET pear-shaped honey squeeze bottle with yellow silicone-valve flip-top cap'},
+        {key:'closure',label:'Closure Detail',detail:'yellow PP 31-400 flip-top cap in open and closed states with silicone dispensing valve, 33.4 mm diameter and 20 mm height references'},
+        {key:'application',label:'Honey Application',detail:'GF-025 clear PET squeeze bottle filled with amber honey beside yoghurt, granola and berries in a bright breakfast setting'}
+      ]
+    : isG32
     ? [
         {key:'full',label:'Product Detail',detail:'dimensioned G-32 354 mL clear PET inverted honey squeeze bottle with wide yellow stand-up flip-top cap'},
         {key:'closure',label:'Closure Detail',detail:'yellow PP wide stand-up flip-top dispensing cap in open and closed states with 75.4 mm width and 31.7 mm height references'},
@@ -359,7 +366,7 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
   const active=views[selected];
   const source=(key:string)=>`/assets/honey-gallery/${slug}/${key}.webp`;
   const fullWidth=isF001?1024:1254;
-  const assetVersion=isG32?'20261214b':isG07?'20261214a':isFD98?'20261212u':isFD85?'20261212t':isF003?'20261212s':isAD4?'20261212r':isAD10?'20261212q':isA54?'20261212p':isA52?'20261212o':isA51?'20261212n':isA421?'20261212m':isSPP1712?'20261212l':isSPP1642?'20261212k':isSPP1468?'20261212j':isSPP1230?'20261212i':isA72?'20261212h':isA53?'20261212g':isA26?'20261212f':isKH2?'20261212e':isG113?'20261212d':isG107?'20261212c':isSPP2848?'20261212b':isSPP2827?'20261212a':isSPP2279?'20261211m':isSPP2051?'20261211l':isSPP1651?'20261211k':isSPP0819?'20261211j':isSPP0519?'20261211i':isGF037?'20261211h':isGF019?'20261211g':isGF018?'20261211f':isG017?'20261211e':isG41_230?'20261211d':isG35?'20261211c':isG104||isG105||isG109||isG111||isG112||isG12?'20261211b':'20261209d';
+  const assetVersion=isGF025?'20261214c':isG32?'20261214b':isG07?'20261214a':isFD98?'20261212u':isFD85?'20261212t':isF003?'20261212s':isAD4?'20261212r':isAD10?'20261212q':isA54?'20261212p':isA52?'20261212o':isA51?'20261212n':isA421?'20261212m':isSPP1712?'20261212l':isSPP1642?'20261212k':isSPP1468?'20261212j':isSPP1230?'20261212i':isA72?'20261212h':isA53?'20261212g':isA26?'20261212f':isKH2?'20261212e':isG113?'20261212d':isG107?'20261212c':isSPP2848?'20261212b':isSPP2827?'20261212a':isSPP2279?'20261211m':isSPP2051?'20261211l':isSPP1651?'20261211k':isSPP0819?'20261211j':isSPP0519?'20261211i':isGF037?'20261211h':isGF019?'20261211g':isGF018?'20261211f':isG017?'20261211e':isG41_230?'20261211d':isG35?'20261211c':isG104||isG105||isG109||isG111||isG112||isG12?'20261211b':'20261209d';
   const imageSource=(key:string)=>isLatestTemplate?`${source(key)}?v=${assetVersion}`:source(key);
   const imageSourceSet=(key:string)=>isLatestTemplate
     ? `/assets/honey-gallery/${slug}/${key}-480.webp?v=${assetVersion} 480w, /assets/honey-gallery/${slug}/${key}-768.webp?v=${assetVersion} 768w, ${source(key)}?v=${assetVersion} ${fullWidth}w`

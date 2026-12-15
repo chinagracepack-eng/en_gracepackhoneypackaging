@@ -54,6 +54,7 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
   const isA26=slug==='290ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap';
   const isA53=slug==='357ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap';
   const isA72=slug==='183ml-clear-pet-honey-squeeze-bottle-red-silicone-valve-flip-top-cap';
+  const isSPP1229=slug==='225ml-clear-pet-inverted-honey-squeeze-bottle-gold-silicone-valve-cap';
   const isSPP1230=slug==='247ml-clear-pet-inverted-honey-squeeze-bottle-gold-silicone-valve-cap';
   const isSPP1468=slug==='346ml-semi-transparent-pe-honey-squeeze-bottle-yellow-flip-top-cap';
   const isSPP1642=slug==='78ml-clear-pet-mini-honey-jar-clamp-lid';
@@ -76,8 +77,14 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
   const isYGSSPP0010=slug==='353ml-clear-pet-honey-jar-brown-two-piece-protective-cap';
   const isYGSSPP0832=slug==='356ml-clear-pet-inverted-honey-squeeze-bottle-white-37-400-flip-top-cap';
   const isYGSSPP0833=slug==='283ml-clear-pet-honey-squeeze-bottle-white-37-400-flip-top-cap';
-  const isLatestTemplate=isA71||isF001||isFD95||isG02||isG09||isG104||isG105||isG109||isG111||isG112||isG12||isG35||isG41_230||isG017||isGF018||isGF019||isGF037||isSPP0519||isSPP0819||isSPP1651||isSPP2051||isSPP2279||isSPP2827||isSPP2848||isG107||isG113||isKH2||isA26||isA53||isA72||isSPP1230||isSPP1468||isSPP1642||isSPP1712||isA421||isA51||isA52||isA54||isAD10||isAD4||isF003||isFD85||isFD98||isFD99||isFD99Z||isG07||isG32||isGF025||isGF030||isYGSSPP0010||isYGSSPP0832||isYGSSPP0833;
-  const views=isYGSSPP0833
+  const isLatestTemplate=isA71||isF001||isFD95||isG02||isG09||isG104||isG105||isG109||isG111||isG112||isG12||isG35||isG41_230||isG017||isGF018||isGF019||isGF037||isSPP0519||isSPP0819||isSPP1651||isSPP2051||isSPP2279||isSPP2827||isSPP2848||isG107||isG113||isKH2||isA26||isA53||isA72||isSPP1229||isSPP1230||isSPP1468||isSPP1642||isSPP1712||isA421||isA51||isA52||isA54||isAD10||isAD4||isF003||isFD85||isFD98||isFD99||isFD99Z||isG07||isG32||isGF025||isGF030||isYGSSPP0010||isYGSSPP0832||isYGSSPP0833;
+  const views=isSPP1229
+    ? [
+        {key:'full',label:'Product Detail',detail:'dimensioned YGS-SPP1229 clear 224.6 mL PET inverted honey squeeze bottle with deep-gold silicone-valve stand-up cap'},
+        {key:'closure',label:'Closure Detail',detail:'deep-gold PP stand-up cap in open and closed states with silicone dispensing valve, 67.7 mm width and 29.6 mm height references'},
+        {key:'application',label:'Honey Application',detail:'YGS-SPP1229 clear inverted PET squeeze bottle filled with amber honey beside figs and soft cheese in a warm sunlit setting'}
+      ]
+    : isYGSSPP0833
     ? [
         {key:'full',label:'Product Detail',detail:'dimensioned YGS-SPP0833 283 mL clear PET honey squeeze bottle with white 37-400 hinged flip-top cap'},
         {key:'closure',label:'Closure Detail',detail:'white PP 37-400 hinged flip-top dispensing cap, 53.3 mm diameter and 24.4 mm height references'},

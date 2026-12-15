@@ -80,8 +80,15 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
   const isYGSSPP1477=slug==='175ml-clear-pet-honey-squeeze-bottle-yellow-37-400-flip-top-cap';
   const isYGSSPP1612=slug==='369ml-clear-pet-honey-squeeze-bottle-yellow-37-400-flip-top-cap';
   const isYGSSPP1640=slug==='356ml-clear-pet-honey-squeeze-bottle-yellow-37-400-flip-top-cap';
-  const isLatestTemplate=isA71||isF001||isFD95||isG02||isG09||isG104||isG105||isG109||isG111||isG112||isG12||isG35||isG41_230||isG017||isGF018||isGF019||isGF037||isSPP0519||isSPP0819||isSPP1651||isSPP2051||isSPP2279||isSPP2827||isSPP2848||isG107||isG113||isKH2||isA26||isA53||isA72||isSPP1229||isSPP1230||isSPP1468||isSPP1642||isSPP1712||isA421||isA51||isA52||isA54||isAD10||isAD4||isF003||isFD85||isFD98||isFD99||isFD99Z||isG07||isG32||isGF025||isGF030||isYGSSPP0010||isYGSSPP0832||isYGSSPP0833||isYGSSPP1477||isYGSSPP1612||isYGSSPP1640;
-  const views=isYGSSPP1640
+  const isYGSSPP1658=slug==='320ml-clear-pet-honey-squeeze-bottle-yellow-37-400-flip-top-cap';
+  const isLatestTemplate=isA71||isF001||isFD95||isG02||isG09||isG104||isG105||isG109||isG111||isG112||isG12||isG35||isG41_230||isG017||isGF018||isGF019||isGF037||isSPP0519||isSPP0819||isSPP1651||isSPP2051||isSPP2279||isSPP2827||isSPP2848||isG107||isG113||isKH2||isA26||isA53||isA72||isSPP1229||isSPP1230||isSPP1468||isSPP1642||isSPP1712||isA421||isA51||isA52||isA54||isAD10||isAD4||isF003||isFD85||isFD98||isFD99||isFD99Z||isG07||isG32||isGF025||isGF030||isYGSSPP0010||isYGSSPP0832||isYGSSPP0833||isYGSSPP1477||isYGSSPP1612||isYGSSPP1640||isYGSSPP1658;
+  const views=isYGSSPP1658
+    ? [
+        {key:'full',label:'Product Detail',detail:'dimensioned YGS-SPP1658 320 mL clear PET broad ribbed honey squeeze bottle with yellow hinged flip-top cap from the 37-400 cap family'},
+        {key:'closure',label:'Closure Detail',detail:'yellow PP hinged flip-top dispensing cap in open and closed states with 40 mm diameter and 21 mm height references'},
+        {key:'application',label:'Honey Application',detail:'YGS-SPP1658 broad ribbed clear PET squeeze bottle filled with amber honey beside yoghurt, figs and walnuts in a warm sunlit setting'}
+      ]
+    : isYGSSPP1640
     ? [
         {key:'full',label:'Product Detail',detail:'dimensioned YGS-SPP1640 356 mL clear PET broad ribbed honey squeeze bottle with yellow 37-400 hinged flip-top cap'},
         {key:'closure',label:'Closure Detail',detail:'yellow PP 37-400 hinged flip-top dispensing cap in open and closed states with 40 mm diameter and 21 mm height references'},

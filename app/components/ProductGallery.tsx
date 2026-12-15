@@ -73,8 +73,15 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
   const isG32=slug==='354ml-clear-pet-inverted-honey-squeeze-bottle-yellow-stand-up-flip-top-cap';
   const isGF025=slug==='264ml-clear-pet-honey-squeeze-bottle-yellow-silicone-valve-flip-top-cap';
   const isGF030=slug==='257ml-clear-pet-honey-squeeze-bottle-black-38-400-flip-top-cap';
-  const isLatestTemplate=isA71||isF001||isFD95||isG02||isG09||isG104||isG105||isG109||isG111||isG112||isG12||isG35||isG41_230||isG017||isGF018||isGF019||isGF037||isSPP0519||isSPP0819||isSPP1651||isSPP2051||isSPP2279||isSPP2827||isSPP2848||isG107||isG113||isKH2||isA26||isA53||isA72||isSPP1230||isSPP1468||isSPP1642||isSPP1712||isA421||isA51||isA52||isA54||isAD10||isAD4||isF003||isFD85||isFD98||isFD99||isFD99Z||isG07||isG32||isGF025||isGF030;
-  const views=isGF030
+  const isYGSSPP0010=slug==='353ml-clear-pet-honey-jar-brown-two-piece-protective-cap';
+  const isLatestTemplate=isA71||isF001||isFD95||isG02||isG09||isG104||isG105||isG109||isG111||isG112||isG12||isG35||isG41_230||isG017||isGF018||isGF019||isGF037||isSPP0519||isSPP0819||isSPP1651||isSPP2051||isSPP2279||isSPP2827||isSPP2848||isG107||isG113||isKH2||isA26||isA53||isA72||isSPP1230||isSPP1468||isSPP1642||isSPP1712||isA421||isA51||isA52||isA54||isAD10||isAD4||isF003||isFD85||isFD98||isFD99||isFD99Z||isG07||isG32||isGF025||isGF030||isYGSSPP0010;
+  const views=isYGSSPP0010
+    ? [
+        {key:'full',label:'Product Detail',detail:'dimensioned YGS-SPP0010 353 mL clear PET honey jar with brown two-piece protective cap and semi-transparent outer cover'},
+        {key:'closure',label:'Closure Detail',detail:'brown PP two-piece closure with semi-transparent outer cover, 62.7 mm diameter and 37.6 mm height references'},
+        {key:'application',label:'Honey Application',detail:'YGS-SPP0010 clear PET jar filled with amber honey beside blueberry pancakes in a bright sunlit kitchen'}
+      ]
+    : isGF030
     ? [
         {key:'full',label:'Product Detail',detail:'dimensioned GF-030 257 mL clear PET honey squeeze bottle with black 38-400 flip-top cap'},
         {key:'closure',label:'Closure Detail',detail:'black PP 38-400 hinged flip-top dispensing cap in open and closed states with 40 mm diameter and 16 mm height references'},

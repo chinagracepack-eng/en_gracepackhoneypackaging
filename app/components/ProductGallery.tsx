@@ -82,8 +82,15 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
   const isYGSSPP1640=slug==='356ml-clear-pet-honey-squeeze-bottle-yellow-37-400-flip-top-cap';
   const isYGSSPP1658=slug==='320ml-clear-pet-honey-squeeze-bottle-yellow-37-400-flip-top-cap';
   const isYGSSPP1794=slug==='500ml-clear-pet-honey-bottle-clear-tamper-evident-spout-cap';
-  const isLatestTemplate=isA71||isF001||isFD95||isG02||isG09||isG104||isG105||isG109||isG111||isG112||isG12||isG35||isG41_230||isG017||isGF018||isGF019||isGF037||isSPP0519||isSPP0819||isSPP1651||isSPP2051||isSPP2279||isSPP2827||isSPP2848||isG107||isG113||isKH2||isA26||isA53||isA72||isSPP1229||isSPP1230||isSPP1468||isSPP1642||isSPP1712||isA421||isA51||isA52||isA54||isAD10||isAD4||isF003||isFD85||isFD98||isFD99||isFD99Z||isG07||isG32||isGF025||isGF030||isYGSSPP0010||isYGSSPP0832||isYGSSPP0833||isYGSSPP1477||isYGSSPP1612||isYGSSPP1640||isYGSSPP1658||isYGSSPP1794;
-  const views=isYGSSPP1794
+  const isYGSSPP1967=slug==='195ml-black-pet-honey-jar-black-57mm-tamper-evident-cap';
+  const isLatestTemplate=isA71||isF001||isFD95||isG02||isG09||isG104||isG105||isG109||isG111||isG112||isG12||isG35||isG41_230||isG017||isGF018||isGF019||isGF037||isSPP0519||isSPP0819||isSPP1651||isSPP2051||isSPP2279||isSPP2827||isSPP2848||isG107||isG113||isKH2||isA26||isA53||isA72||isSPP1229||isSPP1230||isSPP1468||isSPP1642||isSPP1712||isA421||isA51||isA52||isA54||isAD10||isAD4||isF003||isFD85||isFD98||isFD99||isFD99Z||isG07||isG32||isGF025||isGF030||isYGSSPP0010||isYGSSPP0832||isYGSSPP0833||isYGSSPP1477||isYGSSPP1612||isYGSSPP1640||isYGSSPP1658||isYGSSPP1794||isYGSSPP1967;
+  const views=isYGSSPP1967
+    ? [
+        {key:'full',label:'Product Detail',detail:'dimensioned YGS-SPP1967 195 mL black PET honey jar with black 57 mm tamper-evident screw cap'},
+        {key:'closure',label:'Cap Detail',detail:'black PP ribbed tamper-evident screw cap with 61.74 mm diameter and 21.92 mm height references'},
+        {key:'application',label:'Honey Application',detail:'YGS-SPP1967 black PET honey jar beside honeycomb and a wooden honey dipper in a warm sunlit setting'}
+      ]
+    : isYGSSPP1794
     ? [
         {key:'full',label:'Product Detail',detail:'dimensioned YGS-SPP1794 500 mL tall clear PET honey bottle with clear tamper-evident spout cap and black dispensing outlet'},
         {key:'closure',label:'Closure Detail',detail:'clear-and-black PP tamper-evident beverage spout cap with protective cover, integrated sealing ring, 42 mm diameter and 33.1 mm height references'},

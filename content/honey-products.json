@@ -1,5 +1,22 @@
 [
   {
+    "slug": "195ml-black-pet-honey-jar-black-57mm-tamper-evident-cap",
+    "title": "195 mL Black PET Honey Jar with Black 57 mm Tamper-Evident Cap",
+    "model": "YGS-SPP1967",
+    "material": "PET",
+    "image": "/assets/honey-gallery/195ml-black-pet-honey-jar-black-57mm-tamper-evident-cap/full.webp",
+    "categories": ["plastic", "jar"],
+    "description": "Model YGS-SPP1967 is a compact 195 mL PET honey jar shown in black with a black PP 57 mm tamper-evident screw cap. Brimful capacity is approximately 225 mL. Final colour, opacity, honey net weight, liner suitability, closure fit, label die line and filled-pack leakage must be approved with the customer's honey and a physical sample.",
+    "volume": "195 mL",
+    "honeyWeight": "Confirm with actual honey density and fill level",
+    "neck": "57 mm reference",
+    "gallery": [],
+    "variants": [{"model":"YGS-SPP1967","volume":"195 mL","honeyWeight":"Confirm with actual honey density and fill level","neck":"57 mm reference","closure":"Black PP tamper-evident screw cap with listed liner routes","image":"/assets/honey-gallery/195ml-black-pet-honey-jar-black-57mm-tamper-evident-cap/full.webp","imageKind":"Dimensioned black PET jar image; confirm production colour, opacity, cap, liner and leakage performance with a physical filled sample","specId":"YGS-SPP1967-195"}],
+    "closure": "Black PP tamper-evident screw cap with listed liner routes",
+    "imageKind": "Dimensioned black PET jar image; confirm production colour, opacity, cap, liner and leakage performance with a physical filled sample",
+    "specNotes": "Water and brimful capacities are volume references. No honey net weight is stated on the source specification. The supplied images show a black jar while the source colour field references transparent and brown; confirm the production colour and opacity on an approved sample. Confirm saleable net weight, complete 57 mm finish, liner route, closure fit, tamper evidence, filled-pack leakage, filling temperature, label fit, carton weights and transport performance with the intended honey and an approved assembled sample. Reference MOQ is 5,000 sets."
+  },
+  {
     "slug": "500ml-clear-pet-honey-bottle-clear-tamper-evident-spout-cap",
     "title": "500 mL Clear PET Honey Bottle with Clear Tamper-Evident Spout Cap",
     "model": "YGS-SPP1794",

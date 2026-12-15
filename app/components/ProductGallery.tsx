@@ -77,8 +77,15 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
   const isYGSSPP0010=slug==='353ml-clear-pet-honey-jar-brown-two-piece-protective-cap';
   const isYGSSPP0832=slug==='356ml-clear-pet-inverted-honey-squeeze-bottle-white-37-400-flip-top-cap';
   const isYGSSPP0833=slug==='283ml-clear-pet-honey-squeeze-bottle-white-37-400-flip-top-cap';
-  const isLatestTemplate=isA71||isF001||isFD95||isG02||isG09||isG104||isG105||isG109||isG111||isG112||isG12||isG35||isG41_230||isG017||isGF018||isGF019||isGF037||isSPP0519||isSPP0819||isSPP1651||isSPP2051||isSPP2279||isSPP2827||isSPP2848||isG107||isG113||isKH2||isA26||isA53||isA72||isSPP1229||isSPP1230||isSPP1468||isSPP1642||isSPP1712||isA421||isA51||isA52||isA54||isAD10||isAD4||isF003||isFD85||isFD98||isFD99||isFD99Z||isG07||isG32||isGF025||isGF030||isYGSSPP0010||isYGSSPP0832||isYGSSPP0833;
-  const views=isSPP1229
+  const isYGSSPP1477=slug==='175ml-clear-pet-honey-squeeze-bottle-yellow-37-400-flip-top-cap';
+  const isLatestTemplate=isA71||isF001||isFD95||isG02||isG09||isG104||isG105||isG109||isG111||isG112||isG12||isG35||isG41_230||isG017||isGF018||isGF019||isGF037||isSPP0519||isSPP0819||isSPP1651||isSPP2051||isSPP2279||isSPP2827||isSPP2848||isG107||isG113||isKH2||isA26||isA53||isA72||isSPP1229||isSPP1230||isSPP1468||isSPP1642||isSPP1712||isA421||isA51||isA52||isA54||isAD10||isAD4||isF003||isFD85||isFD98||isFD99||isFD99Z||isG07||isG32||isGF025||isGF030||isYGSSPP0010||isYGSSPP0832||isYGSSPP0833||isYGSSPP1477;
+  const views=isYGSSPP1477
+    ? [
+        {key:'full',label:'Product Detail',detail:'dimensioned YGS-SPP1477 175 mL clear PET ribbed honey squeeze bottle with yellow 37-400 hinged flip-top cap'},
+        {key:'closure',label:'Closure Detail',detail:'yellow PP 37-400 hinged flip-top dispensing cap in open and closed states with 40 mm diameter and 21.2 mm height references'},
+        {key:'application',label:'Honey Application',detail:'YGS-SPP1477 ribbed clear PET squeeze bottle filled with amber honey beside oatmeal, banana and walnuts in a bright breakfast setting'}
+      ]
+    : isSPP1229
     ? [
         {key:'full',label:'Product Detail',detail:'dimensioned YGS-SPP1229 clear 224.6 mL PET inverted honey squeeze bottle with deep-gold silicone-valve stand-up cap'},
         {key:'closure',label:'Closure Detail',detail:'deep-gold PP stand-up cap in open and closed states with silicone dispensing valve, 67.7 mm width and 29.6 mm height references'},

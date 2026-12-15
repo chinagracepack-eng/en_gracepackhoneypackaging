@@ -1,5 +1,22 @@
 [
   {
+    "slug": "360ml-brown-pet-honey-jar-black-63mm-tamper-evident-cap",
+    "title": "360 mL Brown PET Honey Jar with Black 63 mm Tamper-Evident Cap",
+    "model": "YGS-SPP1968-Z",
+    "material": "PET",
+    "image": "/assets/honey-gallery/360ml-brown-pet-honey-jar-black-63mm-tamper-evident-cap/full.webp",
+    "categories": ["plastic", "jar"],
+    "description": "Model YGS-SPP1968-Z is a 360 mL brown PET honey jar with a black PE 63 mm tamper-evident screw cap. Brimful capacity is approximately 400 mL. Final honey net weight, liner suitability, closure fit, label die line and filled-pack leakage must be approved with the customer's honey.",
+    "volume": "360 mL",
+    "honeyWeight": "Confirm with actual honey density and fill level",
+    "neck": "63 mm reference",
+    "gallery": [],
+    "variants": [{"model":"YGS-SPP1968-Z","volume":"360 mL","honeyWeight":"Confirm with actual honey density and fill level","neck":"63 mm reference","closure":"Black PE tamper-evident screw cap with listed liner routes","image":"/assets/honey-gallery/360ml-brown-pet-honey-jar-black-63mm-tamper-evident-cap/full.webp","imageKind":"Dimensioned brown PET jar image; confirm the approved bottle, cap, liner and leakage performance with a physical filled sample","specId":"YGS-SPP1968-Z-360"}],
+    "closure": "Black PE tamper-evident screw cap with listed liner routes",
+    "imageKind": "Dimensioned brown PET jar image; confirm the approved bottle, cap, liner and leakage performance with a physical filled sample",
+    "specNotes": "Water and brimful capacities are volume references. No honey net weight is stated on the source specification. Confirm saleable net weight, complete 63 mm finish, liner route, closure fit, tamper evidence, filled-pack leakage, filling temperature, label fit, carton weights and transport performance with the intended honey and an approved assembled sample. Reference MOQ is 5,000 sets."
+  },
+  {
     "slug": "195ml-black-pet-honey-jar-black-57mm-tamper-evident-cap",
     "title": "195 mL Black PET Honey Jar with Black 57 mm Tamper-Evident Cap",
     "model": "YGS-SPP1967",

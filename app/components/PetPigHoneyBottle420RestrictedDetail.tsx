@@ -1,0 +1,43 @@
+import Link from "next/link";
+
+const related = [
+  {href:"/products/320ml-clear-pet-honey-squeeze-bottle-yellow-37-400-flip-top-cap/",image:"/assets/honey-gallery/320ml-clear-pet-honey-squeeze-bottle-yellow-37-400-flip-top-cap/full.webp",meta:"PET · 320 mL",title:"320 mL Clear PET Honey Squeeze Bottle",text:"An open-sale ribbed bottle with a hinged flip-top dispensing cap."},
+  {href:"/products/235ml-clear-pet-honey-bear-bottle-yellow-37-400-flip-top-cap/",image:"/assets/honey-gallery/235ml-clear-pet-honey-bear-bottle-yellow-37-400-flip-top-cap/full.webp",meta:"PET · 235 mL",title:"235 mL Clear PET Honey Bear Bottle",text:"An open-sale animal-shaped pack with a wide yellow dispensing cap."},
+  {href:"/products/270ml-clear-pet-honey-squeeze-bottle-yellow-37-400-flip-top-cap/",image:"/assets/honey-gallery/270ml-clear-pet-honey-squeeze-bottle-yellow-37-400-flip-top-cap/full.webp",meta:"PET · 270 mL",title:"270 mL Clear PET Honey Squeeze Bottle",text:"A clear ribbed open-sale option for honey and compatible sauces."},
+] as const;
+
+const info = [
+  ["Part Number","YGS-SPP2593"],["Availability","Restricted private-mould model; source sheet states not for sale"],["Water / Brimful Capacity","420 mL / 434 mL"],["Honey Net Weight","Confirm with actual honey density, temperature, headspace and fill level"],
+  ["Bottle / Cap Material","Clear PET / natural PP"],["Bottle / Cap Weight","43 g ± 1 g / 8.6 g ± 0.5 g"],["Bottle / Shoulder Height","176 mm / 154 mm"],["Assembled Height","Approximately 195 mm"],
+  ["Assembled Envelope","Approximately H195 × D73 × C37 mm"],["Finish Reference","38 mm; approve against the current drawing and matched sample"],["Recorded Neck Inner / Outer Diameter","36 / 42 mm"],["Closure","Natural PP 38 mm tamper-evident dispensing cap"],
+  ["Closure Size","Approximately 36 mm high × 37 mm outer diameter"],["Listed Liner Routes","Compression gasket, aluminium foil gasket and PE gasket"],["Maximum Label Reference","L190 × H50 mm; verify the final die line"],
+  ["Recommended Contents","Honey, sauces and other compatible liquids"],["Recommended Filling Temperature","Below 60°C / 140°F; not for hot filling"],["Maximum Bottle Temperature","Approximately 67°C / 153°F"],
+  ["Bottle Case Pack / Carton","80 bottles / 60 × 41 × 42 cm / recorded 5 / 3.5 kg gross / net"],["Cap Case Pack / Carton","1,000 caps / 50 × 40 × 30 cm / recorded 10 / 8.6 kg gross / net"],
+  ["Reference MOQ","5,000 sets, subject to written private-mould authorisation"],["Sample Lead Time","Approximately 7 days only if an authorised sample is available"],
+] as const;
+
+const benefits = [
+  "420 mL water capacity with approximately 434 mL brimful capacity",
+  "Distinctive clear pig-shaped PET body presents honey colour and fill level",
+  "Natural PP dispensing closure includes a tamper-evident route for validation",
+  "Compression, aluminium foil and PE gasket routes are listed for application testing",
+  "An L190 × H50 mm label reference supports wraparound branding development",
+  "Labels, silk-screen printing and heat-transfer printing are listed decoration routes",
+] as const;
+
+export default function PetPigHoneyBottle420RestrictedDetail(){return <>
+  <section className="a71-specification-region" id="specifications" aria-labelledby="ygsspp2593-specifications-heading"><div className="wrap a71-specification-shell">
+    <nav className="a71-specification-tabs" aria-label="YGS-SPP2593 product information"><a className="active" href="#specifications">Specifications</a></nav>
+    <div className="a71-specification-panel"><article className="a71-product-copy">
+      <section><h2 id="ygsspp2593-specifications-heading">Product Specifications</h2><p><strong>Availability notice:</strong> the source specification identifies YGS-SPP2593 as a private-mould model and states that it is not available for sale. The information below is retained for specification review only. We can check whether an authorised route exists or recommend a comparable open-sale honey bottle.</p><p>Where authorised, the pack combines a clear 420 mL pig-shaped PET bottle with a natural PP 38 mm tamper-evident dispensing cap for honey, sauces and other compatible liquids.</p><p>The stated 420 mL capacity is measured with water and brimful capacity is approximately 434 mL. No honey net weight is stated on the source sheet. Final saleable net weight must be confirmed with the customer&apos;s honey density, temperature, headspace and approved fill level.</p></section>
+      <section><h3>Key Benefits</h3><ul>{benefits.map(x=><li key={x}>{x}</li>)}</ul></section>
+      <section><h3>Pig-Shaped Bottle and Label Area</h3><p>The bottle is approximately 176 mm high, with the shoulder at about 154 mm. The assembled pack is approximately 195 mm high with a maximum diameter of about 73 mm and a C37 finish reference. Its moulded pig silhouette creates a distinctive retail presentation while the clear PET displays honey colour.</p><p>The listed maximum label reference is L190 × H50 mm. Confirm usable artwork area around the moulded contours, label stock, seam position, adhesion and the final die line on an approved current sample before artwork release.</p></section>
+      <section><h3>Natural 38 mm Tamper-Evident Dispensing Cap</h3><p>The natural PP closure is recorded at approximately 36 mm high and 37 mm outer diameter. The source lists a 38 mm aluminium-cap route and a 38 mm tamper-evident closure route, with compression, aluminium foil and PE gasket options.</p><p>The finish, cap and liner references must be approved as one matched physical assembly. Test application torque, tamper evidence, outlet flow, opening force, seal formation and filled-pack leakage with the intended contents before any production commitment.</p></section>
+      <section><h3>Material and Temperature Limits</h3><p>The clear PET bottle weighs approximately 43 g and the natural PP cap approximately 8.6 g. The transparent body keeps colour and fill level visible; light-exposure and shelf-life requirements should be validated with the intended contents.</p><p>This pack is <strong>not intended for hot filling</strong>. Keep machine filling below <strong>60°C / 140°F</strong>; the recorded maximum bottle-temperature reference is approximately <strong>67°C / 153°F</strong>. Protect empty PET bottles from prolonged sunlight, temperatures above about 35°C / 95°F, heavy pressure and deformation.</p></section>
+      <section><h3>Packing and Customisation</h3><p>Reference bottle packing is 80 pieces per 60 × 41 × 42 cm carton, with 5 / 3.5 kg recorded as gross / net. Caps are packed 1,000 pieces per 50 × 40 × 30 cm carton, with 10 / 8.6 kg recorded as gross / net. Reconfirm quantities, carton weights, pallet pattern and freight calculations before planning.</p><p>Listed customisation routes include labels, silk-screen printing and heat-transfer printing. The source lists approximately seven days for samples. Any sample, decoration or production work remains subject to written private-mould authorisation.</p></section>
+      <section><h3>Confirm Availability Before Development</h3><p>Do not prepare tooling, artwork or filling-line settings around this model until access has been confirmed in writing. If YGS-SPP2593 is unavailable, we can compare open-sale PET bottles with a similar capacity, animal shape or dispensing system.</p></section>
+      <div className="a71-detail-cta" id="ordering"><p>Tell us your target fill, viscosity, quantity, closure performance, decoration and destination so we can check YGS-SPP2593 access or recommend an open-sale alternative.</p><div><a href="#product-inquiry">Check Availability</a><a href="#product-inquiry">Request an Alternative</a><a href="#product-inquiry">Discuss Closure Tests</a></div></div>
+    </article><aside className="a71-additional-information" aria-labelledby="ygsspp2593-additional-heading"><h2 id="ygsspp2593-additional-heading">Additional Information</h2><div className="a71-spec-table-wrap"><table><tbody>{info.map(([l,v])=><tr key={l}><th scope="row">{l}</th><td>{v}</td></tr>)}</tbody></table></div></aside></div>
+  </div></section>
+  <section className="a71-related-section" aria-labelledby="ygsspp2593-related-heading"><div className="wrap"><div className="bear320-centered"><h2 id="ygsspp2593-related-heading">Open-Sale Alternatives</h2></div><div className="a71-related-grid">{related.map(p=><Link href={p.href} key={p.href}><img src={p.image} width="768" height="512" loading="lazy" alt={p.title}/><div><p className="meta">{p.meta}</p><h3>{p.title}</h3><p>{p.text}</p><span className="text-link">View specifications</span></div></Link>)}</div></div></section>
+</>}

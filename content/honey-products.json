@@ -1,5 +1,22 @@
 [
   {
+    "slug": "112mm-ivory-abs-honeycomb-box-clear-ps-snap-on-lid",
+    "title": "112 mm Ivory ABS Honeycomb Box with Clear PS Snap-On Lid",
+    "model": "H-07",
+    "material": "ABS",
+    "image": "/assets/honey-gallery/112mm-ivory-abs-honeycomb-box-clear-ps-snap-on-lid/full.webp",
+    "categories": ["plastic", "honeycomb"],
+    "description": "Model H-07 is a square ivory ABS honeycomb box with a clear PS snap-on lid. The assembled pack is approximately 112 × 112 × 41 mm, with a recorded 340 g content reference. Confirm the actual honeycomb dimensions, pack-out, closure retention and transport performance with an approved sample.",
+    "volume": "Recorded 340 g content reference",
+    "honeyWeight": "Confirm with actual honeycomb dimensions and pack-out",
+    "neck": "GZ-34 lower box / GZ-9 clear upper lid",
+    "gallery": [],
+    "variants": [{"model":"H-07","volume":"Recorded 340 g content reference","honeyWeight":"Confirm with actual honeycomb dimensions and pack-out","neck":"GZ-34 lower box / GZ-9 clear upper lid","closure":"Clear PS snap-on upper lid matched to the ivory ABS lower box","image":"/assets/honey-gallery/112mm-ivory-abs-honeycomb-box-clear-ps-snap-on-lid/full.webp","imageKind":"Dimensioned square ivory ABS honeycomb box with clear PS snap-on lid; confirm the complete GZ-34 / GZ-9 assembly, content fit and closure retention with an approved physical sample","specId":"H-07-112"}],
+    "closure": "Clear PS snap-on upper lid matched to the ivory ABS lower box",
+    "imageKind": "Dimensioned square ivory ABS honeycomb box with clear PS snap-on lid; confirm the complete GZ-34 / GZ-9 assembly, content fit and closure retention with an approved physical sample",
+    "specNotes": "The source records a 340 g content reference rather than a liquid volume. Confirm the saleable honeycomb weight, usable internal dimensions, snap fit, closure retention, label fit and transport performance with the intended product and an approved assembled sample. The carton record is 240 pieces in a 68.5 × 46.5 × 44 cm carton. The source lists 16.8 / 18.3 kg as gross / net, which appears internally inconsistent and must be reconfirmed. Reference MOQ is 5,000 pieces. Not suitable for hot filling."
+  },
+  {
     "slug": "148ml-clear-pet-inverted-honey-squeeze-bottle-white-38mm-flip-top-stand-up-cap",
     "title": "148 mL Clear PET Inverted Honey Squeeze Bottle with White 38 mm Flip-Top Stand-Up Cap",
     "model": "YGS-SPP2859",

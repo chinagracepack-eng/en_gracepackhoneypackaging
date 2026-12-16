@@ -109,6 +109,7 @@ import PetHoneySqueezeBottle270YellowFlipTopDetail from "../../components/PetHon
 import PetPigHoneyBottle420RestrictedDetail from "../../components/PetPigHoneyBottle420RestrictedDetail";
 import PetHoneyBottle190YellowValveCapDetail from "../../components/PetHoneyBottle190YellowValveCapDetail";
 import PetHoneyBottle245OrangeFlipTopDetail from "../../components/PetHoneyBottle245OrangeFlipTopDetail";
+import PetInvertedHoneyBearBottle168RestrictedDetail from "../../components/PetInvertedHoneyBearBottle168RestrictedDetail";
 export const dynamicParams = false;
 export function generateStaticParams() {
   return products.map((p) => ({ slug: p.slug }));
@@ -116,7 +117,9 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { slug: string } }) {
   const p = products.find((p) => p.slug === params.slug);
   if (!p) return {};
-  const title = p.slug === "245ml-clear-pet-honey-bottle-orange-flip-top-dispensing-cap"
+  const title = p.slug === "168ml-clear-pet-inverted-honey-bear-bottle-yellow-37-400-flip-top-cap"
+    ? "168 mL PET Inverted Honey Bear Bottle | YGS-SPP2849"
+    : p.slug === "245ml-clear-pet-honey-bottle-orange-flip-top-dispensing-cap"
     ? "245 mL PET Honey Bottle | YGS-SPP2644"
     : p.slug === "190ml-clear-pet-honey-bottle-yellow-36-5-400-silicone-valve-flip-top-cap"
     ? "190 mL PET Honey Bottle with Valve Cap | YGS-SPP2618"
@@ -250,7 +253,9 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
     ? "250 mL PET Honey Squeeze Bottle with Silicone Cap"
     : p.title;
   const description =
-    p.slug === "245ml-clear-pet-honey-bottle-orange-flip-top-dispensing-cap"
+    p.slug === "168ml-clear-pet-inverted-honey-bear-bottle-yellow-37-400-flip-top-cap"
+      ? "Review restricted YGS-SPP2849: a 168 mL clear inverted PET honey bear bottle with yellow 37-400 flip-top cap and 180 mL brimful capacity."
+      : p.slug === "245ml-clear-pet-honey-bottle-orange-flip-top-dispensing-cap"
       ? "Review YGS-SPP2644: a 245 mL clear PET honey bottle with orange flip-top dispensing cap, 260 mL brimful capacity and private-mould status."
       : p.slug === "190ml-clear-pet-honey-bottle-yellow-36-5-400-silicone-valve-flip-top-cap"
       ? "Review YGS-SPP2618: a 190 mL clear PET honey bottle shown with a yellow 36.5-400 silicone-valve flip-top cap and 200 mL brimful capacity."
@@ -468,10 +473,11 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
     isPetHoneyBearBottle250Spp2051 = p.slug === "250ml-clear-pet-honey-bear-bottle-yellow-flip-top-cap",
     isPetHoneySqueezeBottle250Valve = p.slug === "250ml-clear-pet-honey-squeeze-bottle-dual-colour-silicone-valve-cap",
     isPetHoneySqueezeBottle225Valve = p.slug === "225ml-clear-pet-honey-squeeze-bottle-dual-colour-silicone-valve-cap",
+    isPetInvertedHoneyBearBottle168Restricted = p.slug === "168ml-clear-pet-inverted-honey-bear-bottle-yellow-37-400-flip-top-cap",
     isPetHoneyBottle245OrangeFlipTop = p.slug === "245ml-clear-pet-honey-bottle-orange-flip-top-dispensing-cap",
     isPetHoneyBottle190YellowValve = p.slug === "190ml-clear-pet-honey-bottle-yellow-36-5-400-silicone-valve-flip-top-cap",
     isPetPigHoneyBottle420Restricted = p.slug === "420ml-clear-pet-pig-shaped-honey-bottle-natural-38mm-tamper-evident-cap",
-    isPetHoneySqueezeBottle420Restricted = p.slug === "420ml-clear-pet-honey-squeeze-bottle-white-silicone-valve-flip-top-cap" || p.slug === "420ml-clear-pet-pig-shaped-honey-bottle-natural-38mm-tamper-evident-cap",
+    isPetHoneySqueezeBottle420Restricted = p.slug === "420ml-clear-pet-honey-squeeze-bottle-white-silicone-valve-flip-top-cap" || p.slug === "420ml-clear-pet-pig-shaped-honey-bottle-natural-38mm-tamper-evident-cap" || p.slug === "168ml-clear-pet-inverted-honey-bear-bottle-yellow-37-400-flip-top-cap",
     isPetInvertedHoneyBottle729Restricted = p.slug === "729ml-clear-pet-inverted-honey-squeeze-bottle-red-stand-up-flip-top-cap",
     isPetInvertedHoneyBottle730ValveRestricted = p.slug === "730ml-clear-pet-inverted-honey-squeeze-bottle-white-silicone-valve-cap",
     isPetHoneyBottle952Restricted = p.slug === "952ml-clear-pet-honey-bottle-yellow-wide-dispensing-cap",
@@ -691,7 +697,9 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
           value: p.honeyWeight,
         },
       ];
-  const productSubtitle = isPetHoneyBottle245OrangeFlipTop
+  const productSubtitle = isPetInvertedHoneyBearBottle168Restricted
+    ? "Restricted YGS-SPP2849 168 mL clear inverted bear-shaped PET honey bottle with a yellow 37-400 flip-top stand-up cap"
+    : isPetHoneyBottle245OrangeFlipTop
     ? "Private-mould YGS-SPP2644 245 mL clear broad-shouldered PET honey bottle with an orange hinged flip-top dispensing cap"
     : isPetHoneyBottle190YellowValve
     ? "YGS-SPP2618 compact 190 mL clear straight-sided PET honey bottle shown with a yellow 36.5-400 silicone-valve flip-top cap"
@@ -892,7 +900,16 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
                                             : isSmallWideMouthJarSeries
                                               ? "Seven compact PET jars for approximately 250–280 g honey fills"
                                               : "Eight cap-down PET formats for ready-to-dispense honey packs";
-  const enhancedHighlights = isPetHoneyBottle245OrangeFlipTop
+  const enhancedHighlights = isPetInvertedHoneyBearBottle168Restricted
+    ? [
+        "Model YGS-SPP2849",
+        "Restricted private mould",
+        "168 mL water capacity",
+        "180 mL brimful capacity",
+        "Yellow flip-top stand-up cap",
+        "37-400 finish reference",
+      ]
+    : isPetHoneyBottle245OrangeFlipTop
     ? [
         "Model YGS-SPP2644",
         "Private-mould clear PET",
@@ -1815,7 +1832,9 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
             <ul className={isLatestProductTemplate ? "product-highlights a71-keyword-strip" : "product-highlights"} aria-label="Product highlights">
               {isEnhancedProduct ? (
                 <>
-                  {(isPetHoneyBottle245OrangeFlipTop
+                  {(isPetInvertedHoneyBearBottle168Restricted
+                    ? ["168 mL inverted honey bear bottle", "Restricted private mould", "Yellow 37-400 flip-top cap", "180 mL brimful capacity"]
+                    : isPetHoneyBottle245OrangeFlipTop
                     ? ["245 mL honey bottle", "Private-mould clear PET", "Orange flip-top dispensing cap", "260 mL brimful capacity"]
                     : isPetHoneyBottle190YellowValve
                     ? ["190 mL honey bottle", "Clear straight-sided PET", "Silicone valve flip-top cap", "200 mL brimful capacity"]
@@ -1937,7 +1956,9 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
                   : "Compare sizes & specifications"}{" "}
               ↓
             </a>}
-            {isPetHoneyBottle245OrangeFlipTop ? (
+            {isPetInvertedHoneyBearBottle168Restricted ? (
+              <Inquiry product={p.title} source="YGS-SPP2849 restricted product detail" compact lazy />
+            ) : isPetHoneyBottle245OrangeFlipTop ? (
               <Inquiry product={p.title} source="YGS-SPP2644 product detail" compact lazy />
             ) : isPetHoneyBottle190YellowValve ? (
               <Inquiry product={p.title} source="YGS-SPP2618 product detail" compact lazy />
@@ -1977,7 +1998,9 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
             <a href="#product-quality">Why Gracepack</a>
             <a href="#ordering">FAQ</a>
           </nav>}
-          {isPetHoneyBottle245OrangeFlipTop ? (
+          {isPetInvertedHoneyBearBottle168Restricted ? (
+            <PetInvertedHoneyBearBottle168RestrictedDetail />
+          ) : isPetHoneyBottle245OrangeFlipTop ? (
             <PetHoneyBottle245OrangeFlipTopDetail />
           ) : isPetHoneyBottle190YellowValve ? (
             <PetHoneyBottle190YellowValveCapDetail />

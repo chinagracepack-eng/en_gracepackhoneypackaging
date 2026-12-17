@@ -4,7 +4,6 @@ const relatedProducts = [
   { href: "/products/365ml-pet-honey-squeeze-bottle-flip-top-cap/", image: "/assets/honey-gallery/365ml-pet-honey-squeeze-bottle-flip-top-cap/full.webp", meta: "PET · 365 mL", title: "365 mL PET Honey Squeeze Bottle", text: "A smaller rounded format with a yellow flip-top cap and induction liner." },
   { href: "/products/730ml-pet-honey-squeeze-bottle-flip-top-cap/", image: "/assets/honey-gallery/730ml-pet-honey-squeeze-bottle-flip-top-cap/full.webp", meta: "PET · 730 mL", title: "730 mL PET Honey Squeeze Bottle", text: "A larger family-size format with the same convenient dispensing direction." },
   { href: "/products/230ml-pet-honey-squeeze-bottle-flip-top-cap/", image: "/assets/honey-gallery/230ml-pet-honey-squeeze-bottle-flip-top-cap/full.webp", meta: "PET · 230 mL", title: "230 mL PET Honey Squeeze Bottle", text: "A compact upright pack for smaller reference honey fills." },
-  { href: "/products/honey-bottle-360ml/", image: "/assets/honey-gallery/honey-bottle-360ml/full.webp", meta: "PET · 360 mL", title: "360 mL PET Honey Bottle", text: "A clear retail bottle for approximately 500 g reference honey fills." },
 ] as const;
 
 const additionalInformation = [

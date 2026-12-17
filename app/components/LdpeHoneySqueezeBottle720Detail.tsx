@@ -22,13 +22,6 @@ const relatedProducts = [
     title: "160 mL PET Honey Bear Bottle",
     text: "A recognisable bear-shaped pack with a yellow flip-top cap for smaller honey fills.",
   },
-  {
-    href: "/products/tall-pet-honey-bottles/",
-    image: "/assets/honey/catalog-ygs-spp1651-44-960.webp",
-    meta: "PET · 90–500 mL",
-    title: "Tall PET Honey Bottle Options",
-    text: "Compare eight clear PET formats with model-specific neck and closure routes.",
-  },
 ] as const;
 
 const additionalInformation = [

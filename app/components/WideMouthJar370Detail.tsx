@@ -58,7 +58,6 @@ const questions:[string,string][]=[
 
 const related:[string,string,string,string,string][]=[
  ['/products/small-wide-mouth-honey-jars/','/assets/honey-gallery/small-wide-mouth-honey-jars/full-768.webp','PET · 180–200 ML','Small Wide-Mouth PET Honey Jars','Compact screw-cap PET jars for smaller spoonable honey packs and sample programs.'],
- ['/products/ribbed-wide-mouth-pet-honey-jars/','/assets/honey-gallery/ribbed-wide-mouth-pet-honey-jars/full-768.webp','PET · MULTIPLE SIZES','Ribbed Wide-Mouth PET Honey Jars','Round wide-mouth jars with ribbed bodies for grip, structure and distinctive shelf presentation.']
 ];
 
 export default function WideMouthJar370Detail(){return <div className="bear320-detail">

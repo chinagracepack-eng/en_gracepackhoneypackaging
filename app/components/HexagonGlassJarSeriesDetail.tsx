@@ -54,7 +54,6 @@ const questions:[string,string][]=[
 ];
 
 const related:[string,string,string,string,string][]=[
- ['/products/mini-glass-honey-jar-shapes/','/assets/honey-gallery/mini-glass-honey-jar-shapes/full-768.webp','GLASS · 80 / 100 ML','Mini Glass Honey Jar Shapes','Additional compact glass jar profiles for small commercial honey packs.'],
  ['/products/metal-twist-off-honey-jar-lids/','/assets/honey-gallery/metal-twist-off-honey-jar-lids/full-768.webp','TINPLATE · MATCH SELECTED JAR','Metal Twist-Off Lids for Glass Honey Jars','Metal lid families supplied for compatible glass finishes after assembled-sample confirmation.']
 ];
 

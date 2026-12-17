@@ -3,7 +3,6 @@ import Link from "next/link";
 const related = [
   {href:"/products/180ml-pet-honey-jar-tamper-evident-cap/",image:"/assets/honey-gallery/180ml-pet-honey-jar-tamper-evident-cap/full.webp",meta:"PET · 180 mL",title:"180 mL Clear PET Honey Jar",text:"A compact clear jar for conventional liquid-honey retail packs."},
   {href:"/products/78ml-clear-pet-mini-honey-jar-clamp-lid/",image:"/assets/honey-gallery/78ml-clear-pet-mini-honey-jar-clamp-lid/full.webp",meta:"PET · 78 mL",title:"78 mL Clear PET Mini Honey Jar",text:"A small presentation jar with a swing-top clamp closure."},
-  {href:"/products/mini-glass-honey-jar-shapes/",image:"/assets/honey-gallery/mini-glass-honey-jar-shapes/full.webp",meta:"Glass · Mini formats",title:"Mini Glass Honey Jar Shapes",text:"Small glass formats for samples, gifts and hospitality packs."},
 ] as const;
 
 const info = [

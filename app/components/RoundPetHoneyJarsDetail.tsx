@@ -85,9 +85,7 @@ const questions = [
   ["What should I include in a quotation request?", "Send the jar model or target net weight, honey temperature, cap color, liner or seal preference, label method, order quantity, packing preference and destination country."],
 ];
 
-const related = [
-  ["/products/screw-cap-pet-honey-jars/", "/assets/honey-gallery/screw-cap-pet-honey-jars/full.webp", "PET · 348–730 ML", "Screw-Cap PET Honey Jar Series", "Seven PET jars covering approximately 480 g, 500 g and 1 kg honey fills."],
-  ["/products/wide-mouth-pet-honey-jar-shapes/", "/assets/honey-gallery/wide-mouth-pet-honey-jar-shapes/full.webp", "PET · 220–370 ML", "Wide-Mouth PET Honey Jar Shapes", "Three clear PET jar profiles for approximately 300 g and 500 g honey fills."],
+const related: [string, string, string, string, string][] = [
 ];
 
 export default function RoundPetHoneyJarsDetail() {

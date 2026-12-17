@@ -21,7 +21,6 @@ const specifications: [string, string, string][] = [
 ];
 
 const packagingLinks: [string, string, string][] = [
-  ["PET Jars with Aluminum Caps", "Compare PET jar models already developed around coordinated metallic-finish closure options.", "/products/aluminium-cap-pet-honey-jars/"],
   ["Honey Caps, Lids & Seals", "Compare aluminum screw caps with PP, tinplate and dispensing closures by container and process.", "/honey-jar-lids-and-caps/"],
   ["Custom Honey Packaging", "Coordinate jar selection, cap finish, liner, label artwork, samples and export packing as one program.", "/custom-honey-packaging/"],
   ["Quality & Documents", "Review available manufacturing certificates and cap- or liner-specific food-contact documentation.", "/quality/"],
@@ -57,10 +56,7 @@ const questions: [string, string][] = [
 ];
 
 const related: [string, string, string, string, string][] = [
-  ["/products/aluminium-cap-pet-honey-jars/", "/assets/honey-gallery/aluminium-cap-pet-honey-jars/full-768.webp", "PET · 360 / 730 ML", "PET Honey Jars with Aluminum Caps", "Four clear PET jar options coordinated with metallic-finish closures."],
   ["/products/wide-mouth-pet-honey-jar-370ml/", "/assets/honey-gallery/wide-mouth-pet-honey-jar-370ml/full-768.webp", "PET · 370 ML", "370 ml Wide-Mouth PET Honey Jar", "Clear wide-mouth PET jar with a practical opening for filling and spoon access."],
-  ["/products/round-pet-honey-jars/", "/assets/honey-gallery/round-pet-honey-jars/full-768.webp", "PET · 360–725 ML", "Round PET Honey Jar Formats", "Four rounded PET jar formats for approximately 500 g to 1 kg honey fills."],
-  ["/products/screw-cap-pet-honey-jars/", "/assets/honey-gallery/screw-cap-pet-honey-jars/full-768.webp", "PET · 348–730 ML", "Screw-Cap PET Honey Jar Series", "Seven threaded PET jar formats with model-specific closure routes."],
 ];
 
 export default function AluminumScrewCapsHoneyJarsDetail() {

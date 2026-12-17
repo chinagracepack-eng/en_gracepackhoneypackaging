@@ -199,13 +199,6 @@ const questions: [string, string][] = [
 
 const related: [string, string, string, string, string][] = [
   [
-    "/products/honey-bottle-360ml/",
-    "/assets/honey-gallery/honey-bottle-360ml/full-768.webp",
-    "PET · 360 ML",
-    "360 ml PET Honey Bottle",
-    "Model A54 is an upright clear PET bottle for approximately 500 g honey packs.",
-  ],
-  [
     "/products/ribbed-honey-squeeze-bottle-180ml/",
     "/assets/honey-gallery/ribbed-honey-squeeze-bottle-180ml/full-768.webp",
     "PET · 180 ML",

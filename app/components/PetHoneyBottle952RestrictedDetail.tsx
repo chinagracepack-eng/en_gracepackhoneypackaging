@@ -3,8 +3,6 @@ import Link from "next/link";
 const related=[
   {href:"/products/730ml-pet-honey-squeeze-bottle-flip-top-cap/",image:"/assets/honey-gallery/730ml-pet-honey-squeeze-bottle-flip-top-cap/full.webp",meta:"PET · 730 mL",title:"730 mL PET Honey Squeeze Bottle",text:"An open-sale large bottle with a conventional yellow flip-top cap."},
   {href:"/products/490ml-pet-honey-squeeze-bottle-flip-top-cap/",image:"/assets/honey-gallery/490ml-pet-honey-squeeze-bottle-flip-top-cap/full.webp",meta:"PET · 490 mL",title:"490 mL PET Honey Squeeze Bottle",text:"A mid-size open-sale bottle with a matched flip-top dispensing cap."},
-  {href:"/products/round-pet-honey-jars/",image:"/assets/honey-gallery/round-pet-honey-jars/full.webp",meta:"PET · Multiple sizes",title:"Round PET Honey Jars",text:"Open-sale round jar formats for larger honey fills and wide-mouth packing."},
-  {href:"/products/tall-pet-honey-bottles/",image:"/assets/honey-gallery/tall-pet-honey-bottles/full.webp",meta:"PET · Multiple sizes",title:"Tall PET Honey Bottles",text:"Open-sale clear PET formats with several capacity and closure options."},
 ] as const;
 
 const info=[

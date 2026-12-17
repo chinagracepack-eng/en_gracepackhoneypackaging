@@ -57,7 +57,7 @@ const questions: [string, string][] = [
 ];
 
 const related: [string, string, string, string, string][] = [
-  ["/products/mini-glass-honey-jar-shapes/", "/assets/honey-gallery/mini-glass-honey-jar-shapes/full-768.webp", "GLASS · 80 / 100 ML", "Mini Glass Honey Jar Shapes", "Three compact glass jar shapes for samples, portions and hospitality programs."],
+  ["/glass-honey-jars/", "/assets/honey-gallery/ribbed-glass-honey-jars/application.webp", "GLASS JAR RANGE", "Glass Honey Jars", "Compare mini, hexagonal and beehive-shaped glass jars with compatible metal-lid options."],
 ];
 
 export default function MetalTwistOffHoneyJarLidsDetail() {

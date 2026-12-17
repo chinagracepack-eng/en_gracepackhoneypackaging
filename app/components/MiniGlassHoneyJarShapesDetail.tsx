@@ -52,8 +52,7 @@ const questions = [
   ["What should I send for a quotation?", "Send the model or target net weight, honey filling temperature, lid color and liner preference, label method, order quantity, packing requirements and destination country."],
 ];
 
-const related = [
-  ["/products/round-pet-honey-jars/", "/assets/honey-gallery/round-pet-honey-jars/full.webp", "PET · 360–725 ML", "Round PET Honey Jar Formats", "Lightweight clear PET alternatives for approximately 500 g to 1 kg honey fills."],
+const related: [string, string, string, string, string][] = [
 ];
 
 export default function MiniGlassHoneyJarShapesDetail() {

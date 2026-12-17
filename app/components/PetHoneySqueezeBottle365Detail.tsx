@@ -9,13 +9,6 @@ const relatedProducts = [
     text: "A similar upright format with a double-wall tamper-evident closure route.",
   },
   {
-    href: "/products/honey-bottle-360ml/",
-    image: "/assets/honey-gallery/honey-bottle-360ml/full.webp",
-    meta: "PET · 360 mL",
-    title: "360 mL PET Honey Squeeze Bottle",
-    text: "A clear upright bottle option for approximately 500 g reference honey fills.",
-  },
-  {
     href: "/products/230ml-pet-honey-squeeze-bottle-flip-top-cap/",
     image: "/assets/honey-gallery/230ml-pet-honey-squeeze-bottle-flip-top-cap/full.webp",
     meta: "PET · 230 mL",

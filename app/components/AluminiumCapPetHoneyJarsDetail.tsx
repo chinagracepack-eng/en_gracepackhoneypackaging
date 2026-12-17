@@ -87,7 +87,6 @@ const questions = [
 
 const related = [
   ["/products/wide-mouth-pet-honey-jar-370ml/", "/assets/honey-gallery/wide-mouth-pet-honey-jar-370ml/full.webp", "PET · 370 ML", "370 ml Wide-Mouth PET Honey Jar", "A clear wide-mouth jar with a 63-400 neck route and matched screw-cap option."],
-  ["/products/screw-cap-pet-honey-jars/", "/assets/honey-gallery/screw-cap-pet-honey-jars/full.webp", "PET · 348–730 ML", "Screw-Cap PET Honey Jar Series", "Seven clear PET jars covering approximately 480 g, 500 g and 1 kg honey fills."],
 ];
 
 export default function AluminiumCapPetHoneyJarsDetail() {

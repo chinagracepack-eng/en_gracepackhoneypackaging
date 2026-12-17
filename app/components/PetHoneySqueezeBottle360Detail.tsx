@@ -15,13 +15,6 @@ const relatedProducts = [
     title: "360 mL Oval Inverted Honey Bottle",
     text: "A cap-down oval format designed for controlled honey dispensing with the valve and closure selected together.",
   },
-  {
-    href: "/products/honey-bottle-360ml/",
-    image: "/assets/honey/honey-bottle-360ml-960.webp",
-    meta: "PET · 360 mL",
-    title: "360 mL PET Honey Bottle",
-    text: "A clear upright oval bottle for approximately 500 g honey packs with a coordinated PP closure route.",
-  },
 ] as const;
 
 const additionalInformation = [

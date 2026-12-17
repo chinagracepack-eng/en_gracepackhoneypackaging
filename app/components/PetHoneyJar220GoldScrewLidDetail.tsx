@@ -3,8 +3,6 @@ import Link from "next/link";
 const related = [
   {href:"/products/223ml-clear-pet-round-honey-jar-white-57-410-screw-lid/",image:"/assets/honey-gallery/223ml-clear-pet-round-honey-jar-white-57-410-screw-lid/full.webp",meta:"PET · 223 mL",title:"223 mL Round PET Honey Jar",text:"A rounded clear PET jar with a white 57-410 ribbed screw lid and selectable liner routes."},
   {href:"/products/wide-mouth-pet-honey-jar-370ml/",image:"/assets/honey-gallery/wide-mouth-pet-honey-jar-370ml/full.webp",meta:"PET · 370 mL",title:"370 mL Wide-Mouth PET Honey Jar",text:"A larger clear PET jar format for honey and compatible foods."},
-  {href:"/products/round-pet-honey-jars/",image:"/assets/honey-gallery/round-pet-honey-jars/full.webp",meta:"PET · Multiple sizes",title:"Round PET Honey Jars",text:"Compare round jar formats with model-specific capacities, finishes and PP caps."},
-  {href:"/products/screw-cap-pet-honey-jars/",image:"/assets/honey-gallery/screw-cap-pet-honey-jars/full.webp",meta:"PET · Multiple sizes",title:"Screw-Cap PET Honey Jars",text:"Explore clear PET jars with matched screw-cap and liner options."},
 ] as const;
 
 const info = [

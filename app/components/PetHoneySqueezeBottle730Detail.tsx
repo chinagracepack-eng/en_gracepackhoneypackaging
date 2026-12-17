@@ -22,13 +22,6 @@ const relatedProducts = [
     title: "365 mL PET Honey Squeeze Bottle",
     text: "A smaller rounded bottle with a yellow flip-top cap and induction liner.",
   },
-  {
-    href: "/products/honey-bottle-360ml/",
-    image: "/assets/honey-gallery/honey-bottle-360ml/full.webp",
-    meta: "PET · 360 mL",
-    title: "360 mL PET Honey Bottle",
-    text: "A compact upright option for approximately 500 g reference honey fills.",
-  },
 ] as const;
 
 const additionalInformation = [

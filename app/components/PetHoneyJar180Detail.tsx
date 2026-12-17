@@ -16,13 +16,6 @@ const relatedProducts = [
     text: "Compare compact jar shapes for approximately 250–280 g honey fills.",
   },
   {
-    href: "/products/round-pet-honey-jars/",
-    image: "/assets/honey/catalog-ygs-spp0012-103-960.webp",
-    meta: "PET · 360–725 mL",
-    title: "Round PET Honey Jar Formats",
-    text: "Clear round jars for approximately 500 g, 525 g and 1 kg honey packs.",
-  },
-  {
     href: "/products/250ml-pet-honey-squeeze-bottle/",
     image: "/assets/honey-gallery/250ml-pet-honey-squeeze-bottle/full.webp",
     meta: "PET · 250 mL",

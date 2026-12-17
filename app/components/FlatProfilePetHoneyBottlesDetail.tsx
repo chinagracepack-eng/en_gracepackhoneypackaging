@@ -48,7 +48,6 @@ const questions:[string,string][]=[
  ['What should be included in a quotation request?','Send the model or target fill weight, cap preference, label dimensions, order quantity, filling conditions, destination and carton requirements.']
 ];
 const related:[string,string,string,string,string][]=[
- ['/products/tall-pet-honey-bottles/','/assets/honey-gallery/tall-pet-honey-bottles/full-768.webp','PET · 90–500 ML','Tall PET Honey Bottles','Eight upright clear PET formats with model-specific neck routes and matched closures.'],
 ];
 
 export default function FlatProfilePetHoneyBottlesDetail(){return <div className="bear320-detail">

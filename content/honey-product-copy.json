@@ -11,18 +11,6 @@
     "selection": "Choose this compact oval bottle when grip and a flat front label matter more than a sculpted novelty shape.",
     "testing": "Test the ribs with wet hands, confirm the bottle returns after repeated squeezes and inspect the flip-top hinge and sealing land after a filled-pack drop test."
   },
-  "wide-mouth-pet-honey-jar-370ml": {
-    "headline": "Wide-Mouth Access for Spoonable Honey",
-    "application": "The wide opening provides clearance for filling equipment and convenient spoon access after opening. Its 63-400 finish supports a screw-cap and sealing arrangement suited to the approved jar assembly.",
-    "artwork": "Check front and back label placement against the shoulders and the area immediately below the lid.",
-    "packing": "Specify whether caps travel separately or fitted, and how the jar surfaces are protected in the carton.",
-    "question": "Can this pack use any 63 mm lid?",
-    "answer": "A diameter alone does not establish compatibility. Match the full 63-400 finish, cap geometry and sealing arrangement to the jar.",
-    "filling": "A 63-400 opening gives room for a larger filling nozzle and spoon access. Set the 500 g target by weight, keep honey off the rim and allow the filled jar to cool before final torque checks.",
-    "closure": "Use a full 63-400 cap specification, including its liner or induction-seal option. A nominal 63 mm cap from another source may use a different thread or sealing geometry.",
-    "selection": "Choose this 370 ml jar for spoonable honey, inclusions or a jar-style presentation where access matters more than squeeze dispensing.",
-    "testing": "Inspect the rim, cap torque, liner compression and seal peel. Verify label height below the shoulder and test stacked cartons using the final filled weight."
-  },
   "oval-inverted-honey-bottle": {
     "headline": "Oval Cap-Down Bottle Applications",
     "application": "The oval body provides a broad grip area and compact shelf depth, while cap-down storage keeps honey close to the outlet. The format is intended for controlled squeeze dispensing with a compatible base closure.",
@@ -34,18 +22,6 @@
     "closure": "Pair the 28-400 finish with a base closure designed to carry the filled bottle. Confirm valve inclusion, outlet size and cap support diameter in the sample.",
     "selection": "Choose this oval format when a shallow shelf depth and broad grip are preferred over the multiple shapes in the compact inverted range.",
     "testing": "Check full and near-empty stability, squeeze recovery, outlet shut-off and leakage after the bottle has remained cap-down for an extended period."
-  },
-  "small-wide-mouth-honey-jars": {
-    "headline": "Small Honey Packs with Wide-Mouth Access",
-    "application": "The wide opening allows straightforward filling and spoon access in a compact jar. Different cap materials and jar proportions support small honey portions, commercial samples and hospitality supply.",
-    "artwork": "Keep the label below the lid and shoulder; small changes in jar height affect the available artwork space.",
-    "packing": "Confirm the selected closure material and whether the caps are packed separately from the jars.",
-    "question": "Why do the cap materials differ across the range?",
-    "answer": "The catalog records PP or PE for different models. Keep the cap material, liner and complete neck specification attached to the model you select.",
-    "filling": "Seven compact jars cluster around 180–200 ml and 250–280 g reference fills. Small capacity differences affect headspace, so establish the target with a weigh-fill trial for the chosen body.",
-    "closure": "The series includes 57-400 and sample-confirmed finishes with PP or PE caps. Keep cap material, liner and jar model on the same specification line.",
-    "selection": "Use this family for small spoonable fills, commercial samples or hospitality portions; compare opening access and body proportions rather than choosing from capacity alone.",
-    "testing": "Check spoon and nozzle access, rim cleanliness, cap application and label fit on every shortlisted shape. Confirm carton count for the exact model."
   },
   "flip-top-honey-bottle-caps": {
     "headline": "Flip-Top Dispensing for Upright Honey Bottles",

@@ -1105,7 +1105,7 @@
         "paragraphs": [
           "A dramatic percentage is easy to publish and difficult to defend. The defensible number comes from weighing comparable assemblies. Include the jar, cap, liner or seal, labels, dividers, bags, carton, pallet contribution and any extra protection required by the chosen material. Use the same target honey net weight and the same destination for both options.",
           "Calculate empty-container tare reduction as: (glass assembly weight − PET assembly weight) ÷ glass assembly weight × 100. Then calculate the shipment again after filling. Honey is dense, so the container represents a smaller share of a filled pack than it does in an inbound shipment of empties. The percentage saving on filled export cases will therefore normally be lower than the percentage difference between empty jars.",
-          "Model-specific arithmetic prevents false savings claims. Gracepack's AD-5 [370 ml wide-mouth PET honey jar](/products/wide-mouth-pet-honey-jar-370ml/) has a 35.5 g body and a 7.5 g cap, with a reference honey fill of about 500 g. Gracepack's three hexagonal glass formats have glass body weights of 89.5 g, 103 g and 147.5 g, but they also have different capacities and reference fills. Dividing one of those glass weights by the AD-5 weight would create a misleading comparison because the geometry and fill targets do not match.",
+          "Model-specific arithmetic prevents false savings claims. Compare current [plastic honey jar options](/plastic-honey-jars/) and glass jar assemblies designed for the same honey net weight and a similar use. Record the complete body, cap or lid, liner, label and protective packing weights for each shortlisted format. Comparing unmatched shapes or fill targets produces a misleading percentage even when every individual weight is accurate.",
           "The purchasing calculation should also include cube. A lighter container does not guarantee better freight economics if a wide body or inefficient carton reduces units per pallet or container. Compare cases per pallet, pallet height, container utilization, gross weight limits and protective packing. Add a realistic allowance for breakage, leakage, repacking and customer replacement. That total landed-cost view can justify PET even when the unit price alone does not."
         ],
         "table": {
@@ -1266,9 +1266,7 @@
     "date": "2026-10-17",
     "updated": "2026-10-17",
     "minutes": 19,
-    "relatedProducts": [
-      "wide-mouth-pet-honey-jar-370ml"
-    ]
+    "relatedProducts": []
   },
   {
     "slug": "inverted-honey-bottles-top-down-dispensing",
@@ -3270,9 +3268,7 @@
         "answer": "Gracepack's current listed honey bottle range is PET. An HDPE or LDPE requirement needs a separate availability, documentation and specification review before it can be quoted or approved."
       }
     ],
-    "relatedProducts": [
-      "wide-mouth-pet-honey-jar-370ml"
-    ],
+    "relatedProducts": [],
     "updated": "2026-10-10"
   },
   {
@@ -3314,7 +3310,7 @@
             "title": "Define the brand presentation",
             "paragraphs": [
               "Provide the intended label type, artwork size, cap color and desired shelf appearance. Molded ribs, bear features, shoulders and handle recesses reduce the usable label area. Ask for a dimensioned drawing and place the artwork on a physical sample before approving print dimensions.",
-              "Compare formats by their function as well as their appearance. Our [PET honey bear bottle range](/honey-bear-bottles/) offers familiar molded presentation options, while a [370 ml wide-mouth PET honey jar](/products/wide-mouth-pet-honey-jar-370ml/) is designed around spoon access and a broad opening. The correct choice depends on how your honey will be filled, presented and used."
+              "Compare formats by their function as well as their appearance. Our [PET honey bear bottle range](/honey-bear-bottles/) offers familiar molded presentation options, while [wide-mouth PET honey jars](/plastic-honey-jars/) are designed around spoon access and a broad opening. The correct choice depends on how your honey will be filled, presented and used."
             ]
           }
         ],
@@ -3575,9 +3571,7 @@
     ],
     "date": "2026-10-06",
     "minutes": 18,
-    "relatedProducts": [
-      "wide-mouth-pet-honey-jar-370ml"
-    ],
+    "relatedProducts": [],
     "updated": "2026-10-10",
     "seoTitle": "Choose a Honey Packaging Manufacturer in China",
     "keywords": [

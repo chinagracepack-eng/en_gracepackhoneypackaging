@@ -1214,34 +1214,6 @@
     "specNotes": "Water capacity is 183 mL and brimful capacity is approximately 190 mL. Final honey net weight and valve performance depend on honey density, temperature, headspace and fill level; approve the complete bottle, cap, valve and liner assembly before production."
   },
   {
-    "slug": "wide-mouth-pet-honey-jar-370ml",
-    "title": "370 ml Wide-Mouth PET Honey Jar",
-    "model": "AD-5",
-    "material": "PET",
-    "image": "round-pet-jar-ad5",
-    "categories": ["plastic", "plastic-jars"],
-    "description": "Model AD-5 is a clear 370 ml wide-mouth PET honey jar with a 63-400 neck finish and matched PP screw cap. Its approximate 500 g reference honey fill suits spoonable honey and wider-nozzle filling; final net weight, liner or seal, label dimensions and export packing are confirmed with the approved sample and quotation.",
-    "volume": "370 ml",
-    "honeyWeight": "500 g",
-    "neck": "63-400",
-    "gallery": [],
-    "variants": [
-      {
-        "model": "AD-5",
-        "volume": "370 ml",
-        "honeyWeight": "500 g",
-        "neck": "63-400",
-        "closure": "PP cap",
-        "image": "catalog-ad-5-16",
-        "imageKind": "Product image; confirm the selected product with a physical sample",
-        "specId": "16"
-      }
-    ],
-    "closure": "PP cap",
-    "imageKind": "Product image; confirm the selected product with a physical sample",
-    "specNotes": "Catalog capacities are reference values. Each model is quoted and sampled separately; request its drawing and assembled closure before approval."
-  },
-  {
     "slug": "720ml-ldpe-honey-squeeze-bottle-flip-top-cap",
     "title": "720 mL Natural LDPE Honey Squeeze Bottle with Flip-Top Cap",
     "model": "G-09",
@@ -1408,94 +1380,6 @@
     "closure": "Yellow PP supporting stand-up cap",
     "imageKind": "Dimensioned product image; confirm the approved bottle and stand-up closure with a physical sample",
     "specNotes": "Water and brimful capacities are volume references. Confirm the saleable honey net weight, complete neck and cap geometry, outlet or valve, cap-down stability, leakage, filling temperature and label fit with the intended honey and approved assembled sample."
-  },
-  {
-    "slug": "small-wide-mouth-honey-jars",
-    "title": "Small Wide-Mouth PET Honey Jars",
-    "model": "FD-95 / YGS-SPP1971 / YGS-SPP1967-Z / YGS-SPP2301-Z / A25 / LG-25 / FD-96",
-    "material": "PET",
-    "image": "catalog-fd-95-18",
-    "categories": ["plastic", "plastic-jars"],
-    "description": "Seven clear PET jar models cover 180–200 ml water capacities and approximately 250–280 g reference honey fills. We coordinate each selected jar with its model-specific PP or PE screw cap, liner or seal, label dimensions, filled-sample checks and export carton.",
-    "volume": "180 ml / 192 ml / 200 ml / 190 ml",
-    "honeyWeight": "250 g / 280 g / 260 g",
-    "neck": "See model specifications",
-    "gallery": [],
-    "variants": [
-      {
-        "model": "FD-95",
-        "volume": "180 ml",
-        "honeyWeight": "250 g",
-        "neck": "57-400",
-        "closure": "PP cap",
-        "image": "catalog-fd-95-18",
-        "imageKind": "Product image; confirm the selected product with a physical sample",
-        "specId": "18"
-      },
-      {
-        "model": "YGS-SPP1971",
-        "volume": "192 ml",
-        "honeyWeight": "250 g",
-        "neck": "57-400",
-        "closure": "PE cap",
-        "image": "catalog-ygs-spp1971-49",
-        "imageKind": "Product image; confirm the selected product with a physical sample",
-        "specId": "49"
-      },
-      {
-        "model": "YGS-SPP1967-Z",
-        "volume": "200 ml",
-        "honeyWeight": "280 g",
-        "neck": "57-400",
-        "closure": "PE cap",
-        "image": "catalog-ygs-spp1967-z-82",
-        "imageKind": "Product image; confirm the selected product with a physical sample",
-        "specId": "82"
-      },
-      {
-        "model": "YGS-SPP2301-Z",
-        "volume": "190 ml",
-        "honeyWeight": "260 g",
-        "neck": "57-400",
-        "closure": "PE cap",
-        "image": "catalog-ygs-spp2301-z-86",
-        "imageKind": "Product image; confirm the selected product with a physical sample",
-        "specId": "86"
-      },
-      {
-        "model": "A25",
-        "volume": "200 ml",
-        "honeyWeight": "250 g",
-        "neck": "Confirm with selected sample",
-        "closure": "PP cap",
-        "image": "catalog-a25-108",
-        "imageKind": "Product image; confirm the selected product with a physical sample",
-        "specId": "108"
-      },
-      {
-        "model": "LG-25",
-        "volume": "200 ml",
-        "honeyWeight": "280 g",
-        "neck": "Confirm with selected sample",
-        "closure": "PP cap",
-        "image": "catalog-lg-25-115",
-        "imageKind": "Product image; confirm the selected product with a physical sample",
-        "specId": "115"
-      },
-      {
-        "model": "FD-96",
-        "volume": "200 ml",
-        "honeyWeight": "250 g",
-        "neck": "Confirm with selected sample",
-        "closure": "PE cap",
-        "image": "catalog-fd-96-121",
-        "imageKind": "Product image; confirm the selected product with a physical sample",
-        "specId": "121"
-      }
-    ],
-    "closure": "PP cap / PE cap",
-    "imageKind": "Product image; confirm the selected product with a physical sample",
-    "specNotes": "Compare the mouth opening for filling and spoon access. Specify the liner or seal needed for the exact container and closure."
   },
   {
     "slug": "flip-top-honey-bottle-caps",

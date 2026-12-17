@@ -182,21 +182,7 @@ const questions = [
   ],
 ];
 
-const related = [
-  [
-    "/products/wide-mouth-pet-honey-jar-370ml/",
-    "/assets/honey-gallery/wide-mouth-pet-honey-jar-370ml/full.webp",
-    "PET · 370 ML",
-    "370 ml Wide-Mouth PET Honey Jar",
-    "Clear PET jar with a 63-400 wide opening and matched screw-cap route.",
-  ],
-  [
-    "/products/small-wide-mouth-honey-jars/",
-    "/assets/honey-gallery/small-wide-mouth-honey-jars/full.webp",
-    "PET · 180–200 ML",
-    "Small Wide-Mouth PET Honey Jars",
-    "Compact screw-cap jars for smaller branded honey packs.",
-  ],
+const related: [string, string, string, string, string][] = [
 ];
 
 export default function WideMouthPetHoneyJarShapesDetail() {

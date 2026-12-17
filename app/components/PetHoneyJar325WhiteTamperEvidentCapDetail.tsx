@@ -2,7 +2,6 @@ import Link from "next/link";
 
 const related = [
   {href:"/products/180ml-pet-honey-jar-tamper-evident-cap/",image:"/assets/honey-gallery/180ml-pet-honey-jar-tamper-evident-cap/full.webp",meta:"PET · 180 mL",title:"180 mL PET Honey Jar",text:"A compact wide-mouth jar with a matched tamper-evident cap and selectable liner."},
-  {href:"/products/wide-mouth-pet-honey-jar-370ml/",image:"/assets/honey-gallery/wide-mouth-pet-honey-jar-370ml/full.webp",meta:"PET · 370 mL",title:"370 mL Wide-Mouth PET Honey Jar",text:"A larger clear PET jar format for honey and compatible foods."},
   {href:"/products/220ml-clear-pet-honey-jar-gold-57mm-screw-lid/",image:"/assets/honey-gallery/220ml-clear-pet-honey-jar-gold-57mm-screw-lid/full.webp",meta:"PET · 220 mL",title:"220 mL PET Honey Jar",text:"A rounded clear PET jar with a gold 57 mm screw lid and selectable liner routes."},
 ] as const;
 

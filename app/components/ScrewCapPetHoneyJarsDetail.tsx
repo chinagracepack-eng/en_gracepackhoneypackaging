@@ -95,8 +95,7 @@ const questions = [
   ["What should I include in a quotation request?", "Send the model or target net weight, honey temperature, cap color, liner or seal preference, label method, order quantity and delivery country."],
 ];
 
-const related = [
-  ["/products/wide-mouth-pet-honey-jar-370ml/", "/assets/honey-gallery/wide-mouth-pet-honey-jar-370ml/full.webp", "PET · 370 ML", "370 ml Wide-Mouth PET Honey Jar", "A clear wide-mouth jar with a 63-400 finish and coordinated screw-cap route."],
+const related: [string, string, string, string, string][] = [
 ];
 
 export default function ScrewCapPetHoneyJarsDetail() {

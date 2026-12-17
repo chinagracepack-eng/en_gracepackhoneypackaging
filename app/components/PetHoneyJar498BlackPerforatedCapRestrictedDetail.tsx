@@ -2,7 +2,6 @@ import Link from "next/link";
 
 const related=[
   {href:"/products/490ml-pet-honey-squeeze-bottle-flip-top-cap/",image:"/assets/honey-gallery/490ml-pet-honey-squeeze-bottle-flip-top-cap/full.webp",meta:"PET · 490 mL",title:"490 mL PET Honey Squeeze Bottle",text:"An open-sale mid-size PET bottle with a conventional dispensing closure."},
-  {href:"/products/wide-mouth-pet-honey-jar-370ml/",image:"/assets/honey-gallery/wide-mouth-pet-honey-jar-370ml/full.webp",meta:"PET · 370 mL",title:"370 mL Wide-Mouth PET Honey Jar",text:"An open-sale clear PET jar format for honey and compatible foods."},
 ] as const;
 
 const info=[

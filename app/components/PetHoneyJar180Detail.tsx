@@ -2,20 +2,6 @@ import Link from "next/link";
 
 const relatedProducts = [
   {
-    href: "/products/wide-mouth-pet-honey-jar-370ml/",
-    image: "/assets/honey/round-pet-jar-ad5-960.webp",
-    meta: "PET · 370 mL",
-    title: "370 mL Wide-Mouth PET Honey Jar",
-    text: "A larger clear jar with a 63-400 neck for approximately 500 g honey packs.",
-  },
-  {
-    href: "/products/small-wide-mouth-honey-jars/",
-    image: "/assets/honey/catalog-fd-95-18-960.webp",
-    meta: "PET · 180–200 mL",
-    title: "Small Wide-Mouth PET Honey Jars",
-    text: "Compare compact jar shapes for approximately 250–280 g honey fills.",
-  },
-  {
     href: "/products/250ml-pet-honey-squeeze-bottle/",
     image: "/assets/honey-gallery/250ml-pet-honey-squeeze-bottle/full.webp",
     meta: "PET · 250 mL",

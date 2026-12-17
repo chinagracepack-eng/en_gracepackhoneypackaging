@@ -49,8 +49,6 @@ const questions:[string,string][]=[
  ['What should be included in a quotation request?','Send the model or target net weight, cap and sealing preference, label dimensions, order quantity, filling conditions, destination and carton requirements.']
 ];
 const related:[string,string,string,string,string][]=[
- ['/products/wide-mouth-pet-honey-jar-370ml/','/assets/honey-gallery/wide-mouth-pet-honey-jar-370ml/full-768.webp','PET · 370 ML','370 ml Wide-Mouth PET Honey Jar','A clear PET jar for approximately 500 g honey fills with a matched 63-400 closure route.'],
- ['/products/small-wide-mouth-honey-jars/','/assets/honey-gallery/small-wide-mouth-honey-jars/full-768.webp','PET · 180–200 ML','Small Wide-Mouth PET Honey Jars','Seven compact clear PET jar models for approximately 250–280 g reference honey fills.']
 ];
 
 export default function RibbedWideMouthPetHoneyJarsDetail(){return <div className="bear320-detail">

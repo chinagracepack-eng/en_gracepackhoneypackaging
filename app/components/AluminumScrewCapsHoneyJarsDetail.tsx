@@ -56,7 +56,7 @@ const questions: [string, string][] = [
 ];
 
 const related: [string, string, string, string, string][] = [
-  ["/products/wide-mouth-pet-honey-jar-370ml/", "/assets/honey-gallery/wide-mouth-pet-honey-jar-370ml/full-768.webp", "PET · 370 ML", "370 ml Wide-Mouth PET Honey Jar", "Clear wide-mouth PET jar with a practical opening for filling and spoon access."],
+  ["/plastic-honey-jars/", "/assets/honey-gallery/clear-pet-plastic-honey-jar-range-with-lids/full.webp", "PET JAR RANGE", "Plastic Honey Jars", "Compare wide-mouth PET honey jars with compatible PP, PE and aluminum cap options."],
 ];
 
 export default function AluminumScrewCapsHoneyJarsDetail() {

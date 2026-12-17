@@ -1,21 +1,21 @@
 import Link from 'next/link';
 
 const moreLinks=[
- ['Honey Squeeze Bottles','See our upright, ribbed and nozzle-cap bottles for controlled honey dispensing.','/honey-squeeze-bottles/'],
- ['Develop a Custom Plastic Bottle','Bring us your target capacity, reference shape, closure and label requirements.','/custom-honey-packaging/'],
- ['Quality Documents','Download our ISO certificate and available PET and PP sample reports.','/quality/'],
- ['Honey Bear Bottles','Choose a familiar bear shape with a defined label panel and matched dispensing cap.','/honey-bear-bottles/'],
- ['Inverted Honey Bottles','Explore cap-down bottles designed to keep honey close to the outlet.','/inverted-honey-bottles/'],
- ['Caps, Valves & Seals','Pair the selected bottle with a compatible flip-top, nozzle, valve or screw cap.','/honey-jar-lids-and-caps/']
+ ['Honey Squeeze Bottles','Browse our upright, ribbed and nozzle-cap PET bottles for controlled honey dispensing.','/honey-squeeze-bottles/'],
+ ['Custom Plastic Bottles','Work with our factory team on a bottle designed around your capacity, closure and label requirements.','/custom-honey-packaging/'],
+ ['Quality Documents','View our ISO certificate and available SGS reports for PET bottles and PP caps.','/quality/'],
+ ['Honey Bear Bottles','Compare our PET bear bottle sizes, label panels and matched dispensing caps.','/honey-bear-bottles/'],
+ ['Inverted Honey Bottles','Explore our cap-down PET bottles and model-specific closure options.','/inverted-honey-bottles/'],
+ ['Caps, Valves & Seals','Match your selected bottle with a compatible flip-top, nozzle, valve or screw cap.','/honey-jar-lids-and-caps/']
 ];
 
 const supply=[
- ['Upright squeeze bottles','Ribbed, oval and flat PET bottles for honey served through flip-top or pointed-nozzle caps. We supply the selected body with its matching closure.'],
- ['Honey bear bottle ranges','PET bear bottles in several capacities for branded honey lines. Each model has its own molded shape, label panel and closure specification.'],
- ['Inverted top-down bottles','Cap-down PET bottles with a wide supporting closure for gravity-fed dispensing. Open-outlet and valve-cap options depend on the selected model.'],
- ['Nozzle dispensing bottles','Straight-sided and shaped PET bottles with narrow dispensing nozzles for a more directed stream and cleaner application.'],
- ['Wide-mouth PET honey jars','Plastic jars with wider openings for filling, spoon access and larger honey packs, supplied with model-specific cap options.'],
- ['Custom plastic bottle projects','When a stock model does not fit, our team can develop a new plastic shape around the target capacity, neck finish, closure and label area.']
+ ['Upright squeeze bottles','We manufacture ribbed, oval and flat PET bottles for use with flip-top or pointed-nozzle caps. Each model is supplied with its compatible closure options.'],
+ ['Honey bear bottle ranges','Our PET bear bottles are available in several capacities for branded honey lines. We provide the dimensions, label area and closure specification for each model.'],
+ ['Inverted cap-down bottles','Our cap-down PET bottles use a wide supporting closure for gravity-fed dispensing. Available outlets and valve caps vary by bottle model.'],
+ ['Nozzle dispensing bottles','We supply straight-sided and shaped PET bottles with narrow nozzles for controlled, more precise dispensing.'],
+ ['Wide-mouth PET honey jars','Our wide-mouth PET jars provide easier filling and spoon access, with model-specific plastic cap options.'],
+ ['Custom plastic bottle development','If a stock model does not meet your needs, our factory team can develop a new bottle around your capacity, neck finish, closure and label area.']
 ];
 
 const documents=[
@@ -28,24 +28,24 @@ const documents=[
 
 const support=[
  ['Customers We Supply',['Honey brands','Contract packers','Importers','Packaging distributors']],
- ['Packaging Applications',['Upright squeeze packs','Cap-down dispensing','Nozzle dispensing','Wide-mouth honey jars','Commercial honey samples']],
- ['Materials & Components',['PET bottle bodies','PP and PE plastic caps','Aluminum cap options','Silicone valve options','Liners and seals by model']],
- ['Cap & Closure Options',['Flip-top caps','Pointed nozzle caps','Silicone valve caps','Plastic screw caps','Liners and induction-seal options']],
- ['Custom Options',['New plastic bottle shapes','Cap and bottle colors','Label-panel planning','Neck and closure matching','Reference-sample development']]
+ ['Packaging Formats',['Upright squeeze bottles','Cap-down bottles','Nozzle bottles','Wide-mouth honey jars','Commercial sample packs']],
+ ['Materials & Components',['PET bottle bodies','PP and PE plastic caps','Aluminum cap options','Silicone valve options','Model-specific liners and seals']],
+ ['Closure Options',['Flip-top caps','Pointed nozzle caps','Silicone valve caps','Plastic screw caps','Liners and induction seals']],
+ ['Custom Services',['New plastic bottle shapes','Custom bottle and cap colors','Label-panel planning','Bottle and closure matching','Prototype and sample development']]
 ] as const;
 
 const choices=[
- ['Start with the honey fill','Send us the target net weight, honey condition and filling temperature. We use these details to identify a practical capacity and headspace range.'],
- ['Choose how the honey is dispensed','Tell us whether the pack will stand upright, rest on its cap, dispense through a narrow nozzle or open as a wide-mouth jar.'],
- ['Use an existing mold when it fits','We search our current PET range by capacity, shape, label area and neck finish before suggesting new tooling.'],
- ['Approve the complete sample','The approved bottle, cap and any liner or valve become the reference for artwork, packing details and the production order.']
+ ['Tell us your target fill','Send us the target net weight, honey condition and filling temperature. We use these details to recommend a practical bottle capacity and headspace.'],
+ ['Describe the dispensing method','Tell us whether the bottle will stand upright, rest on its cap, dispense through a narrow nozzle or open as a wide-mouth jar.'],
+ ['Start with an existing mold','We compare your requirements with our current PET range before recommending new tooling.'],
+ ['Test and approve the complete pack','Fill the sample with your honey and confirm the bottle, cap, liner or valve before artwork and production.']
 ];
 
 const questions=[
- ['Can we order the bottle and cap together?','Yes. We can quote a matched bottle-and-cap set. Bottle-only or closure-only enquiries are also possible when you provide the full compatibility details.'],
- ['Which plastic honey bottle shape should we choose?','Bear and ribbed bottles suit upright squeeze use, flat bodies provide larger label panels, inverted bottles support cap-down dispensing and wide-mouth jars allow spoon access.'],
- ['Can we test the bottles with our own honey?','Yes. Filling the sample with your honey is the best way to check the fill level, grip, flow, cutoff, reclosure and handling before production.'],
- ['Can Gracepack develop a custom bottle?','Yes. Send the target capacity, shape, neck finish, closure, label area and expected quantity. We will prepare the development and sample route.']
+ ['Can we order bottles and caps together?','Yes. We can quote a matched bottle-and-cap set. We can also quote bottles or closures separately when you provide the exact compatibility requirements.'],
+ ['Which plastic honey bottle shape should we choose?','We recommend the shape according to your filling process, label area, shelf position and dispensing method. Bear and ribbed bottles suit upright squeezing, while inverted bottles support cap-down dispensing.'],
+ ['Can we test the bottles with our own honey?','Yes. We recommend filling the sample with your honey to check fill level, grip, flow, cutoff, reclosure and handling before production.'],
+ ['Can Gracepack manufacture a custom bottle?','Yes. Send us the target capacity, reference shape, neck finish, closure, label area and estimated order quantity. Our factory team will confirm the tooling and sampling process.']
 ];
 
 const related=[
@@ -56,11 +56,11 @@ const related=[
 ];
 
 export default function PlasticHoneyBottleCategory(){return <div className="plastic-category-content">
- <section className="plastic-category-section plastic-more"><div className="wrap plastic-more-layout"><div><p className="section-label">MORE FROM GRACEPACK</p><h2>More Honey Packaging Options from Gracepack</h2></div><div className="plastic-link-grid">{moreLinks.map(([title,text,href])=><Link href={href} key={href}><div><h3>{title}</h3><p>{text}</p></div><span aria-hidden="true">→</span></Link>)}</div></div></section>
- <section className="plastic-category-section plastic-supply"><div className="wrap"><div className="plastic-centered-heading"><h2>Plastic Honey Packaging We Supply</h2><p>Our PET range covers upright squeeze bottles, honey bears, cap-down formats, nozzle bottles and wide-mouth jars. We supply each selected body with the compatible closure and packing information needed for a production order.</p></div><div className="plastic-supply-grid">{supply.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
+ <section className="plastic-category-section plastic-more"><div className="wrap plastic-more-layout"><div><p className="section-label">MORE FROM OUR TEAM</p><h2>More Honey Packaging from Gracepack</h2></div><div className="plastic-link-grid">{moreLinks.map(([title,text,href])=><Link href={href} key={href}><div><h3>{title}</h3><p>{text}</p></div><span aria-hidden="true">→</span></Link>)}</div></div></section>
+ <section className="plastic-category-section plastic-supply"><div className="wrap"><div className="plastic-centered-heading"><h2>PET Honey Bottles and Jars We Manufacture & Supply</h2><p>Our Cixi factory manufactures PET honey bottles and compatible plastic closures for upright, nozzle and cap-down dispensing. We also supply wide-mouth PET jars and help you match each selected container with the correct closure and export packing.</p></div><div className="plastic-supply-grid">{supply.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
  <section className="plastic-category-section plastic-documents"><div className="wrap plastic-document-layout"><div><p className="section-label">DOCUMENTS WE PROVIDE</p><h2>Documents Available for Plastic Honey Bottles</h2><p>We provide our manufacturing certificate and the material reports available for the bottle and cap in your quotation. Send us the selected product model, color and destination market so we can identify the documents held for that pack.</p></div><div className="plastic-document-list">{documents.map(([title,text,href])=><a href={href} target="_blank" rel="noopener" key={href}><span className="plastic-doc-icon" aria-hidden="true">↗</span><div><h3>{title}</h3><p>{text}</p><b>Open document</b></div></a>)}</div></div></section>
- <section className="plastic-category-section plastic-support"><div className="wrap"><div className="plastic-centered-heading"><h2>What This Category Supports</h2></div><div className="plastic-support-grid">{support.map(([title,items])=><article key={title}><span className="plastic-cube" aria-hidden="true">◇</span><h3>{title}</h3><ul>{items.map(item=><li key={item}>{item}</li>)}</ul></article>)}</div></div></section>
- <section className="plastic-category-section plastic-choosing"><div className="wrap"><div className="plastic-centered-heading"><h2>Choosing Plastic Honey Bottles with Gracepack</h2><p>When you contact us, we begin with the honey, target fill and dispensing method. From there, we suggest a small group of existing bottles or define a custom development route.</p></div><div className="plastic-choice-grid">{choices.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
- <section className="plastic-category-section plastic-questions"><div className="wrap"><div className="plastic-centered-heading"><h2>Questions Customers Ask Us About Plastic Honey Bottles</h2></div><div className="plastic-question-grid">{questions.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
+ <section className="plastic-category-section plastic-support"><div className="wrap"><div className="plastic-centered-heading"><h2>Who We Supply and What We Offer</h2></div><div className="plastic-support-grid">{support.map(([title,items])=><article key={title}><span className="plastic-cube" aria-hidden="true">◇</span><h3>{title}</h3><ul>{items.map(item=><li key={item}>{item}</li>)}</ul></article>)}</div></div></section>
+ <section className="plastic-category-section plastic-choosing"><div className="wrap"><div className="plastic-centered-heading"><h2>How We Match a Plastic Bottle to Your Honey</h2><p>We start with your honey, target fill, filling process and dispensing method. Our team then recommends suitable models from our existing PET range or confirms whether a custom bottle is needed.</p></div><div className="plastic-choice-grid">{choices.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
+ <section className="plastic-category-section plastic-questions"><div className="wrap"><div className="plastic-centered-heading"><h2>Questions Customers Ask Our Packaging Team</h2></div><div className="plastic-question-grid">{questions.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
  <section className="plastic-category-section plastic-related"><div className="wrap"><div className="plastic-centered-heading"><h2>Related Product Categories</h2></div><div className="plastic-related-grid">{related.map(([title,text,href,image])=><Link href={href} key={href}><img src={image} width="768" height="512" loading="lazy" alt={title}/><div><p className="section-label">HONEY PACKAGING</p><h3>{title}</h3><p>{text}</p></div></Link>)}</div></div></section>
  </div>}

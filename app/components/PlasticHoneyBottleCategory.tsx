@@ -27,11 +27,11 @@ const documents=[
 ];
 
 const support=[
- ['Customers We Supply',['Honey brands','Contract packers','Importers','Packaging distributors']],
- ['Packaging Formats',['Upright squeeze bottles','Cap-down bottles','Nozzle bottles','Wide-mouth honey jars','Commercial sample packs']],
- ['Materials & Components',['PET bottle bodies','PP and PE plastic caps','Aluminum cap options','Silicone valve options','Model-specific liners and seals']],
- ['Closure Options',['Flip-top caps','Pointed nozzle caps','Silicone valve caps','Plastic screw caps','Liners and induction seals']],
- ['Custom Services',['New plastic bottle shapes','Custom bottle and cap colors','Label-panel planning','Bottle and closure matching','Prototype and sample development']]
+ ['Customers We Work With',['Honey brands','Contract packers','Importers','Packaging distributors']],
+ ['PET Packaging Formats',['Upright squeeze bottles','Inverted cap-down bottles','Narrow-nozzle bottles','Wide-mouth PET honey jars','Small-format sample bottles']],
+ ['Bottle & Closure Materials',['PET bottles and jars','PP and PE plastic caps','Aluminum lid options','Silicone dispensing valves','Model-specific liners and seals']],
+ ['Caps & Dispensing Closures',['Flip-top dispensing caps','Pointed-nozzle caps','Silicone-valve caps','Plastic screw caps','Liners and induction seals']],
+ ['Custom Packaging Support',['New PET bottle development','Custom bottle and cap colors','Label-area planning','Bottle-and-closure matching','Prototype samples']]
 ] as const;
 
 const questions=[
@@ -52,7 +52,7 @@ export default function PlasticHoneyBottleCategory(){return <div className="plas
  <section className="plastic-category-section plastic-more"><div className="wrap plastic-more-layout"><div><p className="section-label">MORE FROM OUR TEAM</p><h2>More Honey Packaging from Gracepack</h2></div><div className="plastic-link-grid">{moreLinks.map(([title,text,href])=><Link href={href} key={href}><div><h3>{title}</h3><p>{text}</p></div><span aria-hidden="true">→</span></Link>)}</div></div></section>
  <section className="plastic-category-section plastic-supply"><div className="wrap"><div className="plastic-centered-heading"><h2>PET Honey Bottles and Jars We Manufacture & Supply</h2><p>Our Cixi factory manufactures PET honey bottles and compatible plastic closures for upright, nozzle and cap-down dispensing. We also supply wide-mouth PET jars and help you match each selected container with the correct closure and export packing.</p></div><div className="plastic-supply-grid">{supply.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
  <section className="plastic-category-section plastic-documents"><div className="wrap plastic-document-layout"><div><p className="section-label">DOCUMENTS WE PROVIDE</p><h2>Documents Available for Plastic Honey Bottles</h2><p>We provide our manufacturing certificate and the material reports available for the bottle and cap in your quotation. Send us the selected product model, color and destination market so we can identify the documents held for that pack.</p></div><div className="plastic-document-list">{documents.map(([title,text,href])=><a href={href} target="_blank" rel="noopener" key={href}><span className="plastic-doc-icon" aria-hidden="true">↗</span><div><h3>{title}</h3><p>{text}</p><b>Open document</b></div></a>)}</div></div></section>
- <section className="plastic-category-section plastic-support"><div className="wrap"><div className="plastic-centered-heading"><h2>Who We Supply and What We Offer</h2></div><div className="plastic-support-grid">{support.map(([title,items])=><article key={title}><span className="plastic-cube" aria-hidden="true">◇</span><h3>{title}</h3><ul>{items.map(item=><li key={item}>{item}</li>)}</ul></article>)}</div></div></section>
+ <section className="plastic-category-section plastic-support"><div className="wrap"><div className="plastic-centered-heading"><h2>How Our Factory Supports Your Order</h2></div><div className="plastic-support-grid">{support.map(([title,items])=><article key={title}><span className="plastic-cube" aria-hidden="true">◇</span><h3>{title}</h3><ul>{items.map(item=><li key={item}>{item}</li>)}</ul></article>)}</div></div></section>
  <section className="plastic-category-section plastic-questions"><div className="wrap"><div className="plastic-centered-heading"><h2>Plastic Honey Bottle FAQs</h2></div><div className="plastic-question-grid">{questions.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
  <section className="plastic-category-section plastic-related"><div className="wrap"><div className="plastic-centered-heading"><h2>Related Product Categories</h2></div><div className="plastic-related-grid">{related.map(([title,text,href,image])=><Link href={href} key={href}><img src={image} width="768" height="512" loading="lazy" alt={title}/><div><p className="section-label">HONEY PACKAGING</p><h3>{title}</h3><p>{text}</p></div></Link>)}</div></div></section>
  </div>}

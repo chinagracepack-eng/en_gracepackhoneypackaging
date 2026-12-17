@@ -56,10 +56,7 @@ const questions:[string,string][]=[
 ];
 
 const related:[string,string,string,string,string][]=[
- ['/products/cylindrical-honey-nozzle-bottles/','/assets/honey-gallery/cylindrical-honey-nozzle-bottles/full-768.webp','PET · 180 / 250 ML','Cylindrical Honey Nozzle Bottles','Straight-sided PET bottles with matched pointed closures for controlled directional dispensing.'],
- ['/products/hexagon-honey-squeeze-bottle-360ml/','/assets/honey-gallery/hexagon-honey-squeeze-bottle-360ml/full-768.webp','PET · 360 ML','360 ml Hexagon Honey Squeeze Bottle','A faceted PET bottle with a pointed dispensing cap and approximately 500 g reference honey fill.'],
  ['/products/ribbed-honey-squeeze-bottle-180ml/','/assets/honey-gallery/ribbed-honey-squeeze-bottle-180ml/full-768.webp','PET · 180 ML','180 ml Ribbed Honey Squeeze Bottle','A compact oval squeeze bottle with ribbed grip zones, a flat label panel and flip-top closure.'],
- ['/products/pet-honey-bear-bottle-320ml/','/assets/honey-gallery/pet-honey-bear-bottle-320ml/full-768.webp','PET · 320 ML','320 ml PET Honey Bear Bottle','A clear character-shaped bottle for approximately 450 g honey fills with a matched flip-top cap.']
 ];
 
 export default function PointedCapHoneyBottlesDetail(){return <div className="bear320-detail">

@@ -59,7 +59,6 @@ const questions: [string, string][] = [
 const related: [string, string, string, string, string][] = [
   ["/products/wide-mouth-pet-honey-jar-shapes/", "/assets/honey-gallery/wide-mouth-pet-honey-jar-shapes/full-768.webp", "PET · 220–370 ML", "Wide-Mouth PET Honey Jar Shapes", "Three clear jar profiles with model-specific threaded closure routes."],
   ["/products/ribbed-wide-mouth-pet-honey-jars/", "/assets/honey-gallery/ribbed-wide-mouth-pet-honey-jars/full-768.webp", "PET · 360–850 ML", "Ribbed Wide-Mouth PET Honey Jars", "Six grippable jar formats for approximately 500 g to 1.25 kg honey fills."],
-  ["/products/square-pet-honey-jars/", "/assets/honey-gallery/square-pet-honey-jars/full-768.webp", "PET · 360 / 440 ML", "Square PET Honey Jar Series", "Square-style PET jars with model-matched PP cap routes."],
   ["/products/aluminium-cap-pet-honey-jars/", "/assets/honey-gallery/aluminium-cap-pet-honey-jars/full-768.webp", "PET · 360 / 730 ML", "PET Honey Jars with Aluminum Caps", "Clear PET jars with coordinated metallic-finish closure options."],
 ];
 

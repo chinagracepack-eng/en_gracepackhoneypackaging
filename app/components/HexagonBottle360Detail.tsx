@@ -58,9 +58,6 @@ const questions:[string,string][]=[
 
 const related:[string,string,string,string,string][]=[
  ['/products/ribbed-honey-squeeze-bottle-180ml/','/assets/honey-gallery/ribbed-honey-squeeze-bottle-180ml/full-768.webp','PET · 180 ML','180 ml Ribbed Honey Squeeze Bottle','A compact upright squeeze bottle with grip ribs, a flat label panel and matched flip-top cap.'],
- ['/products/pointed-cap-honey-bottles/','/assets/honey-gallery/pointed-cap-honey-bottles/full-768.webp','PET · MULTIPLE SIZES','Pointed-Cap PET Honey Bottles','Round and tapered bottle formats for controlled directional honey dispensing.'],
- ['/products/pet-honey-bear-bottle-320ml/','/assets/honey-gallery/pet-honey-bear-bottle-320ml/full-768.webp','PET · 320 ML','320 ml PET Honey Bear Bottle','A larger clear PET bear bottle with an approximate 450 g reference honey fill.'],
- ['/products/compact-inverted-honey-bottles/','/assets/honey-gallery/compact-inverted-honey-bottles/full-768.webp','PET · 250–380 ML','Compact Inverted Honey Bottles','Cap-down honey bottles designed for gravity-fed dispensing and wide-cap shelf stability.']
 ];
 
 export default function HexagonBottle360Detail(){return <div className="bear320-detail">

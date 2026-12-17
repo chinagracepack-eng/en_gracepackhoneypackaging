@@ -50,10 +50,6 @@ const questions:[string,string][]=[
  ['What should be included in a quotation request?','Send the model or target fill weight, closure preference, cap color, label dimensions, order quantity, filling conditions, destination and carton requirements.']
 ];
 const related:[string,string,string,string,string][]=[
- ['/products/cylindrical-honey-nozzle-bottles/','/assets/honey-gallery/cylindrical-honey-nozzle-bottles/full-768.webp','PET · 180 / 250 ML','Cylindrical Honey Nozzle Bottles','Straight-sided PET bottles with matched pointed closures for controlled directional dispensing.'],
- ['/products/pointed-cap-honey-bottles/','/assets/honey-gallery/pointed-cap-honey-bottles/full-768.webp','PET · 200–720 ML','Pointed-Cap PET Honey Bottles','Seven clear PET formats with model-specific pointed PP dispensing caps.'],
- ['/products/ribbed-pet-honey-bottles/','/assets/honey-gallery/ribbed-pet-honey-bottles/full-768.webp','PET · 70–740 ML','Ribbed PET Honey Bottle Series','Ribbed upright bottles in multiple capacities with model-matched closures.'],
- ['/products/pet-honey-bear-bottle-320ml/','/assets/honey-gallery/pet-honey-bear-bottle-320ml/full-768.webp','PET · 320 ML','320 ml PET Honey Bear Bottle','A clear character-shaped bottle for approximately 450 g honey fills.']
 ];
 
 export default function TallPetHoneyBottlesDetail(){return <div className="bear320-detail">

@@ -57,10 +57,7 @@ const questions:[string,string][]=[
 ];
 
 const related:[string,string,string,string,string][]=[
- ['/products/pet-honey-bear-bottle-320ml/','/assets/honey-gallery/pet-honey-bear-bottle-320ml/full-768.webp','PET · 320 ML','320 ml PET Honey Bear Bottle','A larger clear PET bear with an approximate 450 g reference honey fill and matched closure route.'],
- ['/products/pet-honey-bear-bottle-options/','/assets/honey-gallery/pet-honey-bear-bottle-options/full-768.webp','PET · MULTIPLE SIZES','PET Honey Bear Bottle Options','Additional molded bear formats with model-specific capacities, label areas and closure specifications.'],
  ['/products/ribbed-honey-squeeze-bottle-180ml/','/assets/honey-gallery/ribbed-honey-squeeze-bottle-180ml/full-768.webp','PET · 180 ML','180 ml Ribbed Honey Squeeze Bottle','A compact oval squeeze bottle with ribbed grip and a flat label panel.'],
- ['/products/hexagon-honey-squeeze-bottle-360ml/','/assets/honey-gallery/hexagon-honey-squeeze-bottle-360ml/full-768.webp','PET · 360 ML','360 ml Hexagon Honey Squeeze Bottle','A faceted 500 g-class PET bottle with broad panels and a pointed dispensing cap.']
 ];
 
 export default function BearBottle250Detail(){return <div className="bear320-detail">

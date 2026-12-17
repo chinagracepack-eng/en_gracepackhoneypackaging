@@ -9,13 +9,6 @@ const relatedProducts = [
     text: "A compact straight-sided bottle with a matched PP cap and silicone dispensing outlet.",
   },
   {
-    href: "/products/hexagon-honey-squeeze-bottle-360ml/",
-    image: "/assets/honey/hexagon-squeeze-a66-960.webp",
-    meta: "PET · 360 mL",
-    title: "360 mL Hexagon Honey Squeeze Bottle",
-    text: "A faceted bottle with broad label faces and a pointed dispensing cap for distinctive retail packs.",
-  },
-  {
     href: "/products/oval-inverted-honey-bottle/",
     image: "/assets/honey/catalog-g-12-30-960.webp",
     meta: "PET · 360 mL",

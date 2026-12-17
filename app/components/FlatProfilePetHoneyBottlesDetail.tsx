@@ -49,9 +49,6 @@ const questions:[string,string][]=[
 ];
 const related:[string,string,string,string,string][]=[
  ['/products/tall-pet-honey-bottles/','/assets/honey-gallery/tall-pet-honey-bottles/full-768.webp','PET · 90–500 ML','Tall PET Honey Bottles','Eight upright clear PET formats with model-specific neck routes and matched closures.'],
- ['/products/ribbed-pet-honey-bottles/','/assets/honey-gallery/ribbed-pet-honey-bottles/full-768.webp','PET · 70–740 ML','Ribbed PET Honey Bottle Series','Ribbed upright bottles in multiple capacities with model-matched closures.'],
- ['/products/pointed-cap-honey-bottles/','/assets/honey-gallery/pointed-cap-honey-bottles/full-768.webp','PET · 200–720 ML','Pointed-Cap PET Honey Bottles','Seven clear PET formats with model-specific pointed dispensing caps.'],
- ['/products/pet-honey-bear-bottle-320ml/','/assets/honey-gallery/pet-honey-bear-bottle-320ml/full-768.webp','PET · 320 ML','320 ml PET Honey Bear Bottle','A character-shaped bottle for approximately 450 g honey fills with a matched flip-top cap.']
 ];
 
 export default function FlatProfilePetHoneyBottlesDetail(){return <div className="bear320-detail">

@@ -57,9 +57,7 @@ const questions:[string,string][]=[
 ];
 
 const related:[string,string,string,string,string][]=[
- ['/products/hexagon-glass-honey-jars/','/assets/honey-gallery/hexagon-glass-honey-jars/full-768.webp','GLASS · 85 / 100 / 180 ML','Hexagon Glass Honey Jar Series','Six-sided glass jars with flat label faces and matched metal-lid options for small honey formats.'],
  ['/products/mini-glass-honey-jar-shapes/','/assets/honey-gallery/mini-glass-honey-jar-shapes/full-768.webp','GLASS · 80 / 100 ML','Mini Glass Honey Jar Shapes','Compact glass jar formats for small commercial honey packs with metal-lid options.'],
- ['/products/ribbed-glass-honey-jars/','/assets/honey-gallery/ribbed-glass-honey-jars/full-768.webp','GLASS · 180 / 350 / 720 ML','Beehive Glass Honey Jars','Ribbed glass honey jars with larger capacities and matching metal-lid options.'],
  ['/products/metal-twist-off-honey-jar-lids/','/assets/honey-gallery/metal-twist-off-honey-jar-lids/full-768.webp','TINPLATE · MATCH SELECTED JAR','Metal Twist-Off Lids for Glass Honey Jars','Tinplate lid families in selected diameters and finishes for compatible glass honey jars.']
 ];
 

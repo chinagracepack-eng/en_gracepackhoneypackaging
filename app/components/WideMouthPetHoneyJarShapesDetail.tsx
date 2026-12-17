@@ -191,20 +191,6 @@ const related = [
     "Clear PET jar with a 63-400 wide opening and matched screw-cap route.",
   ],
   [
-    "/products/square-pet-honey-jars/",
-    "/assets/honey-gallery/square-pet-honey-jars/full.webp",
-    "PET · 360 / 440 ML",
-    "Square PET Honey Jar Series",
-    "Two square-style PET jars with flat label faces and 61-400 neck finishes.",
-  ],
-  [
-    "/products/honey-jars-with-handles/",
-    "/assets/honey-gallery/honey-jars-with-handles/full.webp",
-    "PET · 500–2,200 ML",
-    "PET Honey Jars with Carry Handles",
-    "Larger PET jar formats with model-specific handle-cap assemblies.",
-  ],
-  [
     "/products/small-wide-mouth-honey-jars/",
     "/assets/honey-gallery/small-wide-mouth-honey-jars/full.webp",
     "PET · 180–200 ML",

@@ -19,7 +19,6 @@ const supply=[
 ];
 
 const documents=[
- ['Jar specification','Model number, catalog capacity, reference honey fill, dimensions and other confirmed details for the selected hexagonal jar.','/products/hexagon-glass-honey-jars/'],
  ['Matching lid specification','The compatible metal lid, finish and sealing arrangement included with the approved jar-and-lid sample.','/honey-jar-lids-and-caps/'],
  ['Label-area confirmation','Usable face dimensions taken from the selected jar so artwork can remain inside one flat panel without crossing a corner.','/custom-honey-packaging/'],
  ['Carton packing details','Carton quantity, divider layout and protective materials prepared for the exact jar size and shipment.','/contact/'],

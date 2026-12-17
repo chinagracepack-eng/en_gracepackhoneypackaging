@@ -57,8 +57,6 @@ const questions:[string,string][]=[
 ];
 
 const related:[string,string,string,string,string][]=[
- ['/products/honey-jars-with-handles/','/assets/honey-gallery/honey-jars-with-handles/full-768.webp','PET · 500–2,200 ML','PET Honey Jars with Carry Handles','Larger wide-mouth PET jar formats with carry-handle closure options for heavier honey packs.'],
- ['/products/square-pet-honey-jars/','/assets/honey-gallery/square-pet-honey-jars/full-768.webp','PET · 360 / 440 ML','Square PET Honey Jar Series','Square-style PET honey jars with defined label faces and matched wide-mouth closures.'],
  ['/products/small-wide-mouth-honey-jars/','/assets/honey-gallery/small-wide-mouth-honey-jars/full-768.webp','PET · 180–200 ML','Small Wide-Mouth PET Honey Jars','Compact screw-cap PET jars for smaller spoonable honey packs and sample programs.'],
  ['/products/ribbed-wide-mouth-pet-honey-jars/','/assets/honey-gallery/ribbed-wide-mouth-pet-honey-jars/full-768.webp','PET · MULTIPLE SIZES','Ribbed Wide-Mouth PET Honey Jars','Round wide-mouth jars with ribbed bodies for grip, structure and distinctive shelf presentation.']
 ];

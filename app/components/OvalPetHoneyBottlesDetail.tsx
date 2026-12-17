@@ -206,25 +206,11 @@ const related: [string, string, string, string, string][] = [
     "Model A54 is an upright clear PET bottle for approximately 500 g honey packs.",
   ],
   [
-    "/products/pet-honey-bear-bottle-320ml/",
-    "/assets/honey-gallery/pet-honey-bear-bottle-320ml/full-768.webp",
-    "PET · 320 ML",
-    "320 ml PET Honey Bear Bottle",
-    "A molded bear bottle with an approximately 450 g reference honey fill.",
-  ],
-  [
     "/products/ribbed-honey-squeeze-bottle-180ml/",
     "/assets/honey-gallery/ribbed-honey-squeeze-bottle-180ml/full-768.webp",
     "PET · 180 ML",
     "180 ml Ribbed Honey Squeeze Bottle",
     "A compact ribbed PET squeeze bottle for approximately 250 g honey fills.",
-  ],
-  [
-    "/products/pointed-cap-honey-bottles/",
-    "/assets/honey-gallery/pointed-cap-honey-bottles/full-768.webp",
-    "PET · 200–720 ML",
-    "Pointed-Cap PET Honey Bottles",
-    "Seven clear PET formats with narrow dispensing nozzles for controlled honey service.",
   ],
 ];
 

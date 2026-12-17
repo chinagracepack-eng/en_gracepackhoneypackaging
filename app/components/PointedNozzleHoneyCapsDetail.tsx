@@ -71,11 +71,6 @@ const specifications: [string, string, string][] = [
 
 const packagingLinks: [string, string, string][] = [
   [
-    "Pointed-Cap Honey Bottles",
-    "Compare PET bottle models already planned around narrow nozzle dispensing and model-specific neck routes.",
-    "/products/pointed-cap-honey-bottles/",
-  ],
-  [
     "Honey Caps, Lids & Seals",
     "Compare pointed nozzles with flip-tops, supporting valve caps and jar closures by dispensing task.",
     "/honey-jar-lids-and-caps/",
@@ -208,13 +203,6 @@ const related: [string, string, string, string, string][] = [
     "PP · MODEL-MATCHED",
     "PP Screw Caps for PET Honey Jars",
     "Ribbed screw closures for wide-mouth PET jars and spoonable honey packs.",
-  ],
-  [
-    "/products/pointed-cap-honey-bottles/",
-    "/assets/honey-gallery/pointed-cap-honey-bottles/full-768.webp",
-    "PET · 200–720 ML",
-    "Pointed-Cap PET Honey Bottles",
-    "Seven clear PET bottle formats prepared for narrow directional dispensing caps.",
   ],
 ];
 

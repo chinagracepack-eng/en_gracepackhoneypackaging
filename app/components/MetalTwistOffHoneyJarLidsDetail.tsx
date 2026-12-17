@@ -57,10 +57,7 @@ const questions: [string, string][] = [
 ];
 
 const related: [string, string, string, string, string][] = [
-  ["/products/hexagon-glass-honey-jars/", "/assets/honey-gallery/hexagon-glass-honey-jars/full-768.webp", "GLASS · 85 / 100 / 180 ML", "Hexagon Glass Honey Jar Series", "Faceted glass formats with matched tin-lid routes and model-specific dimensions."],
-  ["/products/ribbed-glass-honey-jars/", "/assets/honey-gallery/ribbed-glass-honey-jars/full-768.webp", "GLASS · 180–720 ML", "Beehive Glass Honey Jars", "Ribbed glass formats with compatible metal-lid options and protective packing."],
   ["/products/mini-glass-honey-jar-shapes/", "/assets/honey-gallery/mini-glass-honey-jar-shapes/full-768.webp", "GLASS · 80 / 100 ML", "Mini Glass Honey Jar Shapes", "Three compact glass jar shapes for samples, portions and hospitality programs."],
-  ["/products/mini-glass-honey-jar-25ml/", "/assets/honey-gallery/mini-glass-honey-jar-25ml/full-768.webp", "GLASS · 25 ML", "25 ml Mini Round Glass Honey Jar", "Compact portion jar with a model-matched metal-lid route."],
 ];
 
 export default function MetalTwistOffHoneyJarLidsDetail() {

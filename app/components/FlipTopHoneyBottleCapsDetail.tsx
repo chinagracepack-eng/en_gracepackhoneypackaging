@@ -209,13 +209,6 @@ const related: [string, string, string, string, string][] = [
     "PP Screw Caps for PET Honey Jars",
     "Ribbed screw closures for wide-mouth PET jars and spoonable honey packs.",
   ],
-  [
-    "/products/pet-honey-bear-bottle-320ml/",
-    "/assets/honey-gallery/pet-honey-bear-bottle-320ml/full-768.webp",
-    "PET · 38-400",
-    "320 ml PET Honey Bear Bottle",
-    "A clear bear bottle with a sample-matched 38-400 PP flip-top route.",
-  ],
 ];
 
 export default function FlipTopHoneyBottleCapsDetail() {

@@ -58,8 +58,6 @@ const questions:[string,string][]=[
 
 const related:[string,string,string,string,string][]=[
  ['/products/oval-inverted-honey-bottle/','/assets/honey-gallery/oval-inverted-honey-bottle/full-768.webp','PET · 360 ML','360 ml Oval Inverted Honey Bottle','Single cap-down PET format with an oval body, 28-400 neck and broad supporting closure.'],
- ['/products/pet-honey-bear-bottle-320ml/','/assets/honey-gallery/pet-honey-bear-bottle-320ml/full-768.webp','PET · 320 ML','320 ml PET Honey Bear Bottle','Upright bear-shaped bottle with a defined front label panel and matched PP flip-top cap.'],
- ['/products/pet-honey-bear-bottle-250ml/','/assets/honey-gallery/pet-honey-bear-bottle-250ml/full-768.webp','PET · 250 ML','250 ml PET Honey Bear Bottle','Compact upright bear bottle for an approximate 350 g honey fill.'],
  ['/products/ribbed-honey-squeeze-bottle-180ml/','/assets/honey-gallery/ribbed-honey-squeeze-bottle-180ml/full-768.webp','PET · 180 ML','180 ml Ribbed Honey Squeeze Bottle','Compact upright squeeze bottle with ribbed grip zones and a matched flip-top closure.']
 ];
 

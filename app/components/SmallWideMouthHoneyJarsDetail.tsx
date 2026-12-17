@@ -56,8 +56,6 @@ const questions:[string,string][]=[
 
 const related:[string,string,string,string,string][]=[
  ['/products/wide-mouth-pet-honey-jar-370ml/','/assets/honey-gallery/wide-mouth-pet-honey-jar-370ml/full-768.webp','PET · 370 ML','370 ml Wide-Mouth PET Honey Jar','A larger clear jar for approximately 500 g honey fills with a matched 63-400 screw-cap assembly.'],
- ['/products/square-pet-honey-jars/','/assets/honey-gallery/square-pet-honey-jars/full-768.webp','PET · 360 / 440 ML','Square PET Honey Jar Series','Two square-style PET jars for approximately 500 g and 610 g honey fills with 61-400 neck routes.'],
- ['/products/honey-jars-with-handles/','/assets/honey-gallery/honey-jars-with-handles/full-768.webp','PET · 500–2,200 ML','PET Honey Jars with Carry Handles','Seven handled PET jar formats for larger honey fills and model-specific closure assemblies.'],
  ['/products/ribbed-wide-mouth-pet-honey-jars/','/assets/honey-gallery/ribbed-wide-mouth-pet-honey-jars/full-768.webp','PET · MULTIPLE SIZES','Ribbed Wide-Mouth PET Honey Jars','Round wide-mouth jars with ribbed bodies for grip, structure and shelf presentation.']
 ];
 

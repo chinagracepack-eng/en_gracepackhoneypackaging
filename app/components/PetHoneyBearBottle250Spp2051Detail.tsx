@@ -4,7 +4,6 @@ const related=[
   {href:"/products/250ml-pet-honey-bear-bottle-flip-top-cap/",image:"/assets/honey-gallery/250ml-pet-honey-bear-bottle-flip-top-cap/full.webp",meta:"PET · 250 mL",title:"G-111 250 mL PET Honey Bear Bottle",text:"Compare another 250 mL bear profile with a 37-400 closure route."},
   {href:"/products/160ml-pet-honey-bear-bottle-flip-top-cap/",image:"/assets/honey-gallery/160ml-pet-honey-bear-bottle-flip-top-cap/full.webp",meta:"PET · 160 mL",title:"160 mL PET Honey Bear Bottle",text:"A smaller bear-shaped bottle with a yellow dispensing cap."},
   {href:"/products/45ml-pet-mini-honey-bear-bottle-yellow-screw-cap/",image:"/assets/honey-gallery/45ml-pet-mini-honey-bear-bottle-yellow-screw-cap/full.webp",meta:"PET · 45 mL",title:"45 mL Mini Honey Bear Bottle",text:"A miniature bear bottle for samples, gifts and hospitality."},
-  {href:"/products/pet-honey-bear-bottle-options/",image:"/assets/honey-gallery/pet-honey-bear-bottle-options/full.webp",meta:"PET · Bear range",title:"PET Honey Bear Bottle Options",text:"Compare additional molded bear formats and closure routes."},
 ] as const;
 
 const info=[

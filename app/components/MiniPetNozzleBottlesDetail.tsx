@@ -81,11 +81,6 @@ const packagingLinks = [
     "/honey-squeeze-bottles/",
   ],
   [
-    "Pointed-Cap Honey Bottles",
-    "Review larger PET bodies with model-specific directional nozzle closures.",
-    "/products/pointed-cap-honey-bottles/",
-  ],
-  [
     "Honey Caps, Lids & Seals",
     "Review dispensing closures, liners and bottle-specific neck matching.",
     "/honey-jar-lids-and-caps/",
@@ -194,32 +189,11 @@ const questions = [
 
 const related = [
   [
-    "/products/pointed-cap-honey-bottles/",
-    "/assets/honey-gallery/pointed-cap-honey-bottles/full.webp",
-    "PET · 200–720 ML",
-    "Pointed-Cap PET Honey Bottles",
-    "Seven larger clear PET formats with model-specific pointed dispensing caps.",
-  ],
-  [
     "/products/ribbed-honey-squeeze-bottle-180ml/",
     "/assets/honey-gallery/ribbed-honey-squeeze-bottle-180ml/full.webp",
     "PET · 180 ML",
     "180 ml Ribbed Honey Squeeze Bottle",
     "Compact oval PET bottle with ribbed grip, flat label panel and matched flip-top closure.",
-  ],
-  [
-    "/products/hexagon-honey-squeeze-bottle-360ml/",
-    "/assets/honey-gallery/hexagon-honey-squeeze-bottle-360ml/full-768.webp",
-    "PET · 360 ML",
-    "360 ml Hexagon Honey Squeeze Bottle",
-    "Faceted clear PET bottle with broad label faces and a pointed PP dispensing cap.",
-  ],
-  [
-    "/products/pet-honey-bear-bottle-250ml/",
-    "/assets/honey-gallery/pet-honey-bear-bottle-250ml/full.webp",
-    "PET · 250 ML",
-    "250 ml PET Honey Bear Bottle",
-    "Compact molded bear format for approximately 350 g reference honey fills.",
   ],
 ];
 

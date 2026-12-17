@@ -88,8 +88,6 @@ const questions = [
 const related = [
   ["/products/screw-cap-pet-honey-jars/", "/assets/honey-gallery/screw-cap-pet-honey-jars/full.webp", "PET · 348–730 ML", "Screw-Cap PET Honey Jar Series", "Seven PET jars covering approximately 480 g, 500 g and 1 kg honey fills."],
   ["/products/wide-mouth-pet-honey-jar-shapes/", "/assets/honey-gallery/wide-mouth-pet-honey-jar-shapes/full.webp", "PET · 220–370 ML", "Wide-Mouth PET Honey Jar Shapes", "Three clear PET jar profiles for approximately 300 g and 500 g honey fills."],
-  ["/products/square-pet-honey-jars/", "/assets/honey-gallery/square-pet-honey-jars/full.webp", "PET · 360 / 440 ML", "Square PET Honey Jar Series", "Two square PET jars with flat label faces and matched PP caps."],
-  ["/products/honey-jars-with-handles/", "/assets/honey-gallery/honey-jars-with-handles/full.webp", "PET · 500–2,200 ML", "PET Honey Jars with Carry Handles", "Larger jar formats with model-specific handles and PP cap assemblies."],
 ];
 
 export default function RoundPetHoneyJarsDetail() {

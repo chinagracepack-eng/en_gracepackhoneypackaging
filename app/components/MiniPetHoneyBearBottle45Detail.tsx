@@ -3,7 +3,6 @@ import Link from "next/link";
 const related=[
   {href:"/products/160ml-pet-honey-bear-bottle-flip-top-cap/",image:"/assets/honey-gallery/160ml-pet-honey-bear-bottle-flip-top-cap/full.webp",meta:"PET · 160 mL",title:"160 mL PET Honey Bear Bottle",text:"A larger bear-shaped bottle with a hinged dispensing cap."},
   {href:"/products/250ml-pet-honey-bear-bottle-flip-top-cap/",image:"/assets/honey-gallery/250ml-pet-honey-bear-bottle-flip-top-cap/full.webp",meta:"PET · 250 mL",title:"250 mL PET Honey Bear Bottle",text:"A retail-size bear bottle for larger honey fills."},
-  {href:"/products/pet-honey-bear-bottle-options/",image:"/assets/honey-gallery/pet-honey-bear-bottle-options/full.webp",meta:"PET · Bear range",title:"PET Honey Bear Bottle Options",text:"Compare additional molded bear formats and closure routes."},
   {href:"/products/mini-pet-honey-nozzle-bottles/",image:"/assets/honey-gallery/mini-pet-honey-nozzle-bottles/full.webp",meta:"PET · Mini bottles",title:"Mini PET Honey Nozzle Bottles",text:"Small-format dispensing alternatives for samples and gifts."},
 ] as const;
 

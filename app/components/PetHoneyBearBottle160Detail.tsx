@@ -2,27 +2,6 @@ import Link from "next/link";
 
 const relatedProducts = [
   {
-    href: "/products/pet-honey-bear-bottle-250ml/",
-    image: "/assets/honey/bear-g41-960.webp",
-    meta: "PET · 250 mL",
-    title: "250 mL PET Honey Bear Bottle",
-    text: "A larger clear bear-shaped bottle for approximately 350 g honey packs.",
-  },
-  {
-    href: "/products/pet-honey-bear-bottle-320ml/",
-    image: "/assets/honey/bear-g05-960.webp",
-    meta: "PET · 320 mL",
-    title: "320 mL PET Honey Bear Bottle",
-    text: "A generous bear format for approximately 450 g honey fills and retail display.",
-  },
-  {
-    href: "/products/pet-honey-bear-bottle-options/",
-    image: "/assets/honey/catalog-ygs-spp2051-15-960.webp",
-    meta: "PET · 60–360 mL",
-    title: "PET Honey Bear Bottle Options",
-    text: "Compare five bear-shaped formats, capacities and model-matched closure routes.",
-  },
-  {
     href: "/products/250ml-pet-honey-squeeze-bottle/",
     image: "/assets/honey-gallery/250ml-pet-honey-squeeze-bottle/full.webp",
     meta: "PET · 250 mL",

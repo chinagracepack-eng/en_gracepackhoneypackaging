@@ -209,13 +209,6 @@ const related: [string, string, string, string, string][] = [
     "PP Screw Caps for PET Honey Jars",
     "Ribbed screw closures for wide-mouth PET jars and spoonable honey packs.",
   ],
-  [
-    "/products/compact-inverted-honey-bottles/",
-    "/assets/honey-gallery/compact-inverted-honey-bottles/full-768.webp",
-    "PET · 250–380 ML",
-    "Compact Inverted PET Honey Bottles",
-    "Eight cap-down bottle formats for matched supporting closures and dispensing trials.",
-  ],
 ];
 
 export default function InvertedHoneyBottleValveCapsDetail() {

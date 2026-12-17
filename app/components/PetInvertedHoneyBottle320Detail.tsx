@@ -9,13 +9,6 @@ const relatedProducts = [
     text: "A larger oval cap-down format with a matched supporting closure for approximately 500 g honey packs.",
   },
   {
-    href: "/products/compact-inverted-honey-bottles/",
-    image: "/assets/honey/catalog-g-104-36-960.webp",
-    meta: "PET · cap-down range",
-    title: "Compact Inverted Honey Bottles",
-    text: "Compare additional clear PET cap-down bodies, closure routes and reference honey fills.",
-  },
-  {
     href: "/products/360ml-pet-honey-squeeze-bottle-tamper-evident-cap/",
     image: "/assets/honey-gallery/360ml-pet-honey-squeeze-bottle-tamper-evident-cap/full.webp",
     meta: "PET · 360 mL",

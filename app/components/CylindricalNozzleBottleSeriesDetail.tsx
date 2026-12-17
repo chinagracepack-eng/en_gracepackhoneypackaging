@@ -54,8 +54,6 @@ const questions:[string,string][]=[
 ];
 
 const related:[string,string,string,string,string][]=[
- ['/products/pet-honey-bear-bottle-320ml/','/assets/honey-gallery/pet-honey-bear-bottle-320ml/full-768.webp','PET · 320 ML','320 ml PET Honey Bear Bottle','Clear bear bottle with a front label panel and matched flip-top closure for an approximate 450 g honey fill.'],
- ['/products/pet-honey-bear-bottle-250ml/','/assets/honey-gallery/pet-honey-bear-bottle-250ml/full-768.webp','PET · 250 ML','250 ml PET Honey Bear Bottle','Compact bear-shaped PET bottle with a matched closure for an approximate 350 g honey fill.'],
  ['/products/ribbed-honey-squeeze-bottle-180ml/','/assets/honey-gallery/ribbed-honey-squeeze-bottle-180ml/full-768.webp','PET · 180 ML','180 ml Ribbed Honey Squeeze Bottle','Oval PET squeeze bottle with ribbed grip zones, flat label panel and matched flip-top cap.'],
  ['/products/pointed-nozzle-honey-caps/','/assets/honey-gallery/pointed-nozzle-honey-caps/full-768.webp','PP · MATCH SELECTED BOTTLE','Pointed Nozzle Caps for Honey Bottles','Tapered PP dispensing closures prepared to match the selected bottle finish and outlet requirement.']
 ];

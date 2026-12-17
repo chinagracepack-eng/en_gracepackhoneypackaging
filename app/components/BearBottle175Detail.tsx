@@ -189,27 +189,6 @@ const questions = [
 
 const related = [
   [
-    "/products/pet-honey-bear-bottle-250ml/",
-    "/assets/honey-gallery/pet-honey-bear-bottle-250ml/full.webp",
-    "PET · 250 ML",
-    "250 ml PET Honey Bear Bottle",
-    "A compact clear PET bear for approximately 350 g reference honey fills with a matched PP closure route.",
-  ],
-  [
-    "/products/pet-honey-bear-bottle-320ml/",
-    "/assets/honey-gallery/pet-honey-bear-bottle-320ml/full.webp",
-    "PET · 320 ML",
-    "320 ml PET Honey Bear Bottle",
-    "A larger clear PET bear with an approximately 450 g reference honey fill and matched flip-top closure.",
-  ],
-  [
-    "/products/pet-honey-bear-bottle-options/",
-    "/assets/honey-gallery/pet-honey-bear-bottle-options/full.webp",
-    "PET · MULTIPLE SIZES",
-    "PET Honey Bear Bottle Options",
-    "Five molded bear formats with model-specific capacities, label panels and closure specifications.",
-  ],
-  [
     "/products/ribbed-honey-squeeze-bottle-180ml/",
     "/assets/honey-gallery/ribbed-honey-squeeze-bottle-180ml/full.webp",
     "PET · 180 ML",

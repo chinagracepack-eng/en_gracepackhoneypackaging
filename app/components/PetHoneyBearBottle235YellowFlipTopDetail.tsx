@@ -3,7 +3,6 @@ import Link from "next/link";
 const related = [
   {href:"/products/250ml-clear-pet-honey-bear-bottle-yellow-flip-top-cap/",image:"/assets/honey-gallery/250ml-clear-pet-honey-bear-bottle-yellow-flip-top-cap/full.webp",meta:"PET · 250 mL",title:"250 mL Clear PET Honey Bear Bottle",text:"A related clear bear-shaped bottle with a yellow flip-top dispensing cap."},
   {href:"/products/160ml-pet-honey-bear-bottle-flip-top-cap/",image:"/assets/honey-gallery/160ml-pet-honey-bear-bottle-flip-top-cap/full.webp",meta:"PET · 160 mL",title:"160 mL PET Honey Bear Bottle",text:"A smaller bear-shaped PET format for compact honey packs and samples."},
-  {href:"/products/pet-honey-bear-bottle-320ml/",image:"/assets/honey-gallery/pet-honey-bear-bottle-320ml/full.webp",meta:"PET · 320 mL",title:"320 mL PET Honey Bear Bottle",text:"A larger bear-shaped bottle for retail honey and compatible syrup applications."},
 ] as const;
 
 const info = [

@@ -53,9 +53,6 @@ const questions = [
 ];
 
 const related = [
-  ["/products/mini-glass-honey-jar-25ml/", "/assets/honey-gallery/mini-glass-honey-jar-25ml/full.webp", "GLASS · 25 ML", "25 ml Mini Round Glass Honey Jar", "Compact round glass packaging for approximately 35 g honey portions."],
-  ["/products/hexagon-glass-honey-jars/", "/assets/honey-gallery/hexagon-glass-honey-jars/full.webp", "GLASS · 85 / 100 / 180 ML", "Hexagon Glass Honey Jar Series", "Three faceted glass jars with model-specific metal-lid routes."],
-  ["/products/ribbed-glass-honey-jars/", "/assets/honey-gallery/ribbed-glass-honey-jars/full.webp", "GLASS · 180 / 350 / 720 ML", "Beehive Glass Honey Jars", "Ribbed glass formats for approximately 250 g to 1 kg honey fills."],
   ["/products/round-pet-honey-jars/", "/assets/honey-gallery/round-pet-honey-jars/full.webp", "PET · 360–725 ML", "Round PET Honey Jar Formats", "Lightweight clear PET alternatives for approximately 500 g to 1 kg honey fills."],
 ];
 

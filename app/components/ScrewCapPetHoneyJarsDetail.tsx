@@ -97,8 +97,6 @@ const questions = [
 
 const related = [
   ["/products/wide-mouth-pet-honey-jar-370ml/", "/assets/honey-gallery/wide-mouth-pet-honey-jar-370ml/full.webp", "PET · 370 ML", "370 ml Wide-Mouth PET Honey Jar", "A clear wide-mouth jar with a 63-400 finish and coordinated screw-cap route."],
-  ["/products/honey-jars-with-handles/", "/assets/honey-gallery/honey-jars-with-handles/full.webp", "PET · 500–2,200 ML", "PET Honey Jars with Carry Handles", "Larger PET jar formats with model-specific handle and cap assemblies."],
-  ["/products/square-pet-honey-jars/", "/assets/honey-gallery/square-pet-honey-jars/full.webp", "PET · 360 / 440 ML", "Square PET Honey Jar Series", "Two square PET jars with flat label faces and matched PP closures."],
   ["/products/ribbed-wide-mouth-pet-honey-jars/", "/assets/honey-gallery/ribbed-wide-mouth-pet-honey-jars/full.webp", "PET · 360–850 ML", "Ribbed Wide-Mouth PET Honey Jars", "Wide-mouth jar bodies with ribbed or paneled profiles for larger honey fills."],
 ];
 

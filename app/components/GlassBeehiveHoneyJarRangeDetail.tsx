@@ -10,7 +10,7 @@ const variants = [
 const additionalInformation = [
   ["Models", "YGS-SPP0448 / 0449 / 0450 / 0451"],
   ["Jar material", "Clear glass"],
-  ["Range", "Four coordinated sizes"],
+  ["Custom capacities", "Available for custom orders"],
   ["Honey fill options", "Approx. 140 g / 250 g / 500 g / 1,000 g"],
   ["Catalog capacities", "100 mL / 200 mL / 350 mL / 720 mL"],
   ["Available lid", "Black screw lid with liner or sealing options selected for the filling process"],
@@ -19,12 +19,13 @@ const additionalInformation = [
 ] as const;
 
 const benefits = [
-  "Four coordinated ribbed glass jar sizes for sample, retail and family-size honey packs",
+  "Four existing capacities for sample, retail and family-size honey packs",
+  "Other capacities can be developed for custom orders",
   "Clear glass body keeps the honey visible while the barrel-style ribs create a consistent product family",
-  "Black screw lids create a consistent shelf presentation across the range",
+  "Black screw lids create a consistent shelf presentation across all four capacities",
   "Model-specific dimensions support label, divider-carton and filling-line planning",
   "Reference honey fills cover approximately 140 g, 250 g, 500 g and 1,000 g",
-  "We supply the jar, lid, sealing component and protective export packing as one coordinated pack",
+  "We supply the selected jar with compatible lid, sealing and protective export-packing options",
 ] as const;
 
 const related = [
@@ -48,11 +49,11 @@ export default function GlassBeehiveHoneyJarRangeDetail() {
           <article className="a71-product-copy">
             <section>
               <h2 id="glass-beehive-specifications-heading">Glass Beehive Honey Jar Specifications</h2>
-              <p>This coordinated range includes four clear glass jars with ribbed, beehive-inspired profiles and black screw lids. The sizes cover compact sample packs through 1 kg-class retail honey packs.</p>
+              <p>This beehive-style glass honey jar is currently available in four capacities with black screw lids, covering compact sample packs through 1 kg-class retail honey packs. We can also develop other capacities for custom orders.</p>
               <p>The listed honey weights are practical fill guides. We use your honey density, filling temperature and preferred headspace to set the final net weight and visible fill line.</p>
             </section>
             <section>
-              <h3>Available Sizes</h3>
+              <h3>Current Capacities</h3>
               <div className="bear320-table-wrap" role="region" aria-label="Glass beehive honey jar size specifications" tabIndex={0}>
                 <table>
                   <thead><tr><th>Model</th><th>Catalog capacity</th><th>Reference honey fill</th><th>Diameter × height</th></tr></thead>
@@ -75,7 +76,7 @@ export default function GlassBeehiveHoneyJarRangeDetail() {
               <p>We prepare protective export packing for the selected model, including divider, carton and pallet options based on the order quantity and destination.</p>
             </section>
             <div className="a71-detail-cta" id="ordering">
-              <p>Send us the model, target honey weight, order quantity, lid and sealing requirements, label plan and destination. We will prepare the glass jar, lid, sealing and export-packing options with a quotation.</p>
+              <p>Send us your preferred existing capacity or required custom capacity, target honey weight, order quantity, lid and sealing requirements, label plan and destination. We will prepare the glass jar, lid, sealing and export-packing options with a quotation.</p>
               <div><a href="#product-inquiry">Request a Quote</a><a href="#product-inquiry">Request Samples</a><a href="#product-inquiry">Choose a Size</a></div>
             </div>
           </article>

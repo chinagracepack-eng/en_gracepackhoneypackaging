@@ -1,5 +1,31 @@
 [
   {
+    "slug": "80ml-square-glass-honey-jar-black-lid",
+    "title": "80 mL Square Glass Honey Jar with Black Lid",
+    "model": "YGS-SPP0586",
+    "material": "Glass",
+    "image": "/assets/honey-gallery/80ml-square-glass-honey-jar-black-lid/full.webp",
+    "categories": ["glass", "mini"],
+    "description": "We supply the YGS-SPP0586 clear square glass honey jar in an 80 mL capacity for an approximately 110 g honey fill. Its compact body, black screw lid and flat label panels suit samples, favours, gift packs and small retail portions.",
+    "volume": "80 mL",
+    "honeyWeight": "Approx. 110 g",
+    "neck": "Model-specific glass finish matched to the selected black screw lid",
+    "gallery": [],
+    "variants": [{
+      "model": "YGS-SPP0586",
+      "volume": "80 mL",
+      "honeyWeight": "Approx. 110 g",
+      "neck": "Model-specific glass finish matched to the selected black screw lid",
+      "closure": "Black screw lid with liner or sealing options selected for the filling process",
+      "image": "/assets/honey-gallery/80ml-square-glass-honey-jar-black-lid/full.webp",
+      "imageKind": "Clear 80 mL square glass honey jar with black screw lid, 51 mm wide by 54 mm high",
+      "specId": "YGS-SPP0586"
+    }],
+    "closure": "Black screw lid with liner or sealing options selected for the filling process",
+    "imageKind": "Clear 80 mL square glass honey jar with black screw lid",
+    "specNotes": "Model YGS-SPP0586 has an 80 mL catalog capacity, an approximately 110 g honey fill and overall dimensions of 51 mm width by 54 mm height. We supply the jar with lid, sealing, label and export-packing options according to the filling process, order quantity and destination."
+  },
+  {
     "slug": "180ml-hexagonal-glass-honey-jar-black-lid",
     "title": "180 mL Hexagonal Glass Honey Jar with Black Lid",
     "model": "YGS-SPP0585",

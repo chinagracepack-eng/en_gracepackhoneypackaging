@@ -1,5 +1,33 @@
 [
   {
+    "slug": "85ml-hexagonal-glass-honey-jar-black-lid",
+    "title": "85 mL Hexagonal Glass Honey Jar with Black Lid",
+    "model": "YGS-SPP0583",
+    "material": "Glass",
+    "image": "/assets/honey-gallery/85ml-hexagonal-glass-honey-jar-black-lid/full.webp",
+    "categories": ["glass", "mini", "hexagon"],
+    "description": "We supply the YGS-SPP0583 clear hexagonal glass honey jar in an 85 mL capacity for an approximately 120 g honey fill. Its six-sided body, black screw lid and compact format suit samples, gift packs and small retail portions.",
+    "volume": "85 mL",
+    "honeyWeight": "Approx. 120 g",
+    "neck": "Model-specific glass finish matched to the selected black screw lid",
+    "gallery": [],
+    "variants": [
+      {
+        "model": "YGS-SPP0583",
+        "volume": "85 mL",
+        "honeyWeight": "Approx. 120 g",
+        "neck": "Model-specific glass finish matched to the selected black screw lid",
+        "closure": "Black screw lid with liner or sealing options selected for the filling process",
+        "image": "/assets/honey-gallery/85ml-hexagonal-glass-honey-jar-black-lid/full.webp",
+        "imageKind": "Clear 85 mL hexagonal glass honey jar with black screw lid, 55 mm diameter by 72 mm high",
+        "specId": "YGS-SPP0583"
+      }
+    ],
+    "closure": "Black screw lid with liner or sealing options selected for the filling process",
+    "imageKind": "Clear 85 mL hexagonal glass honey jar with black screw lid",
+    "specNotes": "Model YGS-SPP0583 has an 85 mL catalog capacity, an approximately 120 g honey fill and overall dimensions of 55 mm diameter by 72 mm height. We supply the jar with lid, sealing, label and export-packing options according to the filling process, order quantity and destination."
+  },
+  {
     "slug": "glass-beehive-honey-jars-black-lids",
     "title": "Glass Beehive Honey Jars with Black Lids",
     "model": "YGS-SPP0448 / YGS-SPP0449 / YGS-SPP0450 / YGS-SPP0451",

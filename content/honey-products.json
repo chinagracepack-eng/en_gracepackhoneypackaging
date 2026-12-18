@@ -1,5 +1,63 @@
 [
   {
+    "slug": "glass-beehive-honey-jars-black-lids",
+    "title": "Glass Beehive Honey Jars with Black Lids",
+    "model": "YGS-SPP0448 / YGS-SPP0449 / YGS-SPP0450 / YGS-SPP0451",
+    "material": "Glass",
+    "image": "/assets/honey-gallery/glass-beehive-honey-jars-black-lids/full.webp",
+    "categories": ["glass", "mini"],
+    "description": "Four clear glass beehive honey jars with coordinated ribbed profiles and black screw lids. Choose approximately 140 g, 250 g, 500 g or 1,000 g reference honey fills, then confirm the selected jar, lid, sealing system, label area and protective export packing with an approved sample.",
+    "volume": "100 mL / not stated / 350 mL / 720 mL",
+    "honeyWeight": "Approx. 140 g / 250 g / 500 g / 1,000 g",
+    "neck": "Model-specific glass finish; confirm with selected black lid",
+    "gallery": [],
+    "variants": [
+      {
+        "model": "YGS-SPP0448",
+        "volume": "100 mL",
+        "honeyWeight": "Approx. 140 g",
+        "neck": "Confirm complete glass finish with selected lid",
+        "closure": "Black screw lid shown; material and sealing system to be confirmed",
+        "image": "/assets/honey-gallery/glass-beehive-honey-jars-black-lids/full.webp",
+        "imageKind": "Clear 100 mL ribbed glass beehive honey jar with black screw lid, 54 mm diameter by 81 mm high",
+        "specId": "YGS-SPP0448"
+      },
+      {
+        "model": "YGS-SPP0449",
+        "volume": "Not stated",
+        "honeyWeight": "Approx. 250 g",
+        "neck": "Confirm complete glass finish with selected lid",
+        "closure": "Black screw lid shown; material and sealing system to be confirmed",
+        "image": "/assets/honey-gallery/glass-beehive-honey-jars-black-lids/body.webp",
+        "imageKind": "Clear ribbed glass beehive honey jar with black screw lid, 64 mm diameter by 94 mm high",
+        "specId": "YGS-SPP0449"
+      },
+      {
+        "model": "YGS-SPP0450",
+        "volume": "350 mL",
+        "honeyWeight": "Approx. 500 g",
+        "neck": "Confirm complete glass finish with selected lid",
+        "closure": "Black screw lid shown; material and sealing system to be confirmed",
+        "image": "/assets/honey-gallery/glass-beehive-honey-jars-black-lids/body.webp",
+        "imageKind": "Clear 350 mL ribbed glass beehive honey jar with black screw lid, 83 mm diameter by 112 mm high",
+        "specId": "YGS-SPP0450"
+      },
+      {
+        "model": "YGS-SPP0451",
+        "volume": "720 mL",
+        "honeyWeight": "Approx. 1,000 g",
+        "neck": "Confirm complete glass finish with selected lid",
+        "closure": "Black screw lid shown; material and sealing system to be confirmed",
+        "image": "/assets/honey-gallery/glass-beehive-honey-jars-black-lids/body.webp",
+        "imageKind": "Clear 720 mL ribbed glass beehive honey jar with black screw lid, 102 mm diameter by 149 mm high",
+        "specId": "YGS-SPP0451"
+      }
+    ],
+    "closure": "Black screw lid shown; material and sealing system to be confirmed",
+    "imageKind": "Clear ribbed glass beehive honey jar range with black screw lids in four coordinated sizes",
+    "specNotes": "YGS-SPP0448 is 100 mL with an approximately 140 g reference honey fill and measures 54 × 81 mm. YGS-SPP0449 has an approximately 250 g reference honey fill and measures 64 × 94 mm; no mL capacity was supplied. YGS-SPP0450 is 350 mL with an approximately 500 g reference fill and measures 83 × 112 mm. YGS-SPP0451 is 720 mL with an approximately 1,000 g reference fill and measures 102 × 149 mm. Confirm final fill weight, lid specification, sealing component, label area, carton packing and MOQ with the current sample and quotation."
+  },
+  {
     "slug": "112mm-ivory-abs-honeycomb-box-clear-ps-snap-on-lid",
     "title": "112 mm Ivory ABS Honeycomb Box with Clear PS Snap-On Lid",
     "model": "H-07",

@@ -112,6 +112,7 @@ import PetHoneyBottle245OrangeFlipTopDetail from "../../components/PetHoneyBottl
 import PetInvertedHoneyBearBottle168RestrictedDetail from "../../components/PetInvertedHoneyBearBottle168RestrictedDetail";
 import PetInvertedHoneyBottle148RestrictedDetail from "../../components/PetInvertedHoneyBottle148RestrictedDetail";
 import AbsHoneycombBox112Detail from "../../components/AbsHoneycombBox112Detail";
+import GlassBeehiveHoneyJarRangeDetail from "../../components/GlassBeehiveHoneyJarRangeDetail";
 export const dynamicParams = false;
 export function generateStaticParams() {
   return products.map((p) => ({ slug: p.slug }));
@@ -119,7 +120,9 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { slug: string } }) {
   const p = products.find((p) => p.slug === params.slug);
   if (!p) return {};
-  const title = p.slug === "112mm-ivory-abs-honeycomb-box-clear-ps-snap-on-lid"
+  const title = p.slug === "glass-beehive-honey-jars-black-lids"
+    ? "Glass Beehive Honey Jars with Black Lids | 4 Sizes"
+    : p.slug === "112mm-ivory-abs-honeycomb-box-clear-ps-snap-on-lid"
     ? "112 mm ABS Honeycomb Box with Clear Lid | H-07"
     : p.slug === "148ml-clear-pet-inverted-honey-squeeze-bottle-white-38mm-flip-top-stand-up-cap"
     ? "148 mL PET Inverted Honey Squeeze Bottle | YGS-SPP2859"
@@ -259,7 +262,9 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
     ? "250 mL PET Honey Squeeze Bottle with Silicone Cap"
     : p.title;
   const description =
-    p.slug === "112mm-ivory-abs-honeycomb-box-clear-ps-snap-on-lid"
+    p.slug === "glass-beehive-honey-jars-black-lids"
+      ? "Compare four clear glass beehive honey jars with black lids for approximately 140 g, 250 g, 500 g and 1,000 g honey fills. Review models, sizes and sample requirements."
+      : p.slug === "112mm-ivory-abs-honeycomb-box-clear-ps-snap-on-lid"
       ? "Wholesale H-07 ivory ABS honeycomb box with clear PS snap-on lid, 112 mm square format, 340 g content reference and 240-piece case pack."
       : p.slug === "148ml-clear-pet-inverted-honey-squeeze-bottle-white-38mm-flip-top-stand-up-cap"
       ? "Review restricted YGS-SPP2859: a 148 mL clear inverted PET honey squeeze bottle with white 38 mm flip-top cap and 160 mL brimful capacity."
@@ -483,6 +488,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
     isPetHoneyBearBottle250Spp2051 = p.slug === "250ml-clear-pet-honey-bear-bottle-yellow-flip-top-cap",
     isPetHoneySqueezeBottle250Valve = p.slug === "250ml-clear-pet-honey-squeeze-bottle-dual-colour-silicone-valve-cap",
     isPetHoneySqueezeBottle225Valve = p.slug === "225ml-clear-pet-honey-squeeze-bottle-dual-colour-silicone-valve-cap",
+    isGlassBeehiveJarRange = p.slug === "glass-beehive-honey-jars-black-lids",
     isAbsHoneycombBox112 = p.slug === "112mm-ivory-abs-honeycomb-box-clear-ps-snap-on-lid",
     isPetInvertedHoneyBottle148Restricted = p.slug === "148ml-clear-pet-inverted-honey-squeeze-bottle-white-38mm-flip-top-stand-up-cap",
     isPetInvertedHoneyBearBottle168Restricted = p.slug === "168ml-clear-pet-inverted-honey-bear-bottle-yellow-37-400-flip-top-cap",
@@ -560,8 +566,9 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
     isSquarePetJarSeries = p.slug === "square-pet-honey-jars",
     isSmallWideMouthJarSeries = p.slug === "small-wide-mouth-honey-jars",
     isLatestProductTemplate = isPetInvertedHoneyBottle148Restricted || isPetHoneyBottle245OrangeFlipTop || isPetHoneyBottle190YellowValve || isPetHoneySqueezeBottle270YellowFlipTop || isPetHoneyBearBottle235YellowFlipTop || isPetHoneyJar183WhiteFlipTop || isPetHoneyJar360BrownBlackTamperEvidentCap || isPetHoneyJar195BlackTamperEvidentCap || isPetHoneyBottle500TamperEvidentSpout || isPetHoneySqueezeBottle320YellowFlipTop || isPetHoneySqueezeBottle356YellowFlipTop || isPetHoneySqueezeBottle369YellowFlipTop || isPetHoneySqueezeBottle175YellowFlipTop || isPetInvertedHoneyBottle225GoldValve || isPetHoneySqueezeBottle283WhiteFlipTop || isPetInvertedHoneyBottle356WhiteFlipTop || isPetHoneyJar353BrownTwoPieceCap || isPetHoneySqueezeBottle257BlackFlipTop || isPetHoneySqueezeBottle264YellowSiliconeValve || isPetInvertedHoneyBottle354YellowStandUpCap || isPetHoneyJar170BrownBlackTamperEvidentCap || isPetHoneyJar170BlackTamperEvidentCap || isPetHoneyJar750WhiteTamperEvidentCap || isPetHoneyJar325WhiteTamperEvidentCap || isPetHoneySqueezeBottle91YellowValve || isPetHoneyJar220GoldScrewLid || isPetHoneyJar498BlackPerforatedCapRestricted || isPetHoneySqueezeBottle375OrangeNozzle || isPetHoneySqueezeBottle183YellowNozzle || isPetHoneySqueezeBottle368OrangeNozzle || isPetRoundHoneyJar223WhiteScrewLid || isPpHoneyBeverageBottle306FlipTopSpout || isPetMiniHoneyJar78ClampLid || isPetHoneySqueezeBottle250 || isPetHoneySqueezeBottle360 || isPetHoneyJar180 || isPetHoneyBearBottle160 || isLdpeHoneySqueezeBottle720 || isPetInvertedHoneyBottle320 || isPetInvertedHoneyBottle360 || isPetHoneySqueezeBottle180 || isPetHoneySqueezeBottle250FlipTop || isPetInvertedHoneyBottle720 || isPetInvertedHoneyBottle355 || isPetHoneySqueezeBottle230 || isPetHoneySqueezeBottle186 || isPetHoneySqueezeBottle365 || isPetHoneySqueezeBottle730 || isPetHoneySqueezeBottle290 || isPetHoneySqueezeBottle490 || isPetHoneySqueezeBottle300Nozzle || isMiniPetHoneyBearBottle45 || isPetHoneySqueezeBottle250Valve || isPetHoneySqueezeBottle225Valve || isPetHoneySqueezeBottle420Restricted || isPetInvertedHoneyBottle729Restricted || isPetInvertedHoneyBottle730ValveRestricted || isPetHoneyBottle952Restricted || isPetHoneySqueezeBottle290PointedNozzle || isPetHoneySqueezeBottle357PointedNozzle || isPetHoneySqueezeBottle183RedValve || isPetInvertedHoneyBottle247GoldValve || isPeHoneySqueezeBottle346YellowFlipTop || isPetHoneyBearBottle250Spp2051 || isOvalInverted360 || isRibbed180,
-    useLatestProductTemplate = isAbsHoneycombBox112 || isLatestProductTemplate,
+    useLatestProductTemplate = isGlassBeehiveJarRange || isAbsHoneycombBox112 || isLatestProductTemplate,
     isEnhancedProduct =
+      isGlassBeehiveJarRange ||
       isAbsHoneycombBox112 ||
       isPetInvertedHoneyBottle148Restricted ||
       isPetHoneyBottle245OrangeFlipTop ||
@@ -717,7 +724,9 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
           value: p.honeyWeight,
         },
       ];
-  const productSubtitle = isAbsHoneycombBox112
+  const productSubtitle = isGlassBeehiveJarRange
+    ? "Four clear ribbed glass honey jar sizes with black screw lids for approximately 140 g to 1,000 g honey fills"
+    : isAbsHoneycombBox112
     ? "H-07 square ivory ABS honeycomb box with a clear PS snap-on lid and 340 g recorded content reference"
     : isPetInvertedHoneyBottle148Restricted
     ? "Restricted YGS-SPP2859 148 mL clear inverted PET honey squeeze bottle with a white 38 mm flip-top stand-up cap"
@@ -924,7 +933,16 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
                                             : isSmallWideMouthJarSeries
                                               ? "Seven compact PET jars for approximately 250–280 g honey fills"
                                               : "Eight cap-down PET formats for ready-to-dispense honey packs";
-  const enhancedHighlights = isAbsHoneycombBox112
+  const enhancedHighlights = isGlassBeehiveJarRange
+    ? [
+        "Four glass jar sizes",
+        "Models YGS-SPP0448–0451",
+        "Approx. 140 g–1,000 g honey fills",
+        "Clear ribbed glass bodies",
+        "Black screw lids shown",
+        "54–102 mm diameter range",
+      ]
+    : isAbsHoneycombBox112
     ? [
         "Model H-07",
         "Ivory ABS lower box",
@@ -1874,7 +1892,9 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
             <ul className={useLatestProductTemplate ? "product-highlights a71-keyword-strip" : "product-highlights"} aria-label="Product highlights">
               {isEnhancedProduct ? (
                 <>
-                  {(isAbsHoneycombBox112
+                  {(isGlassBeehiveJarRange
+                    ? ["Glass beehive honey jars", "Four coordinated sizes", "Black screw lids shown", "Approx. 140 g–1,000 g honey fills"]
+                    : isAbsHoneycombBox112
                     ? ["112 mm honeycomb box", "Ivory ABS lower box", "Clear PS snap-on lid", "340 g content reference"]
                     : isPetInvertedHoneyBottle148Restricted
                     ? ["148 mL inverted honey squeeze bottle", "Restricted private mould", "White 38 mm flip-top stand-up cap", "160 mL brimful capacity"]
@@ -1990,8 +2010,8 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
             {useLatestProductTemplate && (
               <div className="a71-spec-badges" aria-label={`${p.model} key specifications`}>
                 {enhancedHighlights.slice(0, 2).map((item) => <span key={item}>{item}</span>)}
-                <span>{isAbsHoneycombBox112 ? "GZ-34 / GZ-9 matched pack" : isPetInvertedHoneyBottle148Restricted ? "38 mm finish reference" : isPetHoneyBottle245OrangeFlipTop ? "40.5 mm outside-diameter reference" : isPetHoneyBottle190YellowValve ? "36.5-400 finish reference" : isPetHoneySqueezeBottle270YellowFlipTop ? "37-400 finish reference" : isPetHoneyBearBottle235YellowFlipTop ? "37-400 finish reference" : isPetHoneyJar183WhiteFlipTop ? "37-400 finish reference" : isPetHoneyJar360BrownBlackTamperEvidentCap ? "63 mm finish reference" : isPetHoneyJar195BlackTamperEvidentCap ? "57 mm finish reference" : isPetHoneyBottle500TamperEvidentSpout ? "37 mm finish reference" : isPetHoneySqueezeBottle320YellowFlipTop ? "37-400 cap-family reference" : isPetHoneySqueezeBottle356YellowFlipTop || isPetHoneySqueezeBottle369YellowFlipTop || isPetHoneySqueezeBottle175YellowFlipTop ? "37-400 neck" : isPetInvertedHoneyBottle225GoldValve ? "28 mm finish reference" : isPetHoneySqueezeBottle283WhiteFlipTop ? "37-400 neck" : isPetInvertedHoneyBottle356WhiteFlipTop ? "37-400 neck" : isPetHoneyJar353BrownTwoPieceCap ? "60 mm neck reference" : isPetHoneySqueezeBottle257BlackFlipTop ? "38-400 neck" : isPetHoneySqueezeBottle264YellowSiliconeValve ? "31-400 neck" : isPetInvertedHoneyBottle354YellowStandUpCap ? "26 mm finish reference" : isRibbed180 ? "31-400 neck" : isPetHoneyJar170BrownBlackTamperEvidentCap || isPetHoneyJar170BlackTamperEvidentCap ? "57 mm neck reference" : isPetHoneyJar750WhiteTamperEvidentCap ? "82 mm neck reference" : isPetHoneyJar325WhiteTamperEvidentCap ? "63-410 neck" : isPetHoneySqueezeBottle91YellowValve ? "32 mm finish reference" : isPetHoneyJar498BlackPerforatedCapRestricted ? "63 mm finish reference" : isPetHoneySqueezeBottle375OrangeNozzle ? "41-410 neck" : isPetHoneySqueezeBottle183YellowNozzle ? "33 mm neck reference" : isPetHoneySqueezeBottle368OrangeNozzle ? "41-410 neck" : isPetRoundHoneyJar223WhiteScrewLid ? "57-410 neck" : isPpHoneyBeverageBottle306FlipTopSpout ? "38 mm finish reference" : isPetMiniHoneyJar78ClampLid ? "45 mm finish reference" : isPeHoneySqueezeBottle346YellowFlipTop ? "31-400 neck" : isPetInvertedHoneyBottle247GoldValve ? "28 mm finish reference" : isPetHoneySqueezeBottle183RedValve ? "42-400 neck" : isPetHoneySqueezeBottle357PointedNozzle ? "38 mm finish reference" : isPetHoneySqueezeBottle290PointedNozzle ? "30 mm finish reference" : isPetHoneyBottle952Restricted ? "62 mm finish reference" : isPetInvertedHoneyBottle729Restricted || isPetInvertedHoneyBottle730ValveRestricted ? "42 mm finish reference" : isPetPigHoneyBottle420Restricted ? "38 mm finish reference" : isPetHoneySqueezeBottle420Restricted ? "37 mm finish reference" : isMiniPetHoneyBearBottle45 ? "24-410 reference" : isPetHoneyBearBottle250Spp2051 || isPetHoneySqueezeBottle250Valve || isPetHoneySqueezeBottle225Valve ? "38-400 neck" : isPetHoneySqueezeBottle250 ? "41-400 neck" : isPetHoneySqueezeBottle360 ? "38-410 neck" : isPetHoneySqueezeBottle290 ? "38 mm closure reference" : isPetHoneySqueezeBottle490 || isPetHoneySqueezeBottle300Nozzle ? "38-400 neck" : isPetInvertedHoneyBottle320 ? "28-400 neck" : isPetInvertedHoneyBottle360 || isPetInvertedHoneyBottle355 || isOvalInverted360 ? "28 mm neck reference" : isPetHoneySqueezeBottle230 || isPetHoneySqueezeBottle186 || isPetHoneySqueezeBottle365 || isPetHoneySqueezeBottle730 || isPetHoneyBearBottle160 || isLdpeHoneySqueezeBottle720 || isPetHoneySqueezeBottle180 || isPetHoneySqueezeBottle250FlipTop || isPetInvertedHoneyBottle720 ? "37-400 neck" : "57 mm neck"}</span>
-                <span>{isAbsHoneycombBox112 ? "MOQ 5,000 pieces" : isPetHoneyBottle245OrangeFlipTop ? "MOQ 5,000 pieces" : isPetHoneyBottle190YellowValve ? "MOQ 5,000 pieces" : isPetHoneySqueezeBottle368OrangeNozzle || isPpHoneyBeverageBottle306FlipTopSpout || isPetMiniHoneyJar78ClampLid || isPeHoneySqueezeBottle346YellowFlipTop ? "MOQ confirmed with quote" : isPetHoneyJar498BlackPerforatedCapRestricted || isLdpeHoneySqueezeBottle720 || isPetInvertedHoneyBottle360 || isPetInvertedHoneyBottle720 || isPetInvertedHoneyBottle355 || isPetHoneySqueezeBottle420Restricted || isPetInvertedHoneyBottle729Restricted || isPetInvertedHoneyBottle730ValveRestricted || isPetHoneyBottle952Restricted ? "Confirm availability" : "MOQ 5,000 sets"}</span>
+                <span>{isGlassBeehiveJarRange ? "54–102 mm diameter range" : isAbsHoneycombBox112 ? "GZ-34 / GZ-9 matched pack" : isPetInvertedHoneyBottle148Restricted ? "38 mm finish reference" : isPetHoneyBottle245OrangeFlipTop ? "40.5 mm outside-diameter reference" : isPetHoneyBottle190YellowValve ? "36.5-400 finish reference" : isPetHoneySqueezeBottle270YellowFlipTop ? "37-400 finish reference" : isPetHoneyBearBottle235YellowFlipTop ? "37-400 finish reference" : isPetHoneyJar183WhiteFlipTop ? "37-400 finish reference" : isPetHoneyJar360BrownBlackTamperEvidentCap ? "63 mm finish reference" : isPetHoneyJar195BlackTamperEvidentCap ? "57 mm finish reference" : isPetHoneyBottle500TamperEvidentSpout ? "37 mm finish reference" : isPetHoneySqueezeBottle320YellowFlipTop ? "37-400 cap-family reference" : isPetHoneySqueezeBottle356YellowFlipTop || isPetHoneySqueezeBottle369YellowFlipTop || isPetHoneySqueezeBottle175YellowFlipTop ? "37-400 neck" : isPetInvertedHoneyBottle225GoldValve ? "28 mm finish reference" : isPetHoneySqueezeBottle283WhiteFlipTop ? "37-400 neck" : isPetInvertedHoneyBottle356WhiteFlipTop ? "37-400 neck" : isPetHoneyJar353BrownTwoPieceCap ? "60 mm neck reference" : isPetHoneySqueezeBottle257BlackFlipTop ? "38-400 neck" : isPetHoneySqueezeBottle264YellowSiliconeValve ? "31-400 neck" : isPetInvertedHoneyBottle354YellowStandUpCap ? "26 mm finish reference" : isRibbed180 ? "31-400 neck" : isPetHoneyJar170BrownBlackTamperEvidentCap || isPetHoneyJar170BlackTamperEvidentCap ? "57 mm neck reference" : isPetHoneyJar750WhiteTamperEvidentCap ? "82 mm neck reference" : isPetHoneyJar325WhiteTamperEvidentCap ? "63-410 neck" : isPetHoneySqueezeBottle91YellowValve ? "32 mm finish reference" : isPetHoneyJar498BlackPerforatedCapRestricted ? "63 mm finish reference" : isPetHoneySqueezeBottle375OrangeNozzle ? "41-410 neck" : isPetHoneySqueezeBottle183YellowNozzle ? "33 mm neck reference" : isPetHoneySqueezeBottle368OrangeNozzle ? "41-410 neck" : isPetRoundHoneyJar223WhiteScrewLid ? "57-410 neck" : isPpHoneyBeverageBottle306FlipTopSpout ? "38 mm finish reference" : isPetMiniHoneyJar78ClampLid ? "45 mm finish reference" : isPeHoneySqueezeBottle346YellowFlipTop ? "31-400 neck" : isPetInvertedHoneyBottle247GoldValve ? "28 mm finish reference" : isPetHoneySqueezeBottle183RedValve ? "42-400 neck" : isPetHoneySqueezeBottle357PointedNozzle ? "38 mm finish reference" : isPetHoneySqueezeBottle290PointedNozzle ? "30 mm finish reference" : isPetHoneyBottle952Restricted ? "62 mm finish reference" : isPetInvertedHoneyBottle729Restricted || isPetInvertedHoneyBottle730ValveRestricted ? "42 mm finish reference" : isPetPigHoneyBottle420Restricted ? "38 mm finish reference" : isPetHoneySqueezeBottle420Restricted ? "37 mm finish reference" : isMiniPetHoneyBearBottle45 ? "24-410 reference" : isPetHoneyBearBottle250Spp2051 || isPetHoneySqueezeBottle250Valve || isPetHoneySqueezeBottle225Valve ? "38-400 neck" : isPetHoneySqueezeBottle250 ? "41-400 neck" : isPetHoneySqueezeBottle360 ? "38-410 neck" : isPetHoneySqueezeBottle290 ? "38 mm closure reference" : isPetHoneySqueezeBottle490 || isPetHoneySqueezeBottle300Nozzle ? "38-400 neck" : isPetInvertedHoneyBottle320 ? "28-400 neck" : isPetInvertedHoneyBottle360 || isPetInvertedHoneyBottle355 || isOvalInverted360 ? "28 mm neck reference" : isPetHoneySqueezeBottle230 || isPetHoneySqueezeBottle186 || isPetHoneySqueezeBottle365 || isPetHoneySqueezeBottle730 || isPetHoneyBearBottle160 || isLdpeHoneySqueezeBottle720 || isPetHoneySqueezeBottle180 || isPetHoneySqueezeBottle250FlipTop || isPetInvertedHoneyBottle720 ? "37-400 neck" : "57 mm neck"}</span>
+                <span>{isGlassBeehiveJarRange ? "MOQ confirmed with quote" : isAbsHoneycombBox112 ? "MOQ 5,000 pieces" : isPetHoneyBottle245OrangeFlipTop ? "MOQ 5,000 pieces" : isPetHoneyBottle190YellowValve ? "MOQ 5,000 pieces" : isPetHoneySqueezeBottle368OrangeNozzle || isPpHoneyBeverageBottle306FlipTopSpout || isPetMiniHoneyJar78ClampLid || isPeHoneySqueezeBottle346YellowFlipTop ? "MOQ confirmed with quote" : isPetHoneyJar498BlackPerforatedCapRestricted || isLdpeHoneySqueezeBottle720 || isPetInvertedHoneyBottle360 || isPetInvertedHoneyBottle720 || isPetInvertedHoneyBottle355 || isPetHoneySqueezeBottle420Restricted || isPetInvertedHoneyBottle729Restricted || isPetInvertedHoneyBottle730ValveRestricted || isPetHoneyBottle952Restricted ? "Confirm availability" : "MOQ 5,000 sets"}</span>
               </div>
             )}
             {!useLatestProductTemplate && <a className="text-link full-spec-link" href="#specifications">
@@ -2048,7 +2068,9 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
             <a href="#product-quality">Why Gracepack</a>
             <a href="#ordering">FAQ</a>
           </nav>}
-          {isAbsHoneycombBox112 ? (
+          {isGlassBeehiveJarRange ? (
+            <GlassBeehiveHoneyJarRangeDetail />
+          ) : isAbsHoneycombBox112 ? (
             <AbsHoneycombBox112Detail />
           ) : isPetInvertedHoneyBottle148Restricted ? (
             <PetInvertedHoneyBottle148RestrictedDetail />
@@ -2313,7 +2335,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
           mpn: p.model,
           description: p.description,
           material: p.material,
-          image: (useLatestProductTemplate ? ["full", "closure", "application"] : ["full", "closure", "body", "application"]).map(
+          image: (isGlassBeehiveJarRange ? ["full", "body", "application"] : useLatestProductTemplate ? ["full", "closure", "application"] : ["full", "closure", "body", "application"]).map(
             (view) => siteUrl + `/assets/honey-gallery/${p.slug}/${view}.webp`,
           ),
           url: siteUrl + `/products/${p.slug}/`,

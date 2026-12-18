@@ -93,8 +93,15 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
   const isH07=slug==='112mm-ivory-abs-honeycomb-box-clear-ps-snap-on-lid';
   const isYGSSPP2849=slug==='168ml-clear-pet-inverted-honey-bear-bottle-yellow-37-400-flip-top-cap';
   const isYGSSPP2644=slug==='245ml-clear-pet-honey-bottle-orange-flip-top-dispensing-cap';
-  const isLatestTemplate=isH07||isYGSSPP2859||isYGSSPP2849||isYGSSPP2644||isYGSSPP2618||isA71||isF001||isFD95||isG02||isG09||isG104||isG105||isG109||isG111||isG112||isG12||isG35||isG41_230||isG017||isGF018||isGF019||isGF037||isSPP0519||isSPP0819||isSPP1651||isSPP2051||isSPP2279||isSPP2827||isSPP2848||isG107||isG113||isKH2||isA26||isA53||isA72||isSPP1229||isSPP1230||isSPP1468||isSPP1642||isSPP1712||isA421||isA51||isA52||isA54||isAD10||isAD4||isF003||isFD85||isFD98||isFD99||isFD99Z||isG07||isG32||isGF025||isGF030||isYGSSPP0010||isYGSSPP0832||isYGSSPP0833||isYGSSPP1477||isYGSSPP1612||isYGSSPP1640||isYGSSPP1658||isYGSSPP1794||isYGSSPP1967||isYGSSPP1968Z||isYGSSPP1988||isYGSSPP2286||isYGSSPP2390||isYGSSPP2593;
-  const views=isH07
+  const isGlassBeehiveJarRange=slug==='glass-beehive-honey-jars-black-lids';
+  const isLatestTemplate=isGlassBeehiveJarRange||isH07||isYGSSPP2859||isYGSSPP2849||isYGSSPP2644||isYGSSPP2618||isA71||isF001||isFD95||isG02||isG09||isG104||isG105||isG109||isG111||isG112||isG12||isG35||isG41_230||isG017||isGF018||isGF019||isGF037||isSPP0519||isSPP0819||isSPP1651||isSPP2051||isSPP2279||isSPP2827||isSPP2848||isG107||isG113||isKH2||isA26||isA53||isA72||isSPP1229||isSPP1230||isSPP1468||isSPP1642||isSPP1712||isA421||isA51||isA52||isA54||isAD10||isAD4||isF003||isFD85||isFD98||isFD99||isFD99Z||isG07||isG32||isGF025||isGF030||isYGSSPP0010||isYGSSPP0832||isYGSSPP0833||isYGSSPP1477||isYGSSPP1612||isYGSSPP1640||isYGSSPP1658||isYGSSPP1794||isYGSSPP1967||isYGSSPP1968Z||isYGSSPP1988||isYGSSPP2286||isYGSSPP2390||isYGSSPP2593;
+  const views=isGlassBeehiveJarRange
+    ? [
+        {key:'full',label:'100 mL Jar',detail:'clear YGS-SPP0448 ribbed glass beehive honey jar with black screw lid on a white background'},
+        {key:'body',label:'Four Sizes',detail:'four clear ribbed glass beehive honey jars with black lids and model-specific diameter and height references'},
+        {key:'application',label:'Honey Application',detail:'ribbed glass beehive honey jar filled with amber honey beside toast and a honey dipper in a bright kitchen'}
+      ]
+    : isH07
     ? [
         {key:'full',label:'Product Detail',detail:'dimensioned H-07 square ivory ABS honeycomb box with clear PS snap-on lid, approximately 112 by 112 by 41 mm assembled'},
         {key:'closure',label:'Lid Detail',detail:'clear PS snap-on upper lid for the H-07 honeycomb box shown from above and from the side with 113 mm and 9.6 mm references'},
@@ -512,8 +519,8 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
   const [selected,setSelected]=useState(0);
   const active=views[selected];
   const source=(key:string)=>`/assets/honey-gallery/${slug}/${key}.webp`;
-  const fullWidth=isF001?1024:1254;
-  const assetVersion=isH07?'20261216b':isYGSSPP2859?'20261216a':isGF025?'20261214c':isG32?'20261214b':isG07?'20261214a':isFD98?'20261212u':isFD85?'20261212t':isF003?'20261212s':isAD4?'20261212r':isAD10?'20261212q':isA54?'20261212p':isA52?'20261212o':isA51?'20261212n':isA421?'20261212m':isSPP1712?'20261212l':isSPP1642?'20261212k':isSPP1468?'20261212j':isSPP1230?'20261212i':isA72?'20261212h':isA53?'20261212g':isA26?'20261212f':isKH2?'20261212e':isG113?'20261212d':isG107?'20261212c':isSPP2848?'20261212b':isSPP2827?'20261212a':isSPP2279?'20261211m':isSPP2051?'20261211l':isSPP1651?'20261211k':isSPP0819?'20261211j':isSPP0519?'20261211i':isGF037?'20261211h':isGF019?'20261211g':isGF018?'20261211f':isG017?'20261211e':isG41_230?'20261211d':isG35?'20261211c':isG104||isG105||isG109||isG111||isG112||isG12?'20261211b':'20261209d';
+  const fullWidth=isGlassBeehiveJarRange||isF001?1024:1254;
+  const assetVersion=isGlassBeehiveJarRange?'20261218a':isH07?'20261216b':isYGSSPP2859?'20261216a':isGF025?'20261214c':isG32?'20261214b':isG07?'20261214a':isFD98?'20261212u':isFD85?'20261212t':isF003?'20261212s':isAD4?'20261212r':isAD10?'20261212q':isA54?'20261212p':isA52?'20261212o':isA51?'20261212n':isA421?'20261212m':isSPP1712?'20261212l':isSPP1642?'20261212k':isSPP1468?'20261212j':isSPP1230?'20261212i':isA72?'20261212h':isA53?'20261212g':isA26?'20261212f':isKH2?'20261212e':isG113?'20261212d':isG107?'20261212c':isSPP2848?'20261212b':isSPP2827?'20261212a':isSPP2279?'20261211m':isSPP2051?'20261211l':isSPP1651?'20261211k':isSPP0819?'20261211j':isSPP0519?'20261211i':isGF037?'20261211h':isGF019?'20261211g':isGF018?'20261211f':isG017?'20261211e':isG41_230?'20261211d':isG35?'20261211c':isG104||isG105||isG109||isG111||isG112||isG12?'20261211b':'20261209d';
   const imageSource=(key:string)=>isLatestTemplate?`${source(key)}?v=${assetVersion}`:source(key);
   const imageSourceSet=(key:string)=>isLatestTemplate
     ? `/assets/honey-gallery/${slug}/${key}-480.webp?v=${assetVersion} 480w, /assets/honey-gallery/${slug}/${key}-768.webp?v=${assetVersion} 768w, ${source(key)}?v=${assetVersion} ${fullWidth}w`

@@ -43,7 +43,7 @@ const categoryOrderText:Record<string,string>={
 };
 export const dynamicParams=false;
 export function generateStaticParams(){return [...categories.map(c=>({slug:c.slug})),...infoPages.map(slug=>({slug}))];}
-export function generateMetadata({params}:{params:{slug:string}}){const c=categories.find(c=>c.slug===params.slug),i=information[params.slug];if(c)return meta(`${c.title} Wholesale`,c.description,`/${c.slug}/`,c.image);return i?meta(seoTitles[params.slug]||i.title,i.description,`/${params.slug}/`,i.image):{};}
+export function generateMetadata({params}:{params:{slug:string}}){const c=categories.find(c=>c.slug===params.slug),i=information[params.slug];if(c)return meta(c.id==='plastic'?'Wholesale Plastic Honey Bottles':`${c.title} Wholesale`,c.id==='plastic'?'Wholesale plastic honey bottles in PET, LDPE, PE and PP, with matched closures, samples, custom colors and export packing from Gracepack.':c.description,`/${c.slug}/`,c.image);return i?meta(seoTitles[params.slug]||i.title,i.description,`/${params.slug}/`,i.image):{};}
 export default function Page({params}:{params:{slug:string}}){
  const c=categories.find(c=>c.slug===params.slug);
  if(c){

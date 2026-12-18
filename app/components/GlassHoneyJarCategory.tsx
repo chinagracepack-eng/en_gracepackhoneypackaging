@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import RelatedProductCategories from './RelatedProductCategories';
 
 const moreLinks=[
  ['Hexagon Honey Jars','See six-sided glass jars with flat label faces and matching metal lids.','/hexagon-honey-jars/'],
@@ -42,10 +43,10 @@ const questions=[
 ];
 
 const related=[
- ['Hexagon Honey Jars','Six-sided glass honey jars with flat label faces and matching metal lids.','/hexagon-honey-jars/','/assets/honey-gallery/hexagon-glass-honey-jars/full.webp'],
- ['Mini Honey Jars','Compact glass jars for commercial samples, hospitality portions and other small fills.','/mini-honey-jars/','/assets/honey-gallery/mini-glass-honey-jar-25ml/full.webp'],
- ['Plastic Honey Jars','Wide-mouth, round, square, ribbed and handled PET jar formats with matching caps.','/plastic-honey-jars/','/assets/honey-gallery/wide-mouth-pet-honey-jar-370ml/full.webp'],
- ['Honey Bottle Caps & Jar Lids','Metal lids, plastic screw caps, dispensing caps, valves, liners and seals.','/honey-jar-lids-and-caps/','/assets/honey-gallery/metal-twist-off-honey-jar-lids/full.webp']
+ ['Hexagon Honey Jars','Six-sided glass honey jars with flat label faces and matching metal lids.','/hexagon-honey-jars/'],
+ ['Mini Honey Jars','Compact glass jars for commercial samples, hospitality portions and other small fills.','/mini-honey-jars/'],
+ ['Plastic Honey Jars','Wide-mouth, round, square, ribbed and handled PET jar formats with matching caps.','/plastic-honey-jars/'],
+ ['Honey Bottle Caps & Jar Lids','Metal lids, plastic screw caps, dispensing caps, valves, liners and seals.','/honey-jar-lids-and-caps/']
 ];
 
 export default function GlassHoneyJarCategory(){return <div className="plastic-category-content glass-category-content">
@@ -54,5 +55,5 @@ export default function GlassHoneyJarCategory(){return <div className="plastic-c
  <section className="plastic-category-section plastic-documents"><div className="wrap plastic-document-layout"><div><p className="section-label">ORDER DOCUMENTS</p><h2>Documents for Your Glass Honey Jar Order</h2><p>We connect the jar, matching lid and export packing to one order specification. Tell us the selected model and destination market, and we will prepare the product, packing and available component documents for that order.</p></div><div className="plastic-document-list">{documents.map(([title,text,href])=><Link href={href} key={title}><span className="plastic-doc-icon" aria-hidden="true">→</span><div><h3>{title}</h3><p>{text}</p><b>View details</b></div></Link>)}</div></div></section>
  <section className="plastic-category-section plastic-support"><div className="wrap"><div className="plastic-centered-heading"><h2>What This Category Supports</h2></div><div className="plastic-support-grid">{support.map(([title,items])=><article key={title}><span className="plastic-cube" aria-hidden="true">◇</span><h3>{title}</h3><ul>{items.map(item=><li key={item}>{item}</li>)}</ul></article>)}</div></div></section>
  <section className="plastic-category-section plastic-questions"><div className="wrap"><div className="plastic-centered-heading"><h2>Questions Customers Ask Us About Glass Honey Jars</h2></div><div className="plastic-question-grid">{questions.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
- <section className="plastic-category-section plastic-related"><div className="wrap"><div className="plastic-centered-heading"><h2>Related Product Categories</h2></div><div className="plastic-related-grid">{related.map(([title,text,href,image])=><Link href={href} key={href}><img src={image} width="768" height="512" loading="lazy" alt={title}/><div><p className="section-label">HONEY PACKAGING</p><h3>{title}</h3><p>{text}</p></div></Link>)}</div></div></section>
+ <RelatedProductCategories items={related}/>
  </div>}

@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import RelatedProductCategories from './RelatedProductCategories';
 
 const moreLinks=[
  ['Plastic Honey Bottles','Choose the PET bottle first, then match its complete neck finish to a compatible closure.','/plastic-honey-bottles/'],
@@ -49,10 +50,10 @@ const questions=[
 ];
 
 const related=[
- ['Plastic Honey Bottles','PET squeeze, bear, inverted and wide-mouth formats requiring model-specific closure matching.','/plastic-honey-bottles/','/assets/honey-gallery/pet-honey-bear-bottle-320ml/full.webp'],
- ['Honey Squeeze Bottles','Upright, nozzle and cap-down bottles for controlled honey dispensing.','/honey-squeeze-bottles/','/assets/honey-gallery/ribbed-honey-squeeze-bottle-180ml/full.webp'],
- ['Plastic Honey Jars','Wide-mouth PET jars with PP, PE and aluminum cap options.','/plastic-honey-jars/','/assets/honey-gallery/wide-mouth-pet-honey-jar-370ml/full.webp'],
- ['Glass Honey Jars','Mini, hexagonal and beehive-shaped glass jars with matched metal lids.','/glass-honey-jars/','/assets/honey-gallery/hexagon-glass-honey-jars/full.webp']
+ ['Plastic Honey Bottles','PET squeeze, bear, inverted and wide-mouth formats requiring model-specific closure matching.','/plastic-honey-bottles/'],
+ ['Honey Squeeze Bottles','Upright, nozzle and cap-down bottles for controlled honey dispensing.','/honey-squeeze-bottles/'],
+ ['Plastic Honey Jars','Wide-mouth PET jars with PP, PE and aluminum cap options.','/plastic-honey-jars/'],
+ ['Glass Honey Jars','Mini, hexagonal and beehive-shaped glass jars with matched metal lids.','/glass-honey-jars/']
 ];
 
 export default function HoneyClosureCategory(){return <div className="plastic-category-content">
@@ -62,5 +63,5 @@ export default function HoneyClosureCategory(){return <div className="plastic-ca
  <section className="plastic-category-section plastic-support"><div className="wrap"><div className="plastic-centered-heading"><h2>What This Category Supports</h2></div><div className="plastic-support-grid">{support.map(([title,items])=><article key={title}><span className="plastic-cube" aria-hidden="true">◇</span><h3>{title}</h3><ul>{items.map(item=><li key={item}>{item}</li>)}</ul></article>)}</div></div></section>
  <section className="plastic-category-section plastic-choosing"><div className="wrap"><div className="plastic-centered-heading"><h2>Choosing Honey Caps & Jar Lids with Gracepack</h2><p>We begin with the exact bottle or jar and its use, then match the full neck finish, closure material, dispensing outlet, valve, liner or seal before approving an assembled sample.</p></div><div className="plastic-choice-grid">{choices.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
  <section className="plastic-category-section plastic-questions"><div className="wrap"><div className="plastic-centered-heading"><h2>Questions Customers Ask Us About Honey Caps & Jar Lids</h2></div><div className="plastic-question-grid">{questions.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
- <section className="plastic-category-section plastic-related"><div className="wrap"><div className="plastic-centered-heading"><h2>Related Product Categories</h2></div><div className="plastic-related-grid">{related.map(([title,text,href,image])=><Link href={href} key={href}><img src={image} width="768" height="512" loading="lazy" alt={title}/><div><p className="section-label">HONEY PACKAGING</p><h3>{title}</h3><p>{text}</p></div></Link>)}</div></div></section>
+ <RelatedProductCategories items={related}/>
  </div>}

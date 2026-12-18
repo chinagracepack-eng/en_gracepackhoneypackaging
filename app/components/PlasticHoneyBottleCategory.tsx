@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import RelatedProductCategories from './RelatedProductCategories';
 
 const moreLinks=[
  ['Honey Squeeze Bottles','Browse our upright, ribbed and nozzle-cap PET bottles for controlled honey dispensing.','/honey-squeeze-bottles/'],
@@ -42,10 +43,10 @@ const questions=[
 ];
 
 const related=[
- ['Honey Bear Bottles','PET bear bottles with molded character details, front label panels and dispensing caps.','/honey-bear-bottles/','/assets/honey-gallery/clear-pet-honey-bear-bottle-range/full.webp'],
- ['Honey Squeeze Bottles','Upright, ribbed, nozzle and inverted bottle formats for controlled honey dispensing.','/honey-squeeze-bottles/','/assets/honey-gallery/ribbed-honey-squeeze-bottle-180ml/full.webp'],
- ['Plastic Honey Jars','Browse wide-mouth PET jar formats separately when spoon access or a conventional jar presentation is required.','/plastic-honey-jars/','/assets/honey-gallery/clear-pet-plastic-honey-jar-range-with-lids/full.webp'],
- ['Inverted Honey Bottles','Cap-down PET bottles with supporting closures and model-specific outlet options.','/inverted-honey-bottles/','/assets/honey-gallery/oval-inverted-honey-bottle/full.webp']
+ ['Honey Bear Bottles','PET bear bottles with molded character details, front label panels and dispensing caps.','/honey-bear-bottles/'],
+ ['Honey Squeeze Bottles','Upright, ribbed, nozzle and inverted bottle formats for controlled honey dispensing.','/honey-squeeze-bottles/'],
+ ['Plastic Honey Jars','Browse wide-mouth PET jar formats separately when spoon access or a conventional jar presentation is required.','/plastic-honey-jars/'],
+ ['Inverted Honey Bottles','Cap-down PET bottles with supporting closures and model-specific outlet options.','/inverted-honey-bottles/']
 ];
 
 export default function PlasticHoneyBottleCategory(){return <div className="plastic-category-content">
@@ -54,5 +55,5 @@ export default function PlasticHoneyBottleCategory(){return <div className="plas
  <section className="plastic-category-section plastic-documents"><div className="wrap plastic-document-layout"><div><p className="section-label">DOCUMENTS WE PROVIDE</p><h2>Documents Available for Selected Plastic Bottles</h2><p>Our current downloads include manufacturing certification and reports for identified PET bottle and PP cap samples. Documentation is model- and material-specific, so send us the selected bottle, closure, color and destination market and we will confirm which documents apply to that pack.</p></div><div className="plastic-document-list">{documents.map(([title,text,href])=><a href={href} target="_blank" rel="noopener" key={href}><span className="plastic-doc-icon" aria-hidden="true">↗</span><div><h3>{title}</h3><p>{text}</p><b>Open document</b></div></a>)}</div></div></section>
  <section className="plastic-category-section plastic-support"><div className="wrap"><div className="plastic-centered-heading"><h2>How Our Factory Supports Your Order</h2></div><div className="plastic-support-grid">{support.map(([title,items])=><article key={title}><span className="plastic-cube" aria-hidden="true">◇</span><h3>{title}</h3><ul>{items.map(item=><li key={item}>{item}</li>)}</ul></article>)}</div></div></section>
  <section className="plastic-category-section plastic-questions"><div className="wrap"><div className="plastic-centered-heading"><h2>Plastic Honey Bottle FAQs</h2></div><div className="plastic-question-grid">{questions.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
- <section className="plastic-category-section plastic-related"><div className="wrap"><div className="plastic-centered-heading"><h2>Related Product Categories</h2></div><div className="plastic-related-grid">{related.map(([title,text,href,image])=><Link href={href} key={href}><img src={image} width="768" height="512" loading="lazy" alt={title}/><div><p className="section-label">HONEY PACKAGING</p><h3>{title}</h3><p>{text}</p></div></Link>)}</div></div></section>
+ <RelatedProductCategories items={related}/>
  </div>}

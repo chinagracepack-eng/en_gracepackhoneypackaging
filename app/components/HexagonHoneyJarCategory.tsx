@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import RelatedProductCategories from './RelatedProductCategories';
 
 const moreLinks=[
  ['Glass Honey Jars','Compare hexagonal, mini round and beehive-shaped glass jars with matching metal lids.','/glass-honey-jars/'],
@@ -48,10 +49,10 @@ const questions=[
 ];
 
 const related=[
- ['Glass Honey Jars','Mini round, hexagonal, beehive-shaped and other glass jar formats with matching metal lids.','/glass-honey-jars/','/assets/honey-gallery/ribbed-glass-honey-jars/full.webp'],
- ['Mini Honey Jars','Compact glass jars for commercial samples, hospitality portions and other small honey fills.','/mini-honey-jars/','/assets/honey-gallery/mini-glass-honey-jar-25ml/full.webp'],
- ['Plastic Honey Jars','Lightweight wide-mouth PET jar formats with matching caps for honey packaging lines.','/plastic-honey-jars/','/assets/honey-gallery/wide-mouth-pet-honey-jar-370ml/full.webp'],
- ['Honey Bottle Caps & Jar Lids','Metal lids, plastic screw caps, dispensing closures, liners and sealing options.','/honey-jar-lids-and-caps/','/assets/honey-gallery/metal-twist-off-honey-jar-lids/full.webp']
+ ['Glass Honey Jars','Mini round, hexagonal, beehive-shaped and other glass jar formats with matching metal lids.','/glass-honey-jars/'],
+ ['Mini Honey Jars','Compact glass jars for commercial samples, hospitality portions and other small honey fills.','/mini-honey-jars/'],
+ ['Plastic Honey Jars','Lightweight wide-mouth PET jar formats with matching caps for honey packaging lines.','/plastic-honey-jars/'],
+ ['Honey Bottle Caps & Jar Lids','Metal lids, plastic screw caps, dispensing closures, liners and sealing options.','/honey-jar-lids-and-caps/']
 ];
 
 export default function HexagonHoneyJarCategory(){return <div className="plastic-category-content glass-category-content">
@@ -61,5 +62,5 @@ export default function HexagonHoneyJarCategory(){return <div className="plastic
  <section className="plastic-category-section plastic-support"><div className="wrap"><div className="plastic-centered-heading"><h2>What This Category Supports</h2></div><div className="plastic-support-grid">{support.map(([title,items])=><article key={title}><span className="plastic-cube" aria-hidden="true">◇</span><h3>{title}</h3><ul>{items.map(item=><li key={item}>{item}</li>)}</ul></article>)}</div></div></section>
  <section className="plastic-category-section plastic-choosing"><div className="wrap"><div className="plastic-centered-heading"><h2>Choosing Hexagonal Glass Honey Jars with Gracepack</h2><p>We begin with the intended honey net weight, then confirm the jar size, matching lid, usable label face and export packing as one complete pack.</p></div><div className="plastic-choice-grid">{choices.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
  <section className="plastic-category-section plastic-questions"><div className="wrap"><div className="plastic-centered-heading"><h2>Questions Customers Ask Us About Hexagonal Glass Honey Jars</h2></div><div className="plastic-question-grid">{questions.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
- <section className="plastic-category-section plastic-related"><div className="wrap"><div className="plastic-centered-heading"><h2>Related Product Categories</h2></div><div className="plastic-related-grid">{related.map(([title,text,href,image])=><Link href={href} key={href}><img src={image} width="768" height="512" loading="lazy" alt={title}/><div><p className="section-label">HONEY PACKAGING</p><h3>{title}</h3><p>{text}</p></div></Link>)}</div></div></section>
+ <RelatedProductCategories items={related}/>
  </div>}

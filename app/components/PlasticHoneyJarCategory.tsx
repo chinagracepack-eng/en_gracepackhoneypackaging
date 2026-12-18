@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import RelatedProductCategories from './RelatedProductCategories';
 
 const moreLinks=[
  ['Plastic Honey Bottles','Compare squeeze, bear, inverted and wide-mouth PET packaging formats.','/plastic-honey-bottles/'],
@@ -49,10 +50,10 @@ const questions=[
 ];
 
 const related=[
- ['Plastic Honey Bottles','PET bear, ribbed, oval, nozzle and cap-down bottle formats with compatible closures.','/plastic-honey-bottles/','/assets/honey-gallery/pet-honey-bear-bottle-320ml/full.webp'],
- ['Honey Squeeze Bottles','Upright and inverted PET bottles for controlled honey dispensing.','/honey-squeeze-bottles/','/assets/honey-gallery/ribbed-honey-squeeze-bottle-180ml/full.webp'],
- ['Glass Honey Jars','Mini, hexagonal and beehive-shaped glass jars with matched metal lids.','/glass-honey-jars/','/assets/honey-gallery/hexagon-glass-honey-jars/full.webp'],
- ['Honey Bottle Caps & Jar Lids','Plastic caps, metal lids, liners, seals and dispensing closure options.','/honey-jar-lids-and-caps/','/assets/honey-gallery/metal-twist-off-honey-jar-lids/full.webp']
+ ['Plastic Honey Bottles','PET bear, ribbed, oval, nozzle and cap-down bottle formats with compatible closures.','/plastic-honey-bottles/'],
+ ['Honey Squeeze Bottles','Upright and inverted PET bottles for controlled honey dispensing.','/honey-squeeze-bottles/'],
+ ['Glass Honey Jars','Mini, hexagonal and beehive-shaped glass jars with matched metal lids.','/glass-honey-jars/'],
+ ['Honey Bottle Caps & Jar Lids','Plastic caps, metal lids, liners, seals and dispensing closure options.','/honey-jar-lids-and-caps/']
 ];
 
 export default function PlasticHoneyJarCategory(){return <div className="plastic-category-content">
@@ -62,5 +63,5 @@ export default function PlasticHoneyJarCategory(){return <div className="plastic
  <section className="plastic-category-section plastic-support"><div className="wrap"><div className="plastic-centered-heading"><h2>What This Category Supports</h2></div><div className="plastic-support-grid">{support.map(([title,items])=><article key={title}><span className="plastic-cube" aria-hidden="true">◇</span><h3>{title}</h3><ul>{items.map(item=><li key={item}>{item}</li>)}</ul></article>)}</div></div></section>
  <section className="plastic-category-section plastic-choosing"><div className="wrap"><div className="plastic-centered-heading"><h2>Choosing Plastic Honey Jars with Gracepack</h2><p>We begin with the intended honey weight, filling method and opening requirement, then match the jar body, complete cap assembly, label area and shipping pack.</p></div><div className="plastic-choice-grid">{choices.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
  <section className="plastic-category-section plastic-questions"><div className="wrap"><div className="plastic-centered-heading"><h2>Questions Customers Ask Us About Plastic Honey Jars</h2></div><div className="plastic-question-grid">{questions.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
- <section className="plastic-category-section plastic-related"><div className="wrap"><div className="plastic-centered-heading"><h2>Related Product Categories</h2></div><div className="plastic-related-grid">{related.map(([title,text,href,image])=><Link href={href} key={href}><img src={image} width="768" height="512" loading="lazy" alt={title}/><div><p className="section-label">HONEY PACKAGING</p><h3>{title}</h3><p>{text}</p></div></Link>)}</div></div></section>
+ <RelatedProductCategories items={related}/>
  </div>}

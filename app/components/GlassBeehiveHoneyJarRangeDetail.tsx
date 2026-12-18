@@ -11,20 +11,20 @@ const additionalInformation = [
   ["Models", "YGS-SPP0448 / 0449 / 0450 / 0451"],
   ["Jar material", "Clear glass"],
   ["Range", "Four coordinated sizes"],
-  ["Reference honey fills", "Approx. 140 g / 250 g / 500 g / 1,000 g"],
+  ["Honey fill options", "Approx. 140 g / 250 g / 500 g / 1,000 g"],
   ["Catalog capacities", "100 mL / 200 mL / 350 mL / 720 mL"],
-  ["Closure shown", "Black screw lid; material and sealing system to be confirmed"],
+  ["Available lid", "Black screw lid with liner or sealing options selected for the filling process"],
   ["Use", "Empty honey packaging for commercial filling"],
-  ["Order confirmation", "Final lid, liner or compound, label area, carton pack and MOQ"],
+  ["Order options", "Lid, liner or compound, label area, carton pack and MOQ"],
 ] as const;
 
 const benefits = [
   "Four coordinated ribbed glass jar sizes for sample, retail and family-size honey packs",
   "Clear glass body keeps the honey visible while the barrel-style ribs create a consistent product family",
-  "Black screw lids shown across the range for a unified shelf presentation",
+  "Black screw lids create a consistent shelf presentation across the range",
   "Model-specific dimensions support label, divider-carton and filling-line planning",
   "Reference honey fills cover approximately 140 g, 250 g, 500 g and 1,000 g",
-  "Jar, lid, sealing component and protective export packing are confirmed as one approved pack",
+  "We supply the jar, lid, sealing component and protective export packing as one coordinated pack",
 ] as const;
 
 const related = [
@@ -33,7 +33,7 @@ const related = [
     image: "/assets/honey-gallery/metal-twist-off-honey-jar-lids/full-768.webp",
     meta: "LIDS · MATCH SELECTED JAR",
     title: "Metal Lids for Glass Honey Jars",
-    text: "Review lid finish, sealing compound and assembled-fit requirements for compatible glass jars.",
+    text: "Choose metal lid finishes and sealing compounds for compatible glass honey jars.",
   },
 ] as const;
 
@@ -49,7 +49,7 @@ export default function GlassBeehiveHoneyJarRangeDetail() {
             <section>
               <h2 id="glass-beehive-specifications-heading">Glass Beehive Honey Jar Specifications</h2>
               <p>This coordinated range includes four clear glass jars with ribbed, beehive-inspired profiles and black screw lids. The sizes cover compact sample packs through 1 kg-class retail honey packs.</p>
-              <p>The honey weights are reference fills rather than guaranteed net contents. Confirm the final fill weight, headspace and visible fill line with your honey, filling temperature and approved production sample.</p>
+              <p>The listed honey weights are practical fill guides. We use your honey density, filling temperature and preferred headspace to set the final net weight and visible fill line.</p>
             </section>
             <section>
               <h3>Available Sizes</h3>
@@ -65,18 +65,18 @@ export default function GlassBeehiveHoneyJarRangeDetail() {
               <ul>{benefits.map((item) => <li key={item}>{item}</li>)}</ul>
             </section>
             <section>
-              <h3>Black Lid and Sealing Confirmation</h3>
-              <p>The product images show each jar with a black screw lid. The lid material, complete jar finish, sealing compound or liner and application torque were not included in the supplied parameters, so these items remain subject to the current lid specification and approved assembled sample.</p>
-              <p>Test thread engagement, rim contact, opening and reclosure, filled-pack leakage and any warm-fill process before releasing the order. A nominal diameter alone does not confirm lid compatibility.</p>
+              <h3>Black Screw Lids and Sealing Options</h3>
+              <p>Each jar is available with a black screw lid for a consistent shelf presentation. We match the lid finish, liner or sealing compound and application requirements to the selected jar and filling process.</p>
+              <p>For samples and production, we prepare the jar-and-lid combination for checks covering thread engagement, rim contact, opening, reclosure and filled-pack leakage.</p>
             </section>
             <section>
               <h3>Labels and Protective Export Packing</h3>
-              <p>Size the artwork on the physical jar because the ribbed shoulders and base reduce the usable straight label area. Confirm label height, wrap length, seam position and barcode readability with an actual-size proof.</p>
-              <p>For export packing, approve the final unit count, dividers, top and bottom protection, carton dimensions and pallet arrangement for the selected model. The packing specification should be based on the finished jar-and-lid assembly.</p>
+              <p>We size the artwork around the usable straight body area between the ribbed shoulders and base. Send us the label format and required information, and we will prepare the label dimensions and placement guide.</p>
+              <p>We prepare protective export packing for the selected model, including divider, carton and pallet options based on the order quantity and destination.</p>
             </section>
             <div className="a71-detail-cta" id="ordering">
-              <p>Send the model, target honey weight, order quantity, lid and sealing requirements, label plan and destination so we can confirm the complete glass jar pack and quotation.</p>
-              <div><a href="#product-inquiry">Request a Quote</a><a href="#product-inquiry">Request Samples</a><a href="#product-inquiry">Confirm a Size</a></div>
+              <p>Send us the model, target honey weight, order quantity, lid and sealing requirements, label plan and destination. We will prepare the glass jar, lid, sealing and export-packing options with a quotation.</p>
+              <div><a href="#product-inquiry">Request a Quote</a><a href="#product-inquiry">Request Samples</a><a href="#product-inquiry">Choose a Size</a></div>
             </div>
           </article>
           <aside className="a71-additional-information" aria-labelledby="glass-beehive-additional-heading">

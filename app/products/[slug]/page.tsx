@@ -939,7 +939,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
         "Models YGS-SPP0448–0451",
         "Approx. 140 g–1,000 g honey fills",
         "Clear ribbed glass bodies",
-        "Black screw lids shown",
+        "Black screw lid options",
         "54–102 mm diameter range",
       ]
     : isAbsHoneycombBox112
@@ -1893,7 +1893,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
               {isEnhancedProduct ? (
                 <>
                   {(isGlassBeehiveJarRange
-                    ? ["Glass beehive honey jars", "Four coordinated sizes", "Black screw lids shown", "Approx. 140 g–1,000 g honey fills"]
+                    ? ["Glass beehive honey jars", "Four coordinated sizes", "Black screw lid options", "Approx. 140 g–1,000 g honey fills"]
                     : isAbsHoneycombBox112
                     ? ["112 mm honeycomb box", "Ivory ABS lower box", "Clear PS snap-on lid", "340 g content reference"]
                     : isPetInvertedHoneyBottle148Restricted
@@ -2046,7 +2046,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
               ) : (
                 <div className="a71-hero-inquiry">
                   <Link className="button" href={`/contact/?product=${encodeURIComponent(p.title)}`}>{isLdpeHoneySqueezeBottle720 || isPetInvertedHoneyBottle360 ? "Check Availability" : "Request a Quote"}</Link>
-                  <p>{isLdpeHoneySqueezeBottle720 || isPetInvertedHoneyBottle360 ? "This private-mould model is not a standard open-sale item. Tell us your application and we can confirm access or suggest a comparable open-sale bottle." : <>Include your target fill, quantity, cap colour, decoration and destination so we can confirm the complete {p.model} pack.</>}</p>
+                  <p>{isLdpeHoneySqueezeBottle720 || isPetInvertedHoneyBottle360 ? "This private-mould model is not a standard open-sale item. Tell us your application and we can confirm access or suggest a comparable open-sale bottle." : isGlassBeehiveJarRange ? "Tell us your preferred jar size, target honey fill, quantity, lid and sealing requirements, label plan and destination. We will prepare the matching glass jar pack and quotation." : <>Include your target fill, quantity, cap colour, decoration and destination so we can confirm the complete {p.model} pack.</>}</p>
                 </div>
               )
             ) : (

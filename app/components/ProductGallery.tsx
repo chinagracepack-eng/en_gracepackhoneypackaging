@@ -97,7 +97,7 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
   const isLatestTemplate=isGlassBeehiveJarRange||isH07||isYGSSPP2859||isYGSSPP2849||isYGSSPP2644||isYGSSPP2618||isA71||isF001||isFD95||isG02||isG09||isG104||isG105||isG109||isG111||isG112||isG12||isG35||isG41_230||isG017||isGF018||isGF019||isGF037||isSPP0519||isSPP0819||isSPP1651||isSPP2051||isSPP2279||isSPP2827||isSPP2848||isG107||isG113||isKH2||isA26||isA53||isA72||isSPP1229||isSPP1230||isSPP1468||isSPP1642||isSPP1712||isA421||isA51||isA52||isA54||isAD10||isAD4||isF003||isFD85||isFD98||isFD99||isFD99Z||isG07||isG32||isGF025||isGF030||isYGSSPP0010||isYGSSPP0832||isYGSSPP0833||isYGSSPP1477||isYGSSPP1612||isYGSSPP1640||isYGSSPP1658||isYGSSPP1794||isYGSSPP1967||isYGSSPP1968Z||isYGSSPP1988||isYGSSPP2286||isYGSSPP2390||isYGSSPP2593;
   const views=isGlassBeehiveJarRange
     ? [
-        {key:'full',label:'100 mL Jar',detail:'clear YGS-SPP0448 ribbed glass beehive honey jar with black screw lid on a white background'},
+        {key:'full',label:'Product View',detail:'clear ribbed glass beehive honey jar with black screw lid on a white background'},
         {key:'body',label:'Four Sizes',detail:'four clear ribbed glass beehive honey jars with black lids and model-specific diameter and height references'},
         {key:'application',label:'Honey Application',detail:'ribbed glass beehive honey jar filled with amber honey beside toast and a honey dipper in a bright kitchen'}
       ]

@@ -1,5 +1,31 @@
 [
   {
+    "slug": "100ml-rounded-square-glass-honey-jar-black-lid",
+    "title": "100 mL Rounded Square Glass Honey Jar with Black Lid",
+    "model": "YGS-SPP0588",
+    "material": "Glass",
+    "image": "/assets/honey-gallery/100ml-rounded-square-glass-honey-jar-black-lid/full.webp",
+    "categories": ["glass", "mini"],
+    "description": "We supply the YGS-SPP0588 clear rounded square glass honey jar in a 100 mL capacity for an approximately 140 g honey fill. Its softened corners, broad label panels and black screw lid suit samples, gift packs and small retail portions.",
+    "volume": "100 mL",
+    "honeyWeight": "Approx. 140 g",
+    "neck": "Model-specific glass finish matched to the selected black screw lid",
+    "gallery": [],
+    "variants": [{
+      "model": "YGS-SPP0588",
+      "volume": "100 mL",
+      "honeyWeight": "Approx. 140 g",
+      "neck": "Model-specific glass finish matched to the selected black screw lid",
+      "closure": "Black screw lid with liner or sealing options selected for the filling process",
+      "image": "/assets/honey-gallery/100ml-rounded-square-glass-honey-jar-black-lid/full.webp",
+      "imageKind": "Clear 100 mL rounded square glass honey jar with black screw lid, 58 mm wide by 77 mm high",
+      "specId": "YGS-SPP0588"
+    }],
+    "closure": "Black screw lid with liner or sealing options selected for the filling process",
+    "imageKind": "Clear 100 mL rounded square glass honey jar with black screw lid",
+    "specNotes": "Model YGS-SPP0588 has a 100 mL catalog capacity, an approximately 140 g honey fill and overall dimensions of 58 mm width by 77 mm height. We supply the jar with lid, sealing, label and export-packing options according to the filling process, order quantity and destination."
+  },
+  {
     "slug": "100ml-square-glass-honey-jar-black-lid",
     "title": "100 mL Square Glass Honey Jar with Black Lid",
     "model": "YGS-SPP0587",

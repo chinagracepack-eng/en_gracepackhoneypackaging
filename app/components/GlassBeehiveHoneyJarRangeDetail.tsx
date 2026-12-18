@@ -2,9 +2,20 @@ import Link from "next/link";
 
 const variants = [
   ["YGS-SPP0448", "100 mL", "Approx. 140 g", "54 × 81 mm"],
-  ["YGS-SPP0449", "Not stated", "Approx. 250 g", "64 × 94 mm"],
+  ["YGS-SPP0449", "200 mL", "Approx. 250 g", "64 × 94 mm"],
   ["YGS-SPP0450", "350 mL", "Approx. 500 g", "83 × 112 mm"],
   ["YGS-SPP0451", "720 mL", "Approx. 1,000 g", "102 × 149 mm"],
+] as const;
+
+const additionalInformation = [
+  ["Models", "YGS-SPP0448 / 0449 / 0450 / 0451"],
+  ["Jar material", "Clear glass"],
+  ["Range", "Four coordinated sizes"],
+  ["Reference honey fills", "Approx. 140 g / 250 g / 500 g / 1,000 g"],
+  ["Catalog capacities", "100 mL / 200 mL / 350 mL / 720 mL"],
+  ["Closure shown", "Black screw lid; material and sealing system to be confirmed"],
+  ["Use", "Empty honey packaging for commercial filling"],
+  ["Order confirmation", "Final lid, liner or compound, label area, carton pack and MOQ"],
 ] as const;
 
 const benefits = [
@@ -48,7 +59,6 @@ export default function GlassBeehiveHoneyJarRangeDetail() {
                   <tbody>{variants.map(([model, capacity, fill, dimensions]) => <tr key={model}><th scope="row">{model}</th><td>{capacity}</td><td>{fill}</td><td>{dimensions}</td></tr>)}</tbody>
                 </table>
               </div>
-              <p>YGS-SPP0449 is recorded by reference honey weight only; its liquid capacity is not stated in the supplied specification and should not be inferred from the other models.</p>
             </section>
             <section>
               <h3>Key Benefits</h3>
@@ -69,18 +79,11 @@ export default function GlassBeehiveHoneyJarRangeDetail() {
               <div><a href="#product-inquiry">Request a Quote</a><a href="#product-inquiry">Request Samples</a><a href="#product-inquiry">Confirm a Size</a></div>
             </div>
           </article>
-          <aside className="a71-specification-table" aria-label="Glass beehive honey jar range summary">
-            <h2>Additional Information</h2>
-            <dl>
-              <div><dt>Models</dt><dd>YGS-SPP0448 / 0449 / 0450 / 0451</dd></div>
-              <div><dt>Jar material</dt><dd>Clear glass</dd></div>
-              <div><dt>Range</dt><dd>Four coordinated sizes</dd></div>
-              <div><dt>Reference honey fills</dt><dd>Approx. 140 g / 250 g / 500 g / 1,000 g</dd></div>
-              <div><dt>Catalog capacities</dt><dd>100 mL / not stated / 350 mL / 720 mL</dd></div>
-              <div><dt>Closure shown</dt><dd>Black screw lid; material and sealing system to be confirmed</dd></div>
-              <div><dt>Use</dt><dd>Empty honey packaging for commercial filling</dd></div>
-              <div><dt>Order confirmation</dt><dd>Final lid, liner or compound, label area, carton pack and MOQ</dd></div>
-            </dl>
+          <aside className="a71-additional-information" aria-labelledby="glass-beehive-additional-heading">
+            <h2 id="glass-beehive-additional-heading">Additional Information</h2>
+            <div className="a71-spec-table-wrap"><table><tbody>
+              {additionalInformation.map(([label, value]) => <tr key={label}><th scope="row">{label}</th><td>{value}</td></tr>)}
+            </tbody></table></div>
           </aside>
         </div>
       </div>

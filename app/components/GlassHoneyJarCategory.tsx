@@ -34,13 +34,6 @@ const support=[
  ['Branding & Packing Options',['Jar-sized labels','Lid stickers','Artwork by label face','Carton markings','Protective export dividers']]
 ] as const;
 
-const choices=[
- ['Start with the honey net weight','Tell us the intended packed weight and fill level. We use the jar capacity as a starting point, then allow for the honey and required headspace.'],
- ['Choose the opening and shape','Select a mini, hexagonal or beehive format according to spoon access, label space, shelf presentation and packing requirements.'],
- ['Pair the jar and lid','We match the exact jar finish with its metal lid and include the liner or sealing arrangement used for the sample and quotation.'],
- ['Approve the pack and protection','The approved jar, lid, label dimensions, carton quantity and protective materials become the reference for production and shipment.']
-];
-
 const questions=[
  ['Are metal lids supplied with the jars?','Yes. We quote the selected glass jar with its matching metal lid and state the lid finish and included sealing component in the quotation.'],
  ['How do we choose the right jar size?','Begin with the target honey net weight, then consider opening size, label face, assembled height and packed-carton weight. A filled sample confirms the final level.'],
@@ -60,7 +53,6 @@ export default function GlassHoneyJarCategory(){return <div className="plastic-c
  <section className="plastic-category-section plastic-supply"><div className="wrap"><div className="plastic-centered-heading"><h2>Glass Honey Packaging We Supply</h2><p>Our range includes mini round jars, hexagonal jars, beehive-shaped jars and other compact glass formats. We supply each selected jar with its matching lid, product details and protective export packing.</p></div><div className="plastic-supply-grid">{supply.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
  <section className="plastic-category-section plastic-documents"><div className="wrap plastic-document-layout"><div><p className="section-label">ORDER DOCUMENTS</p><h2>Documents for Your Glass Honey Jar Order</h2><p>We connect the jar, matching lid and export packing to one order specification. Tell us the selected model and destination market, and we will prepare the product, packing and available component documents for that order.</p></div><div className="plastic-document-list">{documents.map(([title,text,href])=><Link href={href} key={title}><span className="plastic-doc-icon" aria-hidden="true">→</span><div><h3>{title}</h3><p>{text}</p><b>View details</b></div></Link>)}</div></div></section>
  <section className="plastic-category-section plastic-support"><div className="wrap"><div className="plastic-centered-heading"><h2>What This Category Supports</h2></div><div className="plastic-support-grid">{support.map(([title,items])=><article key={title}><span className="plastic-cube" aria-hidden="true">◇</span><h3>{title}</h3><ul>{items.map(item=><li key={item}>{item}</li>)}</ul></article>)}</div></div></section>
- <section className="plastic-category-section plastic-choosing"><div className="wrap"><div className="plastic-centered-heading"><h2>Choosing Glass Honey Jars with Gracepack</h2><p>We begin with the intended honey weight, opening and jar shape, then bring the matching lid, label space and protective packing into the same selection.</p></div><div className="plastic-choice-grid">{choices.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
  <section className="plastic-category-section plastic-questions"><div className="wrap"><div className="plastic-centered-heading"><h2>Questions Customers Ask Us About Glass Honey Jars</h2></div><div className="plastic-question-grid">{questions.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
  <section className="plastic-category-section plastic-related"><div className="wrap"><div className="plastic-centered-heading"><h2>Related Product Categories</h2></div><div className="plastic-related-grid">{related.map(([title,text,href,image])=><Link href={href} key={href}><img src={image} width="768" height="512" loading="lazy" alt={title}/><div><p className="section-label">HONEY PACKAGING</p><h3>{title}</h3><p>{text}</p></div></Link>)}</div></div></section>
  </div>}

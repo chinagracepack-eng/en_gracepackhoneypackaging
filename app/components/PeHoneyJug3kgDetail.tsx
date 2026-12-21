@@ -60,7 +60,6 @@ export default function PeHoneyJug3kgDetail() {
               <p>We prepare the empty jugs and caps for commercial filling and wholesale shipment. Carton quantity, inner protection and pallet arrangement are planned around the order quantity and destination so the bodies, handles and cap finishes remain protected during transport.</p>
               <p>For an accurate quotation, send us the required quantity, destination, target honey weight, filling temperature, cap and sealing requirements, label plan and preferred packing method.</p>
             </section>
-            <div className="a71-detail-cta" id="ordering"><p>Send us your target honey weight, filling temperature, order quantity, cap and sealing requirements, label plan and destination. We will prepare the jug, closure and packing quotation.</p><div><a href="#product-inquiry">Request a Quote</a><a href="#product-inquiry">Request Samples</a></div></div>
           </article>
           <aside className="a71-additional-information" aria-labelledby="pe-honey-jug-3kg-additional-heading">
             <h2 id="pe-honey-jug-3kg-additional-heading">Additional Information</h2>

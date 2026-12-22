@@ -1,5 +1,31 @@
 [
   {
+    "slug": "270ml-clear-pet-inverted-honey-squeeze-bottle-black-stand-up-cap",
+    "title": "270 mL Clear PET Inverted Honey Squeeze Bottle with Black Stand-Up Cap",
+    "model": "270 mL black-cap inverted honey bottle",
+    "material": "Clear PET body / black PP cap",
+    "image": "/assets/honey-gallery/270ml-clear-pet-inverted-honey-squeeze-bottle-black-stand-up-cap/full.webp",
+    "categories": ["plastic", "squeeze", "inverted"],
+    "description": "We supply this approximately 270 mL clear PET inverted honey squeeze bottle with a black PP stand-up flip-top cap for about 374 g or 13.2 oz honey fills. Its curved cap-down body, broad label panels and supporting closure suit premium retail honey and thick sauces.",
+    "volume": "Approx. 270 mL water capacity",
+    "honeyWeight": "Approx. 374 g / 13.2 oz",
+    "neck": "Model-specific finish matched to the stand-up cap",
+    "gallery": [],
+    "variants": [{
+      "model": "270 mL black-cap inverted honey bottle",
+      "volume": "Approx. 270 mL water capacity",
+      "honeyWeight": "Approx. 374 g / 13.2 oz",
+      "neck": "Model-specific finish matched to the stand-up cap",
+      "closure": "Black PP stand-up flip-top dispensing cap",
+      "image": "/assets/honey-gallery/270ml-clear-pet-inverted-honey-squeeze-bottle-black-stand-up-cap/full.webp",
+      "imageKind": "Curved clear PET inverted honey squeeze bottle with black stand-up flip-top cap",
+      "specId": "270ml-black-cap-inverted-honey-bottle"
+    }],
+    "closure": "Black PP stand-up flip-top dispensing cap",
+    "imageKind": "Curved clear PET inverted honey squeeze bottle with black stand-up flip-top cap",
+    "specNotes": "The 13.2 oz value is the approximate honey net weight, not the water volume. The matching water capacity is approximately 270 mL. Reference retail-pack dimensions are approximately 46 × 59 × 159 mm. Confirm the final net weight, fill line, headspace, bottle finish, cap flow, cap-down leakage, label area and carton packing with the intended honey and approved assembled sample."
+  },
+  {
     "slug": "240ml-clear-pet-hot-honey-squeeze-bottle-black-nozzle-cap",
     "title": "240 mL Clear PET Hot Honey Squeeze Bottle with Black Nozzle Cap",
     "model": "240 mL black-nozzle hot honey bottle",

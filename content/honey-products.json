@@ -1,5 +1,31 @@
 [
   {
+    "slug": "240ml-clear-pet-upside-down-honey-bottle-wide-yellow-flip-top-cap",
+    "title": "240 mL Clear PET Upside-Down Honey Bottle with Wide Yellow Flip-Top Cap",
+    "model": "240 mL wide-cap upside-down honey bottle",
+    "material": "Clear PET body / yellow PP cap",
+    "image": "/assets/honey-gallery/240ml-clear-pet-upside-down-honey-bottle-wide-yellow-flip-top-cap/full.webp",
+    "categories": ["plastic", "squeeze", "inverted"],
+    "description": "We supply this approximately 240 mL clear PET upside-down honey bottle with a wide yellow PP stand-up flip-top cap for about 340 g honey fills. Its rectangular body, softly curved grip and broad label panels suit branded retail honey and commercial filling.",
+    "volume": "Approx. 240 mL water capacity",
+    "honeyWeight": "Approx. 340 g",
+    "neck": "Model-specific finish matched to the stand-up cap",
+    "gallery": [],
+    "variants": [{
+      "model": "240 mL wide-cap upside-down honey bottle",
+      "volume": "Approx. 240 mL water capacity",
+      "honeyWeight": "Approx. 340 g",
+      "neck": "Model-specific finish matched to the stand-up cap",
+      "closure": "Wide yellow PP stand-up flip-top cap",
+      "image": "/assets/honey-gallery/240ml-clear-pet-upside-down-honey-bottle-wide-yellow-flip-top-cap/full.webp",
+      "imageKind": "Clear rectangular PET upside-down honey bottle with wide yellow stand-up flip-top cap",
+      "specId": "240ml-wide-yellow-cap-upside-down-honey-bottle"
+    }],
+    "closure": "Wide yellow PP stand-up flip-top cap",
+    "imageKind": "Clear rectangular PET upside-down honey bottle with wide yellow stand-up flip-top cap",
+    "specNotes": "The 340 g value is the approximate honey net weight, not the water volume. The matching water capacity is approximately 240 mL. Confirm the final net weight, fill line, headspace, bottle finish, cap flow, cap-down stability, label area and carton packing with the intended honey and approved assembled sample."
+  },
+  {
     "slug": "640ml-clear-pet-honey-squeeze-bottle-orange-flip-top-cap",
     "title": "640 mL Clear PET Honey Squeeze Bottle with Orange Flip-Top Cap",
     "model": "640 mL orange-cap honey squeeze bottle",

@@ -28,11 +28,11 @@ const documents=[
 ];
 
 const support=[
- ['Customers We Supply',['Honey brands','Contract packers','Importers','Packaging distributors']],
- ['Packaging Applications',['Branded retail honey','Commercial samples','Hospitality portions','Spoon-access jars','Coordinated size ranges']],
- ['Glass Jar Formats',['Mini round jars','Hexagonal jars','Beehive-shaped jars','Small square jars','Model-specific capacities']],
- ['Lid & Sealing Options',['Metal twist-off lids','Gold and black finish options','Liners by selected model','Tamper-evident planning','Jar-and-lid samples']],
- ['Branding & Packing Options',['Jar-sized labels','Lid stickers','Artwork by label face','Carton markings','Protective export dividers']]
+ ['Customers We Work With',['Honey brands','Contract packers','Importers','Packaging distributors']],
+ ['Glass Jar Applications',['Retail honey lines','Commercial samples','Hospitality portions','Gift packs','Coordinated product ranges']],
+ ['Glass Jar Formats',['Mini round glass jars','Hexagonal glass jars','Beehive-shaped glass jars','Compact square jars','Model-specific capacities']],
+ ['Metal Lids & Sealing Options',['Twist-off metal lids','Gold and black finishes','Model-specific liners and compounds','Jar-and-lid fit confirmation','Approved assembly samples']],
+ ['Custom Packaging Support',['Jar-sized label planning','Lid stickers','Artwork by label panel','Export carton markings','Protective dividers and pallet planning']]
 ] as const;
 
 const questions=[
@@ -53,7 +53,7 @@ export default function GlassHoneyJarCategory(){return <div className="plastic-c
  <section className="plastic-category-section plastic-more"><div className="wrap plastic-more-layout"><div><p className="section-label">GRACEPACK PRODUCT RANGE</p><h2>Explore More Honey Packaging from Gracepack</h2></div><div className="plastic-link-grid">{moreLinks.map(([title,text,href])=><Link href={href} key={href}><div><h3>{title}</h3><p>{text}</p></div><span aria-hidden="true">→</span></Link>)}</div></div></section>
  <section className="plastic-category-section plastic-supply"><div className="wrap"><div className="plastic-centered-heading"><h2>Glass Honey Jar Shapes &amp; Formats</h2><p>We supply glass honey jars in mini round, hexagonal, beehive-shaped and compact square formats for retail honey, samples and hospitality portions. Each jar is confirmed with its compatible metal lid and sealing component, then sampled and packed around the approved jar-and-lid combination.</p></div><div className="plastic-supply-grid">{supply.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
  <section className="plastic-category-section plastic-documents"><div className="wrap plastic-document-layout"><div><p className="section-label">DOCUMENTS WE PROVIDE</p><h2>Documents Available for Selected Glass Honey Jars</h2><p>We provide model-specific specifications and order documents for the approved glass jar, metal lid and export pack. Documentation varies by jar and lid supplier, so send us the selected model, lid finish and destination market and we will confirm which specifications, packing details and component documents apply to that pack.</p></div><div className="plastic-document-list">{documents.map(([title,text,href])=><Link href={href} key={title}><span className="plastic-doc-icon" aria-hidden="true">→</span><div><h3>{title}</h3><p>{text}</p><b>View details</b></div></Link>)}</div></div></section>
- <section className="plastic-category-section plastic-support"><div className="wrap"><div className="plastic-centered-heading"><h2>What This Category Supports</h2></div><div className="plastic-support-grid">{support.map(([title,items])=><article key={title}><span className="plastic-cube" aria-hidden="true">◇</span><h3>{title}</h3><ul>{items.map(item=><li key={item}>{item}</li>)}</ul></article>)}</div></div></section>
+ <section className="plastic-category-section plastic-support"><div className="wrap"><div className="plastic-centered-heading"><h2>How Our Team Supports Your Glass Honey Jar Order</h2></div><div className="plastic-support-grid">{support.map(([title,items])=><article key={title}><span className="plastic-cube" aria-hidden="true">◇</span><h3>{title}</h3><ul>{items.map(item=><li key={item}>{item}</li>)}</ul></article>)}</div></div></section>
  <section className="plastic-category-section plastic-questions"><div className="wrap"><div className="plastic-centered-heading"><h2>Questions Customers Ask Us About Glass Honey Jars</h2></div><div className="plastic-question-grid">{questions.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
  <RelatedProductCategories items={related}/>
  </div>}

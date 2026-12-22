@@ -1,5 +1,37 @@
 [
   {
+    "slug": "240ml-clear-pet-honey-bear-bottle-black-flip-top-cap",
+    "title": "240 mL Clear PET Honey Bear Bottle with Black Flip-Top Cap",
+    "model": "240 mL black-cap honey bear bottle",
+    "material": "Clear PET body / black PP cap",
+    "image": "/assets/honey-gallery/240ml-clear-pet-honey-bear-bottle-black-flip-top-cap/full.webp",
+    "categories": [
+      "plastic",
+      "bear",
+      "squeeze"
+    ],
+    "description": "We supply this 240 mL clear PET honey bear bottle with a black PP flip-top dispensing cap for approximately 340 g or 12 oz honey fills. The molded bear shape, clear body and central label panel suit retail honey, gift packs and branded product lines.",
+    "volume": "Approx. 240 mL water capacity",
+    "honeyWeight": "Approx. 340 g / 12 oz",
+    "neck": "38-400 reference",
+    "gallery": [],
+    "variants": [
+      {
+        "model": "240 mL black-cap honey bear bottle",
+        "volume": "Approx. 240 mL water capacity",
+        "honeyWeight": "Approx. 340 g / 12 oz",
+        "neck": "38-400 reference",
+        "closure": "Black PP flip-top dispensing cap",
+        "image": "/assets/honey-gallery/240ml-clear-pet-honey-bear-bottle-black-flip-top-cap/full.webp",
+        "imageKind": "Clear PET bear-shaped honey bottle with black flip-top dispensing cap",
+        "specId": "240ml-black-cap-honey-bear"
+      }
+    ],
+    "closure": "Black PP flip-top dispensing cap",
+    "imageKind": "Clear PET bear-shaped honey bottle with black flip-top dispensing cap",
+    "specNotes": "The 12 oz value is the approximate honey net weight, not the water volume. The matching water capacity is approximately 240 mL. Reference retail-pack dimensions are approximately 177 × 81 × 63 mm. Confirm the final honey fill, 38-400 fit, cap flow, sealing route, label area and carton packing with the intended honey and approved assembled sample."
+  },
+  {
     "slug": "3kg-natural-pe-honey-jug-handle-yellow-screw-cap",
     "title": "3 kg PE Honey Jug with Handle & Yellow Screw Cap",
     "model": "3 kg handled PE honey jug",

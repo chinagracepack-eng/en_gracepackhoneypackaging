@@ -104,6 +104,7 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
   const isPetHoneyBearBottle240BlackFlipTop=slug==='240ml-clear-pet-honey-bear-bottle-black-flip-top-cap';
   const isPetHotHoneyBottle240BlackNozzle=slug==='240ml-clear-pet-hot-honey-squeeze-bottle-black-nozzle-cap';
   const isPetInvertedHoneyBottle270BlackStandUp=slug==='270ml-clear-pet-inverted-honey-squeeze-bottle-black-stand-up-cap';
+  const isBrownPetHoneyBottle720OrangeTamperEvident=slug==='720ml-brown-pet-honey-bottle-orange-tamper-evident-flip-top-cap';
   const isPetInvertedHoneyBottle360WideYellowFlipTop=slug==='360ml-clear-pet-inverted-honey-bottle-wide-yellow-flip-top-cap';
   const isPetHoneySqueezeBottle155YellowTwistNozzle=slug==='155ml-clear-pet-honey-squeeze-bottle-yellow-twist-nozzle-cap';
   const isPetInvertedHoneyBottle285WideYellowCap=slug==='285ml-clear-pet-inverted-honey-bottle-wide-yellow-stand-up-cap';
@@ -113,8 +114,13 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
   const isPetHoneySqueezeBottle320GreenFlipTop=slug==='320ml-clear-pet-honey-squeeze-bottle-green-flip-top-cap';
   const isPeHoneyJug3kg=slug==='3kg-natural-pe-honey-jug-handle-yellow-screw-cap';
   const isLatestTemplate=isPetUpsideDownHoneyBottle240WideYellowCap||isPetHoneySqueezeBottle640OrangeFlipTop||isPetHoneySqueezeBottle320GreenFlipTop||isPetInvertedHoneyBottle270BlackStandUp||isPetHotHoneyBottle240BlackNozzle||isPetInvertedHoneyBottle240YellowStandUp||isPetHoneyBearBottle240BlackFlipTop||isPeHoneyJug3kg||isRoundedSquareGlassHoneyJar100||isSquareGlassHoneyJar100||isSquareGlassHoneyJar80||isHexagonalGlassHoneyJar180||isHexagonalGlassHoneyJar100||isHexagonalGlassHoneyJar85||isGlassBeehiveJarRange||isH07||isYGSSPP2859||isYGSSPP2849||isYGSSPP2644||isYGSSPP2618||isA71||isF001||isFD95||isG02||isG09||isG104||isG105||isG109||isG111||isG112||isG12||isG35||isG41_230||isG017||isGF018||isGF019||isGF037||isSPP0519||isSPP0819||isSPP1651||isSPP2051||isSPP2279||isSPP2827||isSPP2848||isG107||isG113||isKH2||isA26||isA53||isA72||isSPP1229||isSPP1230||isSPP1468||isSPP1642||isSPP1712||isA421||isA51||isA52||isA54||isAD10||isAD4||isF003||isFD85||isFD98||isFD99||isFD99Z||isG07||isG32||isGF025||isGF030||isYGSSPP0010||isYGSSPP0832||isYGSSPP0833||isYGSSPP1477||isYGSSPP1612||isYGSSPP1640||isYGSSPP1658||isYGSSPP1794||isYGSSPP1967||isYGSSPP1968Z||isYGSSPP1988||isYGSSPP2286||isYGSSPP2390||isYGSSPP2593;
-  const usesLatestTemplate=isLatestTemplate||isPetInvertedHoneyBottle360WideYellowFlipTop||isPetHoneySqueezeBottle155YellowTwistNozzle||isPetInvertedHoneyBottle285WideYellowCap||isPetHoneySqueezeBottle265YellowTwistNozzle;
-  const views=isPetInvertedHoneyBottle360WideYellowFlipTop
+  const usesLatestTemplate=isLatestTemplate||isBrownPetHoneyBottle720OrangeTamperEvident||isPetInvertedHoneyBottle360WideYellowFlipTop||isPetHoneySqueezeBottle155YellowTwistNozzle||isPetInvertedHoneyBottle285WideYellowCap||isPetHoneySqueezeBottle265YellowTwistNozzle;
+  const views=isBrownPetHoneyBottle720OrangeTamperEvident
+    ? [
+        {key:'full',label:'Brown PET Bottle',detail:'translucent brown PET honey bottle with stepped shoulder, orange flip-top cap and transparent tamper-evident band'},
+        {key:'application',label:'Honey Application',detail:'brown PET honey bottle beside honey toast, tea, honeycomb and a honey dipper'}
+      ]
+    : isPetInvertedHoneyBottle360WideYellowFlipTop
     ? [
         {key:'full',label:'Inverted Bottle',detail:'clear tall rectangular PET inverted honey bottle with wide yellow stand-up flip-top cap'},
         {key:'application',label:'Honey Application',detail:'clear cap-down PET bottle filled with amber honey beside waffles, croissant, coffee and a honey dipper'}
@@ -632,7 +638,7 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
   const source=(key:string)=>`/assets/honey-gallery/${slug}/${key}.webp`;
   const fullWidth=isGlassBeehiveJarRange||isF001?1024:1254;
   const assetVersion=isPetUpsideDownHoneyBottle240WideYellowCap?'20261223e':isPetHoneySqueezeBottle640OrangeFlipTop?'20261223d':isPetHoneySqueezeBottle320GreenFlipTop?'20261223c':isPetInvertedHoneyBottle270BlackStandUp?'20261223b':isPetHotHoneyBottle240BlackNozzle?'20261223a':isPetInvertedHoneyBottle240YellowStandUp?'20261222b':isPetHoneyBearBottle240BlackFlipTop?'20261222a':isPeHoneyJug3kg?'20261221a':isGlassBeehiveJarRange?'20261218a':isH07?'20261216b':isYGSSPP2859?'20261216a':isGF025?'20261214c':isG32?'20261214b':isG07?'20261214a':isFD98?'20261212u':isFD85?'20261212t':isF003?'20261212s':isAD4?'20261212r':isAD10?'20261212q':isA54?'20261212p':isA52?'20261212o':isA51?'20261212n':isA421?'20261212m':isSPP1712?'20261212l':isSPP1642?'20261212k':isSPP1468?'20261212j':isSPP1230?'20261212i':isA72?'20261212h':isA53?'20261212g':isA26?'20261212f':isKH2?'20261212e':isG113?'20261212d':isG107?'20261212c':isSPP2848?'20261212b':isSPP2827?'20261212a':isSPP2279?'20261211m':isSPP2051?'20261211l':isSPP1651?'20261211k':isSPP0819?'20261211j':isSPP0519?'20261211i':isGF037?'20261211h':isGF019?'20261211g':isGF018?'20261211f':isG017?'20261211e':isG41_230?'20261211d':isG35?'20261211c':isG104||isG105||isG109||isG111||isG112||isG12?'20261211b':'20261209d';
-  const resolvedAssetVersion=isPetInvertedHoneyBottle360WideYellowFlipTop?'20261223i':isPetHoneySqueezeBottle155YellowTwistNozzle?'20261223h':isPetInvertedHoneyBottle285WideYellowCap?'20261223g':isPetHoneySqueezeBottle265YellowTwistNozzle?'20261223f':assetVersion;
+  const resolvedAssetVersion=isBrownPetHoneyBottle720OrangeTamperEvident?'20261223j':isPetInvertedHoneyBottle360WideYellowFlipTop?'20261223i':isPetHoneySqueezeBottle155YellowTwistNozzle?'20261223h':isPetInvertedHoneyBottle285WideYellowCap?'20261223g':isPetHoneySqueezeBottle265YellowTwistNozzle?'20261223f':assetVersion;
   const imageSource=(key:string)=>usesLatestTemplate?`${source(key)}?v=${resolvedAssetVersion}`:source(key);
   const imageSourceSet=(key:string)=>usesLatestTemplate
     ? `/assets/honey-gallery/${slug}/${key}-480.webp?v=${resolvedAssetVersion} 480w, /assets/honey-gallery/${slug}/${key}-768.webp?v=${resolvedAssetVersion} 768w, ${source(key)}?v=${resolvedAssetVersion} ${fullWidth}w`

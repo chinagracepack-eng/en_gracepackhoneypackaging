@@ -131,6 +131,7 @@ import PetHoneySqueezeBottle265YellowTwistNozzleDetail from "../../components/Pe
 import PetInvertedHoneyBottle285WideYellowCapDetail from "../../components/PetInvertedHoneyBottle285WideYellowCapDetail";
 import PetHoneySqueezeBottle155YellowTwistNozzleDetail from "../../components/PetHoneySqueezeBottle155YellowTwistNozzleDetail";
 import PetInvertedHoneyBottle360WideYellowFlipTopDetail from "../../components/PetInvertedHoneyBottle360WideYellowFlipTopDetail";
+import BrownPetHoneyBottle720OrangeTamperEvidentFlipTopDetail from "../../components/BrownPetHoneyBottle720OrangeTamperEvidentFlipTopDetail";
 export const dynamicParams = false;
 export function generateStaticParams() {
   return products.map((p) => ({ slug: p.slug }));
@@ -138,7 +139,9 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { slug: string } }) {
   const p = products.find((p) => p.slug === params.slug);
   if (!p) return {};
-  const title = p.slug === "360ml-clear-pet-inverted-honey-bottle-wide-yellow-flip-top-cap"
+  const title = p.slug === "720ml-brown-pet-honey-bottle-orange-tamper-evident-flip-top-cap"
+    ? "720 mL Brown PET Honey Bottle | Orange Cap"
+    : p.slug === "360ml-clear-pet-inverted-honey-bottle-wide-yellow-flip-top-cap"
     ? "360 mL PET Inverted Honey Bottle | Yellow Cap"
     : p.slug === "155ml-clear-pet-honey-squeeze-bottle-yellow-twist-nozzle-cap"
     ? "155 mL PET Honey Squeeze Bottle | Twist Nozzle"
@@ -316,7 +319,9 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
     ? "250 mL PET Honey Squeeze Bottle with Silicone Cap"
     : p.title;
   const description =
-    p.slug === "360ml-clear-pet-inverted-honey-bottle-wide-yellow-flip-top-cap"
+    p.slug === "720ml-brown-pet-honey-bottle-orange-tamper-evident-flip-top-cap"
+      ? "Source a 720 mL brown PET honey bottle with an orange tamper-evident flip-top cap for approximately 1 kg fills, samples and wholesale packaging orders."
+      : p.slug === "360ml-clear-pet-inverted-honey-bottle-wide-yellow-flip-top-cap"
       ? "Source a 360 mL clear PET inverted honey bottle with a wide yellow flip-top cap for approximately 500 g fills, samples and wholesale packaging orders."
       : p.slug === "155ml-clear-pet-honey-squeeze-bottle-yellow-twist-nozzle-cap"
       ? "Source a 155 mL clear PET honey squeeze bottle with a yellow twist-open nozzle cap for approximately 220 g fills, samples and wholesale packaging orders."
@@ -582,11 +587,12 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
     isPetHoneyBearBottle240BlackFlipTop = p.slug === "240ml-clear-pet-honey-bear-bottle-black-flip-top-cap",
     isPetHotHoneyBottle240BlackNozzle = p.slug === "240ml-clear-pet-hot-honey-squeeze-bottle-black-nozzle-cap",
     isPetInvertedHoneyBottle270BlackStandUp = p.slug === "270ml-clear-pet-inverted-honey-squeeze-bottle-black-stand-up-cap",
+    isBrownPetHoneyBottle720OrangeTamperEvident = p.slug === "720ml-brown-pet-honey-bottle-orange-tamper-evident-flip-top-cap",
     isPetInvertedHoneyBottle360WideYellowFlipTop = p.slug === "360ml-clear-pet-inverted-honey-bottle-wide-yellow-flip-top-cap",
     isPetHoneySqueezeBottle155YellowTwistNozzle = p.slug === "155ml-clear-pet-honey-squeeze-bottle-yellow-twist-nozzle-cap",
     isPetInvertedHoneyBottle285WideYellowCap = p.slug === "285ml-clear-pet-inverted-honey-bottle-wide-yellow-stand-up-cap",
     isPetHoneySqueezeBottle265YellowTwistNozzle = p.slug === "265ml-clear-pet-honey-squeeze-bottle-yellow-twist-nozzle-cap",
-    isPetUpsideDownHoneyBottle240WideYellowCap = p.slug === "240ml-clear-pet-upside-down-honey-bottle-wide-yellow-flip-top-cap" || isPetInvertedHoneyBottle360WideYellowFlipTop || isPetHoneySqueezeBottle155YellowTwistNozzle || isPetInvertedHoneyBottle285WideYellowCap || isPetHoneySqueezeBottle265YellowTwistNozzle,
+    isPetUpsideDownHoneyBottle240WideYellowCap = p.slug === "240ml-clear-pet-upside-down-honey-bottle-wide-yellow-flip-top-cap" || isBrownPetHoneyBottle720OrangeTamperEvident || isPetInvertedHoneyBottle360WideYellowFlipTop || isPetHoneySqueezeBottle155YellowTwistNozzle || isPetInvertedHoneyBottle285WideYellowCap || isPetHoneySqueezeBottle265YellowTwistNozzle,
     isPetHoneySqueezeBottle640OrangeFlipTop = p.slug === "640ml-clear-pet-honey-squeeze-bottle-orange-flip-top-cap",
     isPetHoneySqueezeBottle320GreenFlipTop = p.slug === "320ml-clear-pet-honey-squeeze-bottle-green-flip-top-cap",
     isPeHoneyJug3kg = p.slug === "3kg-natural-pe-honey-jug-handle-yellow-screw-cap",
@@ -846,7 +852,9 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
           value: p.honeyWeight,
         },
       ];
-  const productSubtitle = isPetInvertedHoneyBottle360WideYellowFlipTop
+  const productSubtitle = isBrownPetHoneyBottle720OrangeTamperEvident
+    ? "Translucent brown PET honey bottle with an orange flip-top cap and transparent tamper-evident band for approximately 1 kg fills"
+    : isPetInvertedHoneyBottle360WideYellowFlipTop
     ? "Clear tall rectangular PET cap-down honey bottle with a wide yellow stand-up flip-top cap for approximately 500 g fills"
     : isPetHoneySqueezeBottle155YellowTwistNozzle
     ? "Clear tall tapered PET honey squeeze bottle with a yellow twist-open pointed-nozzle cap for approximately 220 g fills"
@@ -1091,7 +1099,16 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
                                             : isSmallWideMouthJarSeries
                                               ? "Seven compact PET jars for approximately 250–280 g honey fills"
                                               : "Eight cap-down PET formats for ready-to-dispense honey packs";
-  const enhancedHighlights = isPetInvertedHoneyBottle360WideYellowFlipTop
+  const enhancedHighlights = isBrownPetHoneyBottle720OrangeTamperEvident
+    ? [
+        "Approx. 720 mL water capacity",
+        "Approx. 1 kg honey",
+        "Translucent brown PET cylindrical body",
+        "Stepped shoulder and broad label panels",
+        "Orange PP flip-top dispensing cap",
+        "Transparent tamper-evident band",
+      ]
+    : isPetInvertedHoneyBottle360WideYellowFlipTop
     ? [
         "Approx. 360 mL water capacity",
         "Approx. 500 g honey",
@@ -2354,7 +2371,14 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
                   : "Compare sizes & specifications"}{" "}
               ↓
             </a>}
-            {isPetInvertedHoneyBottle360WideYellowFlipTop ? (
+            {isBrownPetHoneyBottle720OrangeTamperEvident ? (
+              <Inquiry
+                product={p.title}
+                source="720 mL brown PET orange tamper-evident honey bottle product detail"
+                compact
+                lazy
+              />
+            ) : isPetInvertedHoneyBottle360WideYellowFlipTop ? (
               <Inquiry
                 product={p.title}
                 source="360 mL wide-yellow-cap inverted honey bottle product detail"
@@ -2477,7 +2501,9 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
             <a href="#product-quality">Why Gracepack</a>
             <a href="#ordering">FAQ</a>
           </nav>}
-          {isPetInvertedHoneyBottle360WideYellowFlipTop ? (
+          {isBrownPetHoneyBottle720OrangeTamperEvident ? (
+            <BrownPetHoneyBottle720OrangeTamperEvidentFlipTopDetail />
+          ) : isPetInvertedHoneyBottle360WideYellowFlipTop ? (
             <PetInvertedHoneyBottle360WideYellowFlipTopDetail />
           ) : isPetHoneySqueezeBottle155YellowTwistNozzle ? (
             <PetHoneySqueezeBottle155YellowTwistNozzleDetail />

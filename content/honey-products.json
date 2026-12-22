@@ -1,5 +1,31 @@
 [
   {
+    "slug": "720ml-brown-pet-honey-bottle-orange-tamper-evident-flip-top-cap",
+    "title": "720 mL Brown PET Honey Bottle with Orange Tamper-Evident Flip-Top Cap",
+    "model": "720 mL brown PET honey bottle",
+    "material": "Translucent brown PET body / orange PP cap",
+    "image": "/assets/honey-gallery/720ml-brown-pet-honey-bottle-orange-tamper-evident-flip-top-cap/full.webp",
+    "categories": ["plastic", "squeeze"],
+    "description": "We supply this approximately 720 mL translucent brown PET honey bottle with an orange PP flip-top dispensing cap and transparent tamper-evident band for about 1 kg honey fills. Its upright cylindrical body and broad label panels suit branded retail honey and commercial filling.",
+    "volume": "Approx. 720 mL water capacity",
+    "honeyWeight": "Approx. 1 kg",
+    "neck": "Model-specific finish matched to the tamper-evident closure",
+    "gallery": [],
+    "variants": [{
+      "model": "720 mL brown PET honey bottle",
+      "volume": "Approx. 720 mL water capacity",
+      "honeyWeight": "Approx. 1 kg",
+      "neck": "Model-specific finish matched to the tamper-evident closure",
+      "closure": "Orange PP flip-top cap with transparent tamper-evident band",
+      "image": "/assets/honey-gallery/720ml-brown-pet-honey-bottle-orange-tamper-evident-flip-top-cap/full.webp",
+      "imageKind": "Translucent brown PET honey bottle with stepped shoulder, orange flip-top cap and transparent tamper-evident band",
+      "specId": "720ml-brown-pet-orange-tamper-evident-honey-bottle"
+    }],
+    "closure": "Orange PP flip-top cap with transparent tamper-evident band",
+    "imageKind": "Translucent brown PET honey bottle with stepped shoulder, orange flip-top cap and transparent tamper-evident band",
+    "specNotes": "The 1 kg value is the approximate honey net weight, not the water volume. The matching water capacity is approximately 720 mL. Confirm the final net weight, fill line, headspace, bottle finish, cap flow, tamper-evident performance, label area and carton packing with the intended honey and approved assembled sample."
+  },
+  {
     "slug": "360ml-clear-pet-inverted-honey-bottle-wide-yellow-flip-top-cap",
     "title": "360 mL Clear PET Inverted Honey Bottle with Wide Yellow Flip-Top Cap",
     "model": "360 mL wide-cap inverted honey bottle",

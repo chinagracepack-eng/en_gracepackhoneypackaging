@@ -2178,7 +2178,14 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
                   : "Compare sizes & specifications"}{" "}
               ↓
             </a>}
-            {isAbsHoneycombBox112 ? (
+            {isPetHoneyBearBottle240BlackFlipTop ? (
+              <Inquiry
+                product={p.title}
+                source="240 mL black-cap honey bear bottle product detail"
+                compact
+                lazy
+              />
+            ) : isAbsHoneycombBox112 ? (
               <Inquiry product={p.title} source="H-07 honeycomb box product detail" compact lazy />
             ) : isPetInvertedHoneyBottle148Restricted ? (
               <Inquiry product={p.title} source="YGS-SPP2859 restricted product detail" compact lazy />

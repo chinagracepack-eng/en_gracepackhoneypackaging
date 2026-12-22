@@ -1,5 +1,31 @@
 [
   {
+    "slug": "155ml-clear-pet-honey-squeeze-bottle-yellow-twist-nozzle-cap",
+    "title": "155 mL Clear PET Honey Squeeze Bottle with Yellow Twist Nozzle Cap",
+    "model": "155 mL yellow twist-nozzle honey bottle",
+    "material": "Clear PET body / yellow PP cap",
+    "image": "/assets/honey-gallery/155ml-clear-pet-honey-squeeze-bottle-yellow-twist-nozzle-cap/full.webp",
+    "categories": ["plastic", "squeeze"],
+    "description": "We supply this approximately 155 mL clear PET honey squeeze bottle with a yellow PP twist-open pointed-nozzle cap for about 220 g honey fills. Its tall tapered body, clear presentation and controlled outlet suit branded retail honey and commercial filling.",
+    "volume": "Approx. 155 mL water capacity",
+    "honeyWeight": "Approx. 220 g",
+    "neck": "Model-specific finish matched to the twist-nozzle cap",
+    "gallery": [],
+    "variants": [{
+      "model": "155 mL yellow twist-nozzle honey bottle",
+      "volume": "Approx. 155 mL water capacity",
+      "honeyWeight": "Approx. 220 g",
+      "neck": "Model-specific finish matched to the twist-nozzle cap",
+      "closure": "Yellow PP twist-open pointed-nozzle cap",
+      "image": "/assets/honey-gallery/155ml-clear-pet-honey-squeeze-bottle-yellow-twist-nozzle-cap/full.webp",
+      "imageKind": "Clear tall tapered PET honey squeeze bottle with yellow twist-open pointed-nozzle cap",
+      "specId": "155ml-yellow-twist-nozzle-honey-bottle"
+    }],
+    "closure": "Yellow PP twist-open pointed-nozzle cap",
+    "imageKind": "Clear tall tapered PET honey squeeze bottle with yellow twist-open pointed-nozzle cap",
+    "specNotes": "The 220 g value is the approximate honey net weight, not the water volume. The matching water capacity is approximately 155 mL. Confirm the final net weight, fill line, headspace, bottle finish, nozzle flow, label area and carton packing with the intended honey and approved assembled sample."
+  },
+  {
     "slug": "285ml-clear-pet-inverted-honey-bottle-wide-yellow-stand-up-cap",
     "title": "285 mL Clear PET Inverted Honey Bottle with Wide Yellow Stand-Up Cap",
     "model": "285 mL wide-cap inverted honey bottle",

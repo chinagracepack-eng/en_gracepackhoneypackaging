@@ -2,12 +2,12 @@ import Link from 'next/link';
 import RelatedProductCategories from './RelatedProductCategories';
 
 const moreLinks=[
- ['Plastic Honey Bottles','Compare squeeze, bear, inverted and wide-mouth PET packaging formats.','/plastic-honey-bottles/'],
- ['Honey Squeeze Bottles','Browse upright and cap-down bottles when controlled dispensing matters more than spoon access.','/honey-squeeze-bottles/'],
- ['Honey Jar Lids','Review PP, PE and aluminum cap options, liners and sealing arrangements.','/honey-jar-lids-and-caps/'],
- ['Glass Honey Jars','Compare mini, hexagonal and beehive-shaped glass jars with metal lids.','/glass-honey-jars/'],
- ['Quality Documents','Download our ISO certificate and available PET and PP sample reports.','/quality/'],
- ['Custom Packaging Support','Plan a plastic jar, cap, label panel and export pack around your filling requirements.','/custom-honey-packaging/']
+ ['Plastic Honey Bottles','Explore our PET honey bottles in round, oval and bear shapes.','/plastic-honey-bottles/'],
+ ['Honey Squeeze Bottles','Browse our upright and cap-down squeeze bottles for controlled honey dispensing.','/honey-squeeze-bottles/'],
+ ['Honey Jar Lids','Find matching lids, liners and seals for your PET honey jars.','/honey-jar-lids-and-caps/'],
+ ['Glass Honey Jars','Compare our mini, hexagonal and beehive-shaped glass jars with matching metal lids.','/glass-honey-jars/'],
+ ['Quality Documents','View our ISO 22000 certificate and SGS reports for PET bottle and PP cap samples.','/quality/'],
+ ['Custom Jar Packaging','Work with us to choose a jar and lid for your filling line and size the label to fit.','/custom-honey-packaging/']
 ];
 
 const supply=[
@@ -57,7 +57,7 @@ const related=[
 ];
 
 export default function PlasticHoneyJarCategory(){return <div className="plastic-category-content">
- <section className="plastic-category-section plastic-more"><div className="wrap plastic-more-layout"><div><p className="section-label">MORE FROM GRACEPACK</p><h2>More Honey Packaging Options from Gracepack</h2></div><div className="plastic-link-grid">{moreLinks.map(([title,text,href])=><Link href={href} key={href}><div><h3>{title}</h3><p>{text}</p></div><span aria-hidden="true">→</span></Link>)}</div></div></section>
+ <section className="plastic-category-section plastic-more"><div className="wrap plastic-more-layout"><div><p className="section-label">MORE FROM OUR TEAM</p><h2>More Honey Packaging from Gracepack</h2></div><div className="plastic-link-grid">{moreLinks.map(([title,text,href])=><Link href={href} key={href}><div><h3>{title}</h3><p>{text}</p></div><span aria-hidden="true">→</span></Link>)}</div></div></section>
  <section className="plastic-category-section plastic-supply"><div className="wrap"><div className="plastic-centered-heading"><h2>Plastic Honey Jars We Supply</h2><p>Our PET jar range covers compact wide-mouth formats, 500 g and 1 kg-class packs, square and round bodies, ribbed profiles and larger jars with carry handles. Each selected jar is supplied with its compatible cap and model-specific packing information.</p></div><div className="plastic-supply-grid">{supply.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
  <section className="plastic-category-section plastic-documents"><div className="wrap plastic-document-layout"><div><p className="section-label">DOCUMENTS WE PROVIDE</p><h2>Documents Available for Plastic Honey Jars</h2><p>We provide our manufacturing certificate and the material reports available for the jar and cap in your quotation. Send us the selected model, closure and destination market so we can identify the documents held for that pack.</p></div><div className="plastic-document-list">{documents.map(([title,text,href])=><a href={href} target="_blank" rel="noopener" key={href}><span className="plastic-doc-icon" aria-hidden="true">↗</span><div><h3>{title}</h3><p>{text}</p><b>Open document</b></div></a>)}</div></div></section>
  <section className="plastic-category-section plastic-support"><div className="wrap"><div className="plastic-centered-heading"><h2>What This Category Supports</h2></div><div className="plastic-support-grid">{support.map(([title,items])=><article key={title}><span className="plastic-cube" aria-hidden="true">◇</span><h3>{title}</h3><ul>{items.map(item=><li key={item}>{item}</li>)}</ul></article>)}</div></div></section>

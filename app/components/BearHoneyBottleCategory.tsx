@@ -2,12 +2,12 @@ import Link from 'next/link';
 import RelatedProductCategories from './RelatedProductCategories';
 
 const moreLinks=[
- ['Honey Squeeze Bottles','See ribbed, nozzle and other PET bottles for controlled honey dispensing.','/honey-squeeze-bottles/'],
- ['Plastic Honey Bottles','Browse our complete PET range, including bears, inverted bottles and wide-mouth jars.','/plastic-honey-bottles/'],
- ['Develop a Custom Mascot Bottle','Bring us your reference shape, target capacity, closure and label requirements.','/custom-honey-packaging/'],
- ['Quality Documents','Download our ISO certificate and available PET and PP sample reports.','/quality/'],
- ['Inverted Honey Bottles','Explore cap-down bottles designed to keep honey ready at the outlet.','/inverted-honey-bottles/'],
- ['Caps, Valves & Seals','Pair the selected bear bottle with its compatible dispensing cap and seal.','/honey-jar-lids-and-caps/']
+ ['Honey Squeeze Bottles','Browse our upright, ribbed and nozzle-cap PET bottles for controlled honey dispensing.','/honey-squeeze-bottles/'],
+ ['Plastic Honey Bottles','Browse our wider PET range, including upright squeeze bottles, inverted bottles and wide-mouth jars.','/plastic-honey-bottles/'],
+ ['Custom Mascot Bottles','Work with our factory team on a character-shaped bottle designed around your capacity, closure and label requirements.','/custom-honey-packaging/'],
+ ['Quality Documents','View our ISO certificate and available SGS reports for PET bottles and PP caps.','/quality/'],
+ ['Inverted Honey Bottles','Explore our cap-down PET bottles and model-specific closure options.','/inverted-honey-bottles/'],
+ ['Caps, Valves & Seals','Match your selected bear bottle with a compatible flip-top, screw cap, liner or seal.','/honey-jar-lids-and-caps/']
 ];
 
 const supply=[
@@ -57,7 +57,7 @@ const related=[
 ];
 
 export default function BearHoneyBottleCategory(){return <div className="plastic-category-content bear-category-content">
- <section className="plastic-category-section plastic-more"><div className="wrap plastic-more-layout"><div><p className="section-label">MORE FROM GRACEPACK</p><h2>More Honey Packaging Options from Gracepack</h2></div><div className="plastic-link-grid">{moreLinks.map(([title,text,href])=><Link href={href} key={href}><div><h3>{title}</h3><p>{text}</p></div><span aria-hidden="true">→</span></Link>)}</div></div></section>
+ <section className="plastic-category-section plastic-more"><div className="wrap plastic-more-layout"><div><p className="section-label">MORE FROM OUR TEAM</p><h2>More Honey Packaging from Gracepack</h2></div><div className="plastic-link-grid">{moreLinks.map(([title,text,href])=><Link href={href} key={href}><div><h3>{title}</h3><p>{text}</p></div><span aria-hidden="true">→</span></Link>)}</div></div></section>
  <section className="plastic-category-section plastic-supply"><div className="wrap"><div className="plastic-centered-heading"><h2>Honey Bear Bottles We Supply</h2><p>Our PET honey bear range covers compact and standard capacities, several molded character styles and model-specific closure options. We supply the selected bear body, compatible cap, sample and packing details for wholesale orders.</p></div><div className="plastic-supply-grid">{supply.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
  <section className="plastic-category-section plastic-documents"><div className="wrap plastic-document-layout"><div><p className="section-label">DOCUMENTS WE PROVIDE</p><h2>Documents Available for Honey Bear Bottles</h2><p>We provide our manufacturing certificate and the material reports available for the PET bottle and cap in your quotation. Send us the bear model, closure color and destination market so we can identify the documents held for that pack.</p></div><div className="plastic-document-list">{documents.map(([title,text,href])=><a href={href} target="_blank" rel="noopener" key={href}><span className="plastic-doc-icon" aria-hidden="true">↗</span><div><h3>{title}</h3><p>{text}</p><b>Open document</b></div></a>)}</div></div></section>
  <section className="plastic-category-section plastic-support"><div className="wrap"><div className="plastic-centered-heading"><h2>What This Category Supports</h2></div><div className="plastic-support-grid">{support.map(([title,items])=><article key={title}><span className="plastic-cube" aria-hidden="true">◇</span><h3>{title}</h3><ul>{items.map(item=><li key={item}>{item}</li>)}</ul></article>)}</div></div></section>

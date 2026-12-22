@@ -35,13 +35,6 @@ const support=[
  ['Custom Packaging Support',['Custom mascot bottle development','Label-area planning','Custom bottle and cap colors','Bottle-and-closure matching','Prototype samples']]
 ] as const;
 
-const choices=[
- ['Begin with the target honey weight','Tell us the intended net weight, honey condition and filling temperature. We use these details to identify suitable bear-bottle capacities.'],
- ['Choose the actual bear model','Each mold has its own face, paws, grip and label panel. We select the body by size, handling and the space needed for your artwork.'],
- ['Pair the bottle and cap','We match the model-specific neck finish with its dispensing cap and any liner or seal instead of choosing by cap diameter alone.'],
- ['Approve the filled sample','The approved bear bottle, cap, fill level and label proof become the reference for the order specification and packing.']
-];
-
 const questions=[
  ['Which honey bear bottle size should we choose?','Start with the target honey net weight, then consider grip, overall pack height, label area and the dispensing cap. A filled sample confirms the final level.'],
  ['Can one label fit every bear bottle?','No. The molded face, paws and panel curves change by model. Prepare and proof the artwork on the exact bear bottle being ordered.'],
@@ -61,7 +54,6 @@ export default function BearHoneyBottleCategory(){return <div className="plastic
  <section className="plastic-category-section plastic-supply"><div className="wrap"><div className="plastic-centered-heading"><h2>PET Honey Bear Bottle Sizes &amp; Formats</h2><p>Our Cixi factory manufactures clear PET honey bear bottles in mini, 175 mL, 250 mL and 320 mL formats, with additional molded characters and custom development available by project. Each model is confirmed with its compatible cap, liner or seal, then sampled and packed around the approved bottle-and-closure combination.</p></div><div className="plastic-supply-grid">{supply.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
  <section className="plastic-category-section plastic-documents"><div className="wrap plastic-document-layout"><div><p className="section-label">DOCUMENTS WE PROVIDE</p><h2>Documents Available for Selected Honey Bear Bottles</h2><p>Our current downloads include manufacturing certification and reports for identified PET bottle and PP cap samples. Documentation is model- and material-specific, so send us the selected honey bear bottle, closure, color and destination market and we will confirm which documents apply to that pack.</p></div><div className="plastic-document-list">{documents.map(([title,text,href])=><a href={href} target="_blank" rel="noopener" key={href}><span className="plastic-doc-icon" aria-hidden="true">↗</span><div><h3>{title}</h3><p>{text}</p><b>Open document</b></div></a>)}</div></div></section>
  <section className="plastic-category-section plastic-support"><div className="wrap"><div className="plastic-centered-heading"><h2>How Our Factory Supports Your Order</h2></div><div className="plastic-support-grid">{support.map(([title,items])=><article key={title}><span className="plastic-cube" aria-hidden="true">◇</span><h3>{title}</h3><ul>{items.map(item=><li key={item}>{item}</li>)}</ul></article>)}</div></div></section>
- <section className="plastic-category-section plastic-choosing"><div className="wrap"><div className="plastic-centered-heading"><h2>Choosing Honey Bear Bottles with Gracepack</h2><p>We begin with the target honey weight and the way the bottle will be filled and used, then select the bear body, cap and label panel together.</p></div><div className="plastic-choice-grid">{choices.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
  <section className="plastic-category-section plastic-questions"><div className="wrap"><div className="plastic-centered-heading"><h2>Questions Customers Ask Us About Honey Bear Bottles</h2></div><div className="plastic-question-grid">{questions.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
  <RelatedProductCategories items={related}/>
  </div>}

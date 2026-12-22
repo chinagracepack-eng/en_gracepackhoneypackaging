@@ -11,12 +11,12 @@ const moreLinks=[
 ];
 
 const supply=[
- ['Mini round glass jars','Compact round jars for small honey fills, commercial samples and hospitality portions, supplied with a matching metal lid option.'],
- ['Hexagonal honey jars','Six-sided glass jars with defined label faces and metal lids. Individual sizes can support a coordinated honey range.'],
- ['Beehive-shaped jars','Ribbed glass jars with a beehive-inspired body, central label panel and matching lid options in several capacities.'],
- ['Mini shaped jar ranges','Small square, round and hexagonal glass formats for projects that need a compact jar with its own label and lid specification.'],
- ['Matched metal lids','We supply the selected jar with its compatible metal lid and record the lid finish and included sealing component in the quotation.'],
- ['Protective export packing','We set carton counts, dividers, inner protection and pallet requirements around the selected glass jar and shipping route.']
+ ['Mini round glass jars','We supply compact round glass jars for small honey fills, commercial samples and hospitality portions, with compatible metal lid options.'],
+ ['Hexagonal honey jars','Our six-sided glass jars provide flat, well-defined label panels and compatible metal lids, making it easy to build a consistent range across multiple sizes.'],
+ ['Beehive-shaped jars','Our beehive-shaped glass jars feature ribbed contours and a central label panel. Selected capacities are available with compatible lid options.'],
+ ['Mini shaped glass jars','We offer compact square, round and hexagonal formats for products that require a distinctive shape, a practical label area and a compatible lid.'],
+ ['Compatible metal lids','We match each jar with a compatible metal lid and specify the lid finish, liner and sealing component in your quotation.'],
+ ['Protective export packing','We tailor carton quantities, dividers, inner protection and pallet configuration to the selected jar, order volume and shipping route.']
 ];
 
 const documents=[
@@ -51,7 +51,7 @@ const related=[
 
 export default function GlassHoneyJarCategory(){return <div className="plastic-category-content glass-category-content">
  <section className="plastic-category-section plastic-more"><div className="wrap plastic-more-layout"><div><p className="section-label">GRACEPACK PRODUCT RANGE</p><h2>Explore More Honey Packaging from Gracepack</h2></div><div className="plastic-link-grid">{moreLinks.map(([title,text,href])=><Link href={href} key={href}><div><h3>{title}</h3><p>{text}</p></div><span aria-hidden="true">→</span></Link>)}</div></div></section>
- <section className="plastic-category-section plastic-supply"><div className="wrap"><div className="plastic-centered-heading"><h2>Glass Honey Packaging We Supply</h2><p>Our range includes mini round jars, hexagonal jars, beehive-shaped jars and other compact glass formats. We supply each selected jar with its matching lid, product details and protective export packing.</p></div><div className="plastic-supply-grid">{supply.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
+ <section className="plastic-category-section plastic-supply"><div className="wrap"><div className="plastic-centered-heading"><h2>Our Glass Honey Jar Range</h2><p>We supply mini round, hexagonal, beehive-shaped and other compact glass honey jars. We help you pair each jar with a compatible lid, clear product specifications and protective export packaging for your order.</p></div><div className="plastic-supply-grid">{supply.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
  <section className="plastic-category-section plastic-documents"><div className="wrap plastic-document-layout"><div><p className="section-label">ORDER DOCUMENTS</p><h2>Documents for Your Glass Honey Jar Order</h2><p>We connect the jar, matching lid and export packing to one order specification. Tell us the selected model and destination market, and we will prepare the product, packing and available component documents for that order.</p></div><div className="plastic-document-list">{documents.map(([title,text,href])=><Link href={href} key={title}><span className="plastic-doc-icon" aria-hidden="true">→</span><div><h3>{title}</h3><p>{text}</p><b>View details</b></div></Link>)}</div></div></section>
  <section className="plastic-category-section plastic-support"><div className="wrap"><div className="plastic-centered-heading"><h2>What This Category Supports</h2></div><div className="plastic-support-grid">{support.map(([title,items])=><article key={title}><span className="plastic-cube" aria-hidden="true">◇</span><h3>{title}</h3><ul>{items.map(item=><li key={item}>{item}</li>)}</ul></article>)}</div></div></section>
  <section className="plastic-category-section plastic-questions"><div className="wrap"><div className="plastic-centered-heading"><h2>Questions Customers Ask Us About Glass Honey Jars</h2></div><div className="plastic-question-grid">{questions.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>

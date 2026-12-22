@@ -1,5 +1,37 @@
 [
   {
+    "slug": "240ml-clear-pet-inverted-honey-bottle-yellow-stand-up-cap",
+    "title": "240 mL Clear PET Inverted Honey Bottle with Yellow Stand-Up Cap",
+    "model": "240 mL yellow-cap inverted honey bottle",
+    "material": "Clear PET body / yellow PP cap",
+    "image": "/assets/honey-gallery/240ml-clear-pet-inverted-honey-bottle-yellow-stand-up-cap/full.webp",
+    "categories": [
+      "plastic",
+      "squeeze",
+      "inverted"
+    ],
+    "description": "We supply this clear PET inverted honey bottle with a yellow PP stand-up flip-top cap for approximately 340 g or 12 oz honey fills. The cap-down format, broad label panels and ribbed side details suit branded retail honey and commercial filling.",
+    "volume": "Approx. 240 mL water capacity",
+    "honeyWeight": "Approx. 340 g / 12 oz",
+    "neck": "Model-specific finish matched to the stand-up cap",
+    "gallery": [],
+    "variants": [
+      {
+        "model": "240 mL yellow-cap inverted honey bottle",
+        "volume": "Approx. 240 mL water capacity",
+        "honeyWeight": "Approx. 340 g / 12 oz",
+        "neck": "Model-specific finish matched to the stand-up cap",
+        "closure": "Yellow PP stand-up flip-top dispensing cap",
+        "image": "/assets/honey-gallery/240ml-clear-pet-inverted-honey-bottle-yellow-stand-up-cap/full.webp",
+        "imageKind": "Clear PET inverted honey squeeze bottle with yellow stand-up flip-top dispensing cap",
+        "specId": "240ml-yellow-cap-inverted-honey-bottle"
+      }
+    ],
+    "closure": "Yellow PP stand-up flip-top dispensing cap",
+    "imageKind": "Clear PET inverted honey squeeze bottle with yellow stand-up flip-top dispensing cap",
+    "specNotes": "The 12 oz value is the approximate honey net weight, not the water volume. The matching water capacity is approximately 240 mL. Confirm the final net weight, fill line, headspace, bottle finish, cap flow, cap-down leakage, label area and carton packing with the intended honey and approved assembled sample."
+  },
+  {
     "slug": "240ml-clear-pet-honey-bear-bottle-black-flip-top-cap",
     "title": "240 mL Clear PET Honey Bear Bottle with Black Flip-Top Cap",
     "model": "240 mL black-cap honey bear bottle",

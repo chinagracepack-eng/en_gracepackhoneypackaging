@@ -104,12 +104,19 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
   const isPetHoneyBearBottle240BlackFlipTop=slug==='240ml-clear-pet-honey-bear-bottle-black-flip-top-cap';
   const isPetHotHoneyBottle240BlackNozzle=slug==='240ml-clear-pet-hot-honey-squeeze-bottle-black-nozzle-cap';
   const isPetInvertedHoneyBottle270BlackStandUp=slug==='270ml-clear-pet-inverted-honey-squeeze-bottle-black-stand-up-cap';
+  const isPetHoneySqueezeBottle265YellowTwistNozzle=slug==='265ml-clear-pet-honey-squeeze-bottle-yellow-twist-nozzle-cap';
   const isPetUpsideDownHoneyBottle240WideYellowCap=slug==='240ml-clear-pet-upside-down-honey-bottle-wide-yellow-flip-top-cap';
   const isPetHoneySqueezeBottle640OrangeFlipTop=slug==='640ml-clear-pet-honey-squeeze-bottle-orange-flip-top-cap';
   const isPetHoneySqueezeBottle320GreenFlipTop=slug==='320ml-clear-pet-honey-squeeze-bottle-green-flip-top-cap';
   const isPeHoneyJug3kg=slug==='3kg-natural-pe-honey-jug-handle-yellow-screw-cap';
   const isLatestTemplate=isPetUpsideDownHoneyBottle240WideYellowCap||isPetHoneySqueezeBottle640OrangeFlipTop||isPetHoneySqueezeBottle320GreenFlipTop||isPetInvertedHoneyBottle270BlackStandUp||isPetHotHoneyBottle240BlackNozzle||isPetInvertedHoneyBottle240YellowStandUp||isPetHoneyBearBottle240BlackFlipTop||isPeHoneyJug3kg||isRoundedSquareGlassHoneyJar100||isSquareGlassHoneyJar100||isSquareGlassHoneyJar80||isHexagonalGlassHoneyJar180||isHexagonalGlassHoneyJar100||isHexagonalGlassHoneyJar85||isGlassBeehiveJarRange||isH07||isYGSSPP2859||isYGSSPP2849||isYGSSPP2644||isYGSSPP2618||isA71||isF001||isFD95||isG02||isG09||isG104||isG105||isG109||isG111||isG112||isG12||isG35||isG41_230||isG017||isGF018||isGF019||isGF037||isSPP0519||isSPP0819||isSPP1651||isSPP2051||isSPP2279||isSPP2827||isSPP2848||isG107||isG113||isKH2||isA26||isA53||isA72||isSPP1229||isSPP1230||isSPP1468||isSPP1642||isSPP1712||isA421||isA51||isA52||isA54||isAD10||isAD4||isF003||isFD85||isFD98||isFD99||isFD99Z||isG07||isG32||isGF025||isGF030||isYGSSPP0010||isYGSSPP0832||isYGSSPP0833||isYGSSPP1477||isYGSSPP1612||isYGSSPP1640||isYGSSPP1658||isYGSSPP1794||isYGSSPP1967||isYGSSPP1968Z||isYGSSPP1988||isYGSSPP2286||isYGSSPP2390||isYGSSPP2593;
-  const views=isPetUpsideDownHoneyBottle240WideYellowCap
+  const usesLatestTemplate=isLatestTemplate||isPetHoneySqueezeBottle265YellowTwistNozzle;
+  const views=isPetHoneySqueezeBottle265YellowTwistNozzle
+    ? [
+        {key:'full',label:'Twist-Nozzle Bottle',detail:'clear tapered pear-shaped PET honey squeeze bottle with yellow twist-open pointed-nozzle cap'},
+        {key:'application',label:'Honey Application',detail:'clear tapered PET squeeze bottle filled with amber honey beside cheese, toast and tea'}
+      ]
+    : isPetUpsideDownHoneyBottle240WideYellowCap
     ? [
         {key:'full',label:'Upside-Down Bottle',detail:'clear rectangular PET upside-down honey bottle with softly curved sides and wide yellow stand-up flip-top cap'},
         {key:'application',label:'Honey Application',detail:'clear cap-down PET bottle filled with amber honey beside waffles, yoghurt, tea and fruit'}
@@ -607,13 +614,14 @@ export default function ProductGallery({slug,title}:{slug:string;title:string}) 
   const source=(key:string)=>`/assets/honey-gallery/${slug}/${key}.webp`;
   const fullWidth=isGlassBeehiveJarRange||isF001?1024:1254;
   const assetVersion=isPetUpsideDownHoneyBottle240WideYellowCap?'20261223e':isPetHoneySqueezeBottle640OrangeFlipTop?'20261223d':isPetHoneySqueezeBottle320GreenFlipTop?'20261223c':isPetInvertedHoneyBottle270BlackStandUp?'20261223b':isPetHotHoneyBottle240BlackNozzle?'20261223a':isPetInvertedHoneyBottle240YellowStandUp?'20261222b':isPetHoneyBearBottle240BlackFlipTop?'20261222a':isPeHoneyJug3kg?'20261221a':isGlassBeehiveJarRange?'20261218a':isH07?'20261216b':isYGSSPP2859?'20261216a':isGF025?'20261214c':isG32?'20261214b':isG07?'20261214a':isFD98?'20261212u':isFD85?'20261212t':isF003?'20261212s':isAD4?'20261212r':isAD10?'20261212q':isA54?'20261212p':isA52?'20261212o':isA51?'20261212n':isA421?'20261212m':isSPP1712?'20261212l':isSPP1642?'20261212k':isSPP1468?'20261212j':isSPP1230?'20261212i':isA72?'20261212h':isA53?'20261212g':isA26?'20261212f':isKH2?'20261212e':isG113?'20261212d':isG107?'20261212c':isSPP2848?'20261212b':isSPP2827?'20261212a':isSPP2279?'20261211m':isSPP2051?'20261211l':isSPP1651?'20261211k':isSPP0819?'20261211j':isSPP0519?'20261211i':isGF037?'20261211h':isGF019?'20261211g':isGF018?'20261211f':isG017?'20261211e':isG41_230?'20261211d':isG35?'20261211c':isG104||isG105||isG109||isG111||isG112||isG12?'20261211b':'20261209d';
-  const imageSource=(key:string)=>isLatestTemplate?`${source(key)}?v=${assetVersion}`:source(key);
-  const imageSourceSet=(key:string)=>isLatestTemplate
-    ? `/assets/honey-gallery/${slug}/${key}-480.webp?v=${assetVersion} 480w, /assets/honey-gallery/${slug}/${key}-768.webp?v=${assetVersion} 768w, ${source(key)}?v=${assetVersion} ${fullWidth}w`
+  const resolvedAssetVersion=isPetHoneySqueezeBottle265YellowTwistNozzle?'20261223f':assetVersion;
+  const imageSource=(key:string)=>usesLatestTemplate?`${source(key)}?v=${resolvedAssetVersion}`:source(key);
+  const imageSourceSet=(key:string)=>usesLatestTemplate
+    ? `/assets/honey-gallery/${slug}/${key}-480.webp?v=${resolvedAssetVersion} 480w, /assets/honey-gallery/${slug}/${key}-768.webp?v=${resolvedAssetVersion} 768w, ${source(key)}?v=${resolvedAssetVersion} ${fullWidth}w`
     : responsiveImageSet(source(key));
   return <div className="honey-gallery" aria-label={`${title} image gallery`}>
     <figure className="honey-gallery-stage">
-      <img src={imageSource(active.key)} srcSet={imageSourceSet(active.key)} sizes="(max-width: 700px) 92vw, (max-width: 1000px) 52vw, 600px" alt={`${title} — ${active.detail}`} width={isLatestTemplate?fullWidth:1536} height={isLatestTemplate?fullWidth:1024} fetchPriority="high" decoding="async"/>
+      <img src={imageSource(active.key)} srcSet={imageSourceSet(active.key)} sizes="(max-width: 700px) 92vw, (max-width: 1000px) 52vw, 600px" alt={`${title} — ${active.detail}`} width={usesLatestTemplate?fullWidth:1536} height={usesLatestTemplate?fullWidth:1024} fetchPriority="high" decoding="async"/>
       <figcaption aria-live="polite">{active.label}</figcaption>
     </figure>
     <div className="honey-gallery-thumbnails" role="group" aria-label="Choose a product view">

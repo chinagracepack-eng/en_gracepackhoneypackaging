@@ -2,12 +2,12 @@ import Link from 'next/link';
 import RelatedProductCategories from './RelatedProductCategories';
 
 const moreLinks=[
- ['Hexagon Honey Jars','See six-sided glass jars with flat label faces and matching metal lids.','/hexagon-honey-jars/'],
- ['Mini Honey Jars','Browse compact round and shaped jars for commercial samples and hospitality portions.','/mini-honey-jars/'],
- ['Plastic Honey Jars','Explore lightweight PET jar options for wide-mouth filling and larger honey packs.','/plastic-honey-jars/'],
- ['Quality & Documents','See the certificates, reports and document scope available from Gracepack.','/quality/'],
- ['Custom Packaging Support','Work with us on labels, lid finishes, samples and export packing for the selected jar.','/custom-honey-packaging/'],
- ['Metal Lids & Closures','Review metal lid, liner and sealing options for Gracepack honey jars.','/honey-jar-lids-and-caps/']
+ ['Hexagon Honey Jars','Explore six-sided glass jars with flat label panels and compatible metal lids.','/hexagon-honey-jars/'],
+ ['Mini Honey Jars','Browse compact round and shaped glass jars for samples, hospitality portions and small retail packs.','/mini-honey-jars/'],
+ ['Plastic Honey Jars','Compare lightweight wide-mouth PET jars for larger fills and easy handling.','/plastic-honey-jars/'],
+ ['Certificates & Product Documents','View the factory certificates, material reports and product documents we can provide for your selected packaging.','/quality/'],
+ ['Custom Packaging Support','Ask us about labels, lid finishes, samples and export packing for your selected jar.','/custom-honey-packaging/'],
+ ['Metal Lids & Closures','Compare compatible metal lids, liners and sealing options for Gracepack glass honey jars.','/honey-jar-lids-and-caps/']
 ];
 
 const supply=[
@@ -50,7 +50,7 @@ const related=[
 ];
 
 export default function GlassHoneyJarCategory(){return <div className="plastic-category-content glass-category-content">
- <section className="plastic-category-section plastic-more"><div className="wrap plastic-more-layout"><div><p className="section-label">MORE FROM GRACEPACK</p><h2>More Honey Packaging Options from Gracepack</h2></div><div className="plastic-link-grid">{moreLinks.map(([title,text,href])=><Link href={href} key={href}><div><h3>{title}</h3><p>{text}</p></div><span aria-hidden="true">→</span></Link>)}</div></div></section>
+ <section className="plastic-category-section plastic-more"><div className="wrap plastic-more-layout"><div><p className="section-label">GRACEPACK PRODUCT RANGE</p><h2>Explore More Honey Packaging from Gracepack</h2></div><div className="plastic-link-grid">{moreLinks.map(([title,text,href])=><Link href={href} key={href}><div><h3>{title}</h3><p>{text}</p></div><span aria-hidden="true">→</span></Link>)}</div></div></section>
  <section className="plastic-category-section plastic-supply"><div className="wrap"><div className="plastic-centered-heading"><h2>Glass Honey Packaging We Supply</h2><p>Our range includes mini round jars, hexagonal jars, beehive-shaped jars and other compact glass formats. We supply each selected jar with its matching lid, product details and protective export packing.</p></div><div className="plastic-supply-grid">{supply.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
  <section className="plastic-category-section plastic-documents"><div className="wrap plastic-document-layout"><div><p className="section-label">ORDER DOCUMENTS</p><h2>Documents for Your Glass Honey Jar Order</h2><p>We connect the jar, matching lid and export packing to one order specification. Tell us the selected model and destination market, and we will prepare the product, packing and available component documents for that order.</p></div><div className="plastic-document-list">{documents.map(([title,text,href])=><Link href={href} key={title}><span className="plastic-doc-icon" aria-hidden="true">→</span><div><h3>{title}</h3><p>{text}</p><b>View details</b></div></Link>)}</div></div></section>
  <section className="plastic-category-section plastic-support"><div className="wrap"><div className="plastic-centered-heading"><h2>What This Category Supports</h2></div><div className="plastic-support-grid">{support.map(([title,items])=><article key={title}><span className="plastic-cube" aria-hidden="true">◇</span><h3>{title}</h3><ul>{items.map(item=><li key={item}>{item}</li>)}</ul></article>)}</div></div></section>

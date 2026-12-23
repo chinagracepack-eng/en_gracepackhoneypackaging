@@ -13,7 +13,7 @@ const relatedProducts = [
     image: "/assets/honey-gallery/360ml-pet-inverted-honey-squeeze-bottle-stand-up-cap/full.webp",
     meta: "PET · 360 mL",
     title: "360 mL PET Inverted Honey Bottle",
-    text: "A comparable 360 mL cap-down format with a yellow supporting closure and restricted mould availability.",
+    text: "A comparable 360 mL cap-down format with a yellow supporting closure.",
   },
   {
     href: "/products/360ml-pet-honey-squeeze-bottle-tamper-evident-cap/",

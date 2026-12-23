@@ -26,7 +26,6 @@ const relatedProducts = [
 
 const additionalInformation = [
   ["Part Number", "G-09"],
-  ["Supply Status", "Restricted private mould; availability must be confirmed"],
   ["Water Capacity", "720 mL"],
   ["Brimful Capacity", "730 mL"],
   ["Reference Honey Fill", "Confirm with the actual honey and approved fill level"],
@@ -57,8 +56,8 @@ const additionalInformation = [
   ["Cap Case Dimensions", "50 × 40 × 30 cm"],
   ["Cap Case Net / Gross Weight", "7 kg / 8 kg"],
   ["Reference Container Loading", "20GP: 22,752 sets; 40HQ: 92,952 sets"],
-  ["Nominal MOQ Reference", "5,000 sets, subject to mould availability"],
-  ["Sample Lead Time", "Approximately 3 days if an authorised stock sample is available"],
+  ["Nominal MOQ Reference", "5,000 sets"],
+  ["Sample Lead Time", "Approximately 3 days if a stock sample is available"],
 ] as const;
 
 const keyBenefits = [
@@ -92,7 +91,6 @@ export default function LdpeHoneySqueezeBottle720Detail() {
               <h2 id="g09-specifications-heading">Product Specifications</h2>
               <p>Model G-09 combines a natural 720 mL LDPE squeeze bottle with a matched yellow PP flip-top cap and Ø37 mm foamed induction liner. The flexible, semi-transparent body is designed for honey and other high-viscosity liquids, while its broad cylindrical shape provides a generous area for labels and decoration.</p>
               <p>We measure capacity with water. This bottle holds 720 mL at the nominal fill level and about 730 mL to the brim. Use your own honey at your usual filling temperature to check the net weight and headspace.</p>
-              <p>We need to verify your authorisation to use the G-09 mould before we arrange samples, prepare artwork or start production.</p>
             </section>
             <section><h3>Key Benefits</h3><ul>{keyBenefits.map((benefit)=><li key={benefit}>{benefit}</li>)}</ul></section>
             <section>
@@ -113,18 +111,18 @@ export default function LdpeHoneySqueezeBottle720Detail() {
             <section>
               <h3>Labels and Custom Decoration</h3>
               <p>The maximum label area is 265 mm long × 70 mm high. We can discuss labels, screen printing, heat transfers and shrink sleeves. Tell us your order quantity so we can check custom colour options.</p>
-              <p>Approve artwork dimensions, label position, adhesion and barcode scanning on a current authorised production sample before bulk printing.</p>
+              <p>Approve artwork dimensions, label position, adhesion and barcode scanning on a current production sample before bulk printing.</p>
             </section>
             <section>
               <h3>Carton Packing and Shipment Planning</h3>
-              <p>Bottles and caps are packed separately: 144 bottles per carton and 1,200 caps per carton. Reference loading is 22,752 assembled sets in a 20GP container or 92,952 sets in a 40HQ container. Final quantities depend on authorised supply, the approved component combination, carton arrangement and shipment plan.</p>
-              <p>To assess availability or recommend a comparable format, please include:</p><ul>{quotationDetails.map((detail)=><li key={detail}>{detail}</li>)}</ul>
+              <p>Bottles and caps are packed separately: 144 bottles per carton and 1,200 caps per carton. Reference loading is 22,752 assembled sets in a 20GP container or 92,952 sets in a 40HQ container. Final quantities depend on the approved component combination, carton arrangement and shipment plan.</p>
+              <p>Please include these details when requesting a quote.</p><ul>{quotationDetails.map((detail)=><li key={detail}>{detail}</li>)}</ul>
             </section>
             <section>
               <h3>Confirm the Complete Filled Pack</h3>
               <p>We recommend approving the bottle, cap, liner and decoration as one filled pack. The trial should cover fill weight, headspace, squeeze performance, cap fit, seal integrity, label adhesion, temperature exposure, cooling, storage and transport. Dimensions, capacities and component weights may have normal manufacturing tolerances.</p>
             </section>
-            <div className="a71-detail-cta" id="ordering"><p>If you don’t have mould authorisation, send us your target fill weight, filling temperature and quantity. We’ll suggest a similar bottle for your application.</p><div><a href="#product-inquiry">Check Availability</a><a href="#product-inquiry">Ask for a Comparable Bottle</a><a href="#product-inquiry">Discuss Hot-Fill Testing</a><a href="#product-inquiry">Discuss Labels and Packing</a></div></div>
+            <div className="a71-detail-cta" id="ordering"><p>Tell us your target fill weight, order quantity and delivery destination. We’ll confirm pricing and sample lead times for your order.</p><div><a href="#product-inquiry">Request a Quote</a><a href="#product-inquiry">Request Samples</a><a href="#product-inquiry">Discuss Hot-Fill Testing</a><a href="#product-inquiry">Discuss Labels and Packing</a></div></div>
           </article>
           <aside className="a71-additional-information" aria-labelledby="g09-additional-heading"><h2 id="g09-additional-heading">Additional Information</h2><div className="a71-spec-table-wrap"><table><tbody>{additionalInformation.map(([label,value])=><tr key={label}><th scope="row">{label}</th><td>{value}</td></tr>)}</tbody></table></div></aside>
         </div>

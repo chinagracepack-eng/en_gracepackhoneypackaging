@@ -7,7 +7,6 @@ const related = [
 
 const info = [
   ["Model","H-07"],
-  ["Sales Status","Available without regional restrictions"],
   ["Approximate Honeycomb Weight","About 340 g, depending on how you cut the comb"],
   ["Lower Box / Lid Material","Ivory ABS / clear PS"],
   ["Lower Box / Lid Weight","32 g ± 1 g / 29 g ± 0.5 g"],

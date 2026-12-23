@@ -6,7 +6,7 @@ const relatedProducts = [
     image: "/assets/honey-gallery/320ml-pet-inverted-honey-squeeze-bottle-valve-cap/full.webp",
     meta: "PET · 320 mL",
     title: "320 mL Inverted Honey Bottle with Valve Cap",
-    text: "An standard cap-down alternative with a silicone valve and approximately 450 g reference honey fill.",
+    text: "A cap-down bottle with a silicone valve and approximately 450 g reference honey fill.",
   },
   {
     href: "/products/oval-inverted-honey-bottle/",
@@ -33,7 +33,6 @@ const relatedProducts = [
 
 const additionalInformation = [
   ["Part Number", "G-105"],
-  ["Supply Status", "Private mould – supply authorisation required"],
   ["Water Capacity", "360 mL"],
   ["Brimful Capacity", "367 mL"],
   ["Reference Honey Fill", "Approximately 500 g; confirm with the actual honey and fill level"],
@@ -63,8 +62,8 @@ const additionalInformation = [
   ["Cap Case Dimensions", "50 × 40 × 28 cm"],
   ["Cap Case Net / Gross Weight", "11 kg / 12.5 kg"],
   ["Reference Container Loading", "20GP: 36,504 sets; 40HQ: 88,344 sets"],
-  ["Minimum Order Quantity", "5,000 matched sets, subject to supply authorisation"],
-  ["Sample Lead Time", "Approximately 3 days when an authorised stock sample is available"],
+  ["Minimum Order Quantity", "5,000 matched sets"],
+  ["Sample Lead Time", "Approximately 3 days when a stock sample is available"],
 ] as const;
 
 const keyBenefits = [
@@ -80,7 +79,7 @@ const keyBenefits = [
 
 const quotationDetails = [
   "Target honey fill weight, viscosity and operating temperature",
-  "Required quantity, programme timing and authorisation status",
+  "Required quantity, delivery date",
   "Preferred standard or tamper-evident stand-up closure",
   "Filling, capping, inversion and leak-testing process",
   "Label, printing or shrink-sleeve artwork",
@@ -96,7 +95,6 @@ export default function PetInvertedHoneyBottle360Detail() {
           <article className="a71-product-copy">
             <section>
               <h2 id="g105-specifications-heading">Product Specifications</h2>
-              <p>We use a private mould for G-105. We’ll check authorisation and availability before arranging samples or production.</p>
               <p>The wide yellow stand-up cap supports the bottle upside down, keeping thick honey close to the opening.</p>
               <p>This bottle holds 360 mL of water at the nominal fill level and about 367 mL to the brim. For honey, start with about 500 g. Check the net weight and headspace at your filling temperature before printing labels.</p>
             </section>
@@ -108,7 +106,7 @@ export default function PetInvertedHoneyBottle360Detail() {
             </section>
             <section>
               <h3>Matched Yellow Stand-Up Closure</h3>
-              <p>The yellow PP cap measures about 76 mm wide by 34 mm high. We’ll check the cap threads and seal against the 28 mm neck on an authorised sample. Ask us about standard and tamper-evident options.</p>
+              <p>The yellow PP cap measures about 76 mm wide by 34 mm high. We’ll check the cap threads and seal against the 28 mm neck on a sample. Ask us about standard and tamper-evident options.</p>
               <p>We’ll confirm the sealing method with you. Test the filled bottle upside down for leaks and stability, then check how easily the cap opens and reseals.</p>
             </section>
             <section>
@@ -118,19 +116,19 @@ export default function PetInvertedHoneyBottle360Detail() {
             </section>
             <section>
               <h3>Labels and Custom Decoration</h3>
-              <p>Subject to authorisation, we can discuss custom colours, pressure-sensitive labels, screen printing, heat transfers and shrink sleeves for your order.</p>
+              <p>We can discuss custom colours, pressure-sensitive labels, screen printing, heat transfers and shrink sleeves for your order.</p>
               <p>Approve final artwork dimensions, label orientation and adhesion on a current sample, including the cap-down display position, before bulk printing.</p>
             </section>
             <section>
               <h3>Carton Packing and Export Planning</h3>
               <p>We pack bottles and caps separately, with 216 bottles per carton and 550 caps per carton. We’ll confirm container quantities once we agree on the packing plan.</p>
-              <p>To check availability or find a similar bottle, please send us the following details.</p><ul>{quotationDetails.map((detail)=><li key={detail}>{detail}</li>)}</ul>
+              <p>Please include these details when requesting a quote.</p><ul>{quotationDetails.map((detail)=><li key={detail}>{detail}</li>)}</ul>
             </section>
             <section>
               <h3>Test Your Sample Before Production</h3>
               <p>Before production, check the fill weight, dispensing, seal and label adhesion with your own honey. Let us know if you need to adjust the cap or label.</p>
             </section>
-            <div className="a71-detail-cta" id="ordering"><p>If you don’t have authorisation for G-105, tell us your target fill weight and preferred cap. We’ll suggest a similar bottle you can order.</p><div><a href="#product-inquiry">Check Availability</a><a href="#product-inquiry">Ask for a Comparable Bottle</a><a href="#product-inquiry">Discuss Closure Testing</a><a href="#product-inquiry">Discuss Labels and Packing</a></div></div>
+            <div className="a71-detail-cta" id="ordering"><p>Tell us your target fill weight, order quantity and delivery destination. We’ll confirm pricing and sample lead times for your order.</p><div><a href="#product-inquiry">Request a Quote</a><a href="#product-inquiry">Request Samples</a><a href="#product-inquiry">Discuss Closure Testing</a><a href="#product-inquiry">Discuss Labels and Packing</a></div></div>
           </article>
           <aside className="a71-additional-information" aria-labelledby="g105-additional-heading"><h2 id="g105-additional-heading">Additional Information</h2><div className="a71-spec-table-wrap"><table><tbody>{additionalInformation.map(([label,value])=><tr key={label}><th scope="row">{label}</th><td>{value}</td></tr>)}</tbody></table></div></aside>
         </div>

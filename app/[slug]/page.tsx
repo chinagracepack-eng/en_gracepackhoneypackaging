@@ -18,7 +18,7 @@ import MiniHoneyJarCategory from '../components/MiniHoneyJarCategory';
 import PlasticHoneyJarCategory from '../components/PlasticHoneyJarCategory';
 import InvertedHoneyBottleCategory from '../components/InvertedHoneyBottleCategory';
 import HoneyClosureCategory from '../components/HoneyClosureCategory';
-const seoTitles:Record<string,string>={factory:'PET Honey Bottle Factory & Custom Bottle Design',quality:'Honey Packaging Quality Checks & SGS Test Reports',contact:'Contact Gracepack | Honey Packaging Quotes',faq:'Honey Packaging FAQs | Bottles, Jars & Caps','privacy-policy':'Privacy Policy','cookie-policy':'Cookie Policy'};
+const seoTitles:Record<string,string>={factory:'PET Honey Bottle Factory & Custom Bottle Design',quality:'Honey Packaging Quality Checks & SGS Test Reports',contact:'Contact Gracepack | Honey Bottle & Jar Quotes',faq:'Honey Packaging FAQs | Bottles, Jars & Caps','privacy-policy':'Privacy Policy','cookie-policy':'Cookie Policy'};
 const categoryFaqs:Record<string,[string,string][]>= {
  plastic:[['Which plastic bottle shape is best for honey?','Bear and ribbed bottles suit upright squeeze dispensing, flat and oval bodies offer larger label panels, and inverted bottles keep honey at the outlet. Choose by target fill, serving method and line handling.'],['Are the listed honey weights exact?','They are reference fills. We set the production weight with your honey because density, temperature and required headspace affect the result.'],['Can Gracepack develop a custom plastic bottle?','Yes. Send the target capacity, shape, neck finish, closure and artwork area. We will prepare the tooling and sampling plan for a feasible custom format.']],
  glass:[['Which glass jar size should I choose?','Start with the net honey weight, then compare the jar opening, label face, assembled height and case weight. Our range includes mini portion jars through 1 kg-class formats.'],['Are lids included with the glass jars?','We quote the selected jar with its matching metal lid and any specified sealing component. Lid finish and packing arrangement are stated in the quotation.'],['How are glass jars packed for export?','We size dividers and inner protection around the selected jar and lid. Pallet requirements depend on the model, order quantity and shipping route.']],
@@ -47,6 +47,11 @@ const aboutTitle = 'About Gracepack | Honey Bottle Manufacturer in China';
 export function generateMetadata({params}:{params:{slug:string}}){const c=categories.find(c=>c.slug===params.slug),i=information[params.slug];if(c)return meta(c.id==='plastic'?'Wholesale Plastic Honey Bottles':`${c.title} Wholesale`,c.id==='plastic'?'Wholesale plastic honey bottles in PET, LDPE, PE and PP, with matched closures, samples, custom colors and export packing from Gracepack.':c.description,`/${c.slug}/`,c.image);if(params.slug==='about'){
   const data=meta(aboutTitle,i.description,'/about/',i.image);
   return {...data,title:{absolute:aboutTitle}};
+}
+if(params.slug==='contact'){
+  const title=seoTitles.contact;
+  const description='Request a wholesale quote for plastic honey bottles, glass jars and matching caps or lids. Ask us about samples, minimum order quantities and lead times.';
+  return {...meta(title,description,'/contact/',i.image),title:{absolute:title}};
 }
 return i?meta(seoTitles[params.slug]||i.title,i.description,`/${params.slug}/`,i.image):{};}
 export default function Page({params}:{params:{slug:string}}){

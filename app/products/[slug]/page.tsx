@@ -392,23 +392,23 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
       : p.slug === "175ml-clear-pet-honey-squeeze-bottle-yellow-37-400-flip-top-cap"
       ? "We pair our compact 175 mL clear PET honey squeeze bottle with a yellow 37-400 flip-top cap. Ask about white caps."
       : p.slug === "225ml-clear-pet-inverted-honey-squeeze-bottle-gold-silicone-valve-cap"
-      ? "Wholesale YGS-SPP1229 225 mL clear PET inverted honey squeeze bottle with deep-gold silicone-valve stand-up cap and 230 mL brimful capacity."
+      ? "Our 225 mL inverted PET honey bottle stands on a deep-gold cap with a silicone valve. Ask us for a sample to test the flow."
       : p.slug === "283ml-clear-pet-honey-squeeze-bottle-white-37-400-flip-top-cap"
-      ? "Wholesale YGS-SPP0833 283 mL clear PET honey squeeze bottle with white 37-400 hinged flip-top cap, 297 mL brimful capacity and liner options."
+      ? "We supply this 283 mL clear PET honey squeeze bottle with a white 37-400 flip-top cap. Ask us about liners and samples."
       : p.slug === "356ml-clear-pet-inverted-honey-squeeze-bottle-white-37-400-flip-top-cap"
-      ? "Wholesale YGS-SPP0832 356 mL clear PET inverted honey squeeze bottle with white 37-400 stand-up flip-top cap, 369 mL brimful capacity and liner options."
+      ? "Our 356 mL inverted PET honey bottle stands on a wide white 37-400 flip-top cap. Try a sample with your honey."
       : p.slug === "353ml-clear-pet-honey-jar-brown-two-piece-protective-cap"
-      ? "Wholesale YGS-SPP0010 353 mL clear PET honey jar with brown two-piece protective cap, semi-transparent outer cover, 394 mL brimful capacity and liner options."
+      ? "We pair our 353 mL clear PET honey jar with a brown two-piece cap. Ask us about liners and samples."
       : p.slug === "257ml-clear-pet-honey-squeeze-bottle-black-38-400-flip-top-cap"
-      ? "Wholesale GF-030 257 mL clear PET honey squeeze bottle with black 38-400 flip-top cap, 270 mL brimful capacity, liner option and custom decoration."
+      ? "Our 257 mL clear PET honey squeeze bottle comes with a black 38-400 flip-top cap. Ask us about foil liners."
       : p.slug === "264ml-clear-pet-honey-squeeze-bottle-yellow-silicone-valve-flip-top-cap"
-      ? "Wholesale GF-025 264 mL clear PET honey squeeze bottle with yellow 31-400 silicone-valve flip-top cap, 269 mL brimful capacity and custom decoration."
+      ? "We pair our 264 mL clear PET honey squeeze bottle with a yellow 31-400 flip-top cap and a silicone valve. Test the flow with your honey."
       : p.slug === "354ml-clear-pet-inverted-honey-squeeze-bottle-yellow-stand-up-flip-top-cap"
-      ? "Wholesale G-32 354 mL clear PET inverted honey squeeze bottle with a wide yellow stand-up flip-top cap, 364 mL brimful capacity and custom decoration."
+      ? "Our 354 mL inverted PET honey bottle stands on a wide yellow flip-top cap. Send us your artwork for a label fit check."
       : p.slug === "170ml-brown-pet-honey-jar-black-57mm-tamper-evident-cap"
-      ? "Wholesale FD-99Z 170 mL brown PET honey jar with black GZ-89 tamper-evident cap, 57 mm neck, 215 mL brimful capacity, liner options and custom packaging."
+      ? "We supply this 170 mL brown PET honey jar with a black 57 mm tamper-evident screw cap. Ask us about liner options."
       : p.slug === "170ml-clear-pet-honey-jar-black-57mm-tamper-evident-cap"
-      ? "Wholesale FD-99 170 mL clear PET honey jar with black GZ-89 tamper-evident cap, 57 mm neck, 215 mL brimful capacity and liner options for bulk orders."
+      ? "Our 170 mL clear PET honey jar lets customers see the colour of your honey. Ask us about the black 57 mm tamper-evident cap."
       : p.slug === "750ml-clear-pet-honey-jar-white-82mm-tamper-evident-cap"
       ? "Wholesale FD-98 750 mL clear PET honey jar with white PE GZ-85 tamper-evident cap, 82 mm neck, 835 mL brimful capacity and foamed-foil liner for bulk orders."
       : p.slug === "325ml-clear-pet-honey-jar-white-63-410-tamper-evident-cap"
@@ -1001,9 +1001,9 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
     : isPetHoneySqueezeBottle225Valve
       ? "YGS-SPP2827 slim bottle with a 38-400 neck and transparent dual-colour silicone valve cap"
     : isPetHoneyJar170BrownBlackTamperEvidentCap
-      ? "FD-99Z compact brown PET honey jar with a 57 mm neck reference, black GZ-89 tamper-evident cap and selectable liner routes"
+      ? "FD-99Z compact brown PET honey jar with a 57 mm neck reference, black GZ-89 tamper-evident cap and liner options"
     : isPetHoneyJar170BlackTamperEvidentCap
-      ? "FD-99 compact clear PET honey jar with a 57 mm neck reference, black GZ-89 tamper-evident cap and selectable liner routes"
+      ? "FD-99 compact clear PET honey jar with a 57 mm neck reference, black GZ-89 tamper-evident cap and liner options"
     : isPetHoneyJar750WhiteTamperEvidentCap
       ? "FD-98 large clear PET honey jar with an 82 mm neck reference, white GZ-85 tamper-evident cap and foamed-foil liner route"
     : isPetHoneyJar325WhiteTamperEvidentCap
@@ -2479,7 +2479,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
               ) : (
                 <div className="a71-hero-inquiry">
                   <Link className="button" href={`/contact/?product=${encodeURIComponent(p.title)}`}>{isLdpeHoneySqueezeBottle720 || isPetInvertedHoneyBottle360 ? "Check Availability" : "Request a Quote"}</Link>
-                  <p>{isPetHoneyBearBottle240BlackFlipTop ? "Ask us for a bear bottle sample to check your label and cap fit. Include your order quantity and destination for pricing." : isPeHoneyJug3kg ? "Need a sample for a pouring or filling trial? Tell us how many jugs you need and where to send them. We’ll confirm pricing and sample availability." : isLdpeHoneySqueezeBottle720 || isPetInvertedHoneyBottle360 ? "This private-mould model is not a standard open-sale item. Tell us your application and we can confirm access or suggest a comparable open-sale bottle." : isRoundedSquareGlassHoneyJar100 || isSquareGlassHoneyJar100 || isSquareGlassHoneyJar80 || isHexagonalGlassHoneyJar180 || isHexagonalGlassHoneyJar100 ? "Ask us for a jar and lid sample to test with your honey. Include your target fill weight and order quantity so we can quote the right size." : isHexagonalGlassHoneyJar85 ? "Tell us how many 85 mL jars you need and where to ship them. We’ll quote the jars, lids and protective packing." : isGlassBeehiveJarRange ? "Tell us your target honey weight and quantity. We’ll help you compare jar sizes and quote matching lids." : <>Include your target fill, quantity, cap colour, decoration and destination so we can confirm the complete {p.model} pack.</>}</p>
+                  <p>{isPetHoneyBearBottle240BlackFlipTop ? "Ask us for a bear bottle sample to check your label and cap fit. Include your order quantity and destination for pricing." : isPeHoneyJug3kg ? "Need a sample for a pouring or filling trial? Tell us how many jugs you need and where to send them. We’ll confirm pricing and sample availability." : isLdpeHoneySqueezeBottle720 || isPetInvertedHoneyBottle360 ? "This private-mould model is not a standard open-sale item. Tell us your application and we can confirm access or suggest a comparable open-sale bottle." : isRoundedSquareGlassHoneyJar100 || isSquareGlassHoneyJar100 || isSquareGlassHoneyJar80 || isHexagonalGlassHoneyJar180 || isHexagonalGlassHoneyJar100 ? "Ask us for a jar and lid sample to test with your honey. Include your target fill weight and order quantity so we can quote the right size." : isHexagonalGlassHoneyJar85 ? "Tell us how many 85 mL jars you need and where to ship them. We’ll quote the jars, lids and protective packing." : isGlassBeehiveJarRange ? "Tell us your target honey weight and quantity. We’ll help you compare jar sizes and quote matching lids." : ["YGS-SPP1229", "YGS-SPP0833", "YGS-SPP0832", "YGS-SPP0010", "GF-030", "GF-025", "G-32"].includes(p.model) ? <>Ask us for a sample of {p.model} to try with your honey. For pricing, tell us your order quantity and delivery destination.</> : <>Include your target fill, quantity, cap colour, decoration and destination so we can confirm the complete {p.model} pack.</>}</p>
                 </div>
               )
             ) : (

@@ -2,12 +2,12 @@ import CategoryInsights from '../components/CategoryInsights';
 import {ProductFilter} from '../components/ProductFilter';
 import HoneyFAQPage from '../components/HoneyFAQPage';
 import CompanyPage from '../components/CompanyPages';
-import {FactoryEvidence,OrderJourney,CustomRoutes,PackingSupport} from '../components/TrustSections';
+import {FactoryEvidence,OrderJourney,PackingSupport} from '../components/TrustSections';
 import Link from 'next/link';
 import {notFound} from 'next/navigation';
-import {categories,products,guides,infoPages} from '../data';
+import {categories,products,guides,infoPages,siteUrl} from '../data';
 import {information,InformationBody} from '../information';
-import {metadata as meta} from '../seo';
+import {metadata as meta,JsonLd} from '../seo';
 import {Intro,Breadcrumbs,ProductGrid,FAQ,CTA} from '../components/Common';
 import PlasticHoneyBottleCategory from '../components/PlasticHoneyBottleCategory';
 import GlassHoneyJarCategory from '../components/GlassHoneyJarCategory';
@@ -18,7 +18,7 @@ import MiniHoneyJarCategory from '../components/MiniHoneyJarCategory';
 import PlasticHoneyJarCategory from '../components/PlasticHoneyJarCategory';
 import InvertedHoneyBottleCategory from '../components/InvertedHoneyBottleCategory';
 import HoneyClosureCategory from '../components/HoneyClosureCategory';
-const seoTitles:Record<string,string>={about:'About Gracepack | Honey Packaging Supplier',factory:'Honey Packaging Factory & Product Development',quality:'Honey Packaging Quality & Test Reports','custom-honey-packaging':'Custom Honey Packaging | Bottles, Jars & Labels',contact:'Contact Gracepack | Honey Packaging Quotes',faq:'Honey Packaging FAQ | Samples & Wholesale Orders','privacy-policy':'Privacy Policy','cookie-policy':'Cookie Policy'};
+const seoTitles:Record<string,string>={about:'About Gracepack | Honey Packaging Supplier',factory:'Honey Packaging Factory & Product Development',quality:'Honey Packaging Quality & Test Reports',contact:'Contact Gracepack | Honey Packaging Quotes',faq:'Honey Packaging FAQ | Samples & Wholesale Orders','privacy-policy':'Privacy Policy','cookie-policy':'Cookie Policy'};
 const categoryFaqs:Record<string,[string,string][]>= {
  plastic:[['Which plastic bottle shape is best for honey?','Bear and ribbed bottles suit upright squeeze dispensing, flat and oval bodies offer larger label panels, and inverted bottles keep honey at the outlet. Choose by target fill, serving method and line handling.'],['Are the listed honey weights exact?','They are reference fills. We set the production weight with your honey because density, temperature and required headspace affect the result.'],['Can Gracepack develop a custom plastic bottle?','Yes. Send the target capacity, shape, neck finish, closure and artwork area. We will prepare the tooling and sampling plan for a feasible custom format.']],
  glass:[['Which glass jar size should I choose?','Start with the net honey weight, then compare the jar opening, label face, assembled height and case weight. Our range includes mini portion jars through 1 kg-class formats.'],['Are lids included with the glass jars?','We quote the selected jar with its matching metal lid and any specified sealing component. Lid finish and packing arrangement are stated in the quotation.'],['How are glass jars packed for export?','We size dividers and inner protection around the selected jar and lid. Pallet requirements depend on the model, order quantity and shipping route.']],
@@ -55,4 +55,16 @@ export default function Page({params}:{params:{slug:string}}){
   return <><div className="wrap"><Breadcrumbs items={[{name:'Products',url:'/products/'},{name:c.title,url:`/${c.slug}/`}]}/></div><Intro title={c.heading} description={c.description} image={c.image} imageAlt={c.imageAlt}/><section className="section"><div className="wrap"><div className="section-heading"><h2>Explore {c.title.toLowerCase()}</h2><Link className="text-link" href="/products/">All honey packaging ↗</Link></div><ProductFilter slug={c.slug}/><p className="note" style={{marginTop:25}}>{note}</p></div></section>{c.id==='plastic'?<PlasticHoneyBottleCategory/>:c.id==='glass'?<GlassHoneyJarCategory/>:c.id==='bear'?<BearHoneyBottleCategory/>:c.id==='squeeze'?<SqueezeHoneyBottleCategory/>:c.id==='hexagon'?<HexagonHoneyJarCategory/>:c.id==='mini'?<MiniHoneyJarCategory/>:c.id==='plastic-jars'?<PlasticHoneyJarCategory/>:c.id==='inverted'?<InvertedHoneyBottleCategory/>:c.id==='closures'?<HoneyClosureCategory/>:<><CategoryInsights id={c.id}/><section className="section soft"><div className="wrap"><h2>{isClosures?'Closure Compatibility & Selection':'Container, Closure & Packing Selection'}</h2><div className="number-points">{c.points.map((x,i)=><div key={x}><strong>0{i+1}</strong><p>{x}</p></div>)}</div></div></section><section className="section"><div className="wrap split"><div><h2>Plan your wholesale order</h2><p>{categoryOrderText[c.id]}</p><Link className="text-link" href="/contact/">Request pricing and samples ↗</Link></div><FAQ items={faq}/></div></section><section className="section soft"><div className="wrap"><h2>Related Honey Packaging Guides</h2><div className="guide-grid">{guides.filter(g=>g.related.includes(c.id)).concat(guides.filter(g=>!g.related.includes(c.id))).slice(0,3).map(g=><Link className="guide-card" key={g.slug} href={`/resources/blog/${g.slug}/`}><h3>{g.title}</h3><p>{g.description}</p><span className="text-link">Read the guide ↗</span></Link>)}</div></div></section></>}<CTA/></>;
  }
 if(params.slug==='faq')return <HoneyFAQPage/>;
-const page=information[params.slug];if(!page)notFound();if(['about','quality','factory','custom-honey-packaging'].includes(params.slug))return <CompanyPage slug={params.slug}/>;return <><div className="wrap"><Breadcrumbs items={[{name:page.title,url:`/${params.slug}/`}]}/></div><Intro title={page.title} description={page.description} image={page.image}/><section className="section"><div className="wrap"><InformationBody slug={params.slug}/></div></section>{params.slug==='factory'&&<><FactoryEvidence/><OrderJourney/><PackingSupport/></>}{params.slug==='custom-honey-packaging'&&<><CustomRoutes/><OrderJourney/><PackingSupport/></>}{!['contact','privacy-policy','cookie-policy'].includes(params.slug)&&<CTA/>}</>;}
+const page=information[params.slug];if(!page)notFound();
+if(params.slug==='custom-honey-packaging'){
+ const url=siteUrl+'/custom-honey-packaging/';
+ return <>
+  <JsonLd data={{
+   '@context':'https://schema.org','@type':'Service','@id':url+'#service',
+   name:page.title,description:page.description,url,image:siteUrl+page.image,
+   serviceType:'Custom honey packaging',provider:{'@id':siteUrl+'/#organization'}
+  }}/>
+  <CompanyPage slug={params.slug}/>
+ </>;
+}
+if(['about','quality','factory'].includes(params.slug))return <CompanyPage slug={params.slug}/>;return <><div className="wrap"><Breadcrumbs items={[{name:page.title,url:`/${params.slug}/`}]}/></div><Intro title={page.title} description={page.description} image={page.image}/><section className="section"><div className="wrap"><InformationBody slug={params.slug}/></div></section>{params.slug==='factory'&&<><FactoryEvidence/><OrderJourney/><PackingSupport/></>}{!['contact','privacy-policy','cookie-policy'].includes(params.slug)&&<CTA/>}</>;}

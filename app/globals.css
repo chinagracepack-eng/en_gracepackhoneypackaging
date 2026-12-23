@@ -500,6 +500,7 @@
 }
 .image-band .split>img.container-options{height:auto;max-height:none;aspect-ratio:588/500;object-fit:cover;object-position:center 30%}
 .image-band.band-reverse .split>img.container-options{aspect-ratio:588/540;object-position:center 20%}
+.image-band .split>img.container-options[src*="custom-honey-jar-labels-lid-colors"]{object-position:center 65%}
 .custom-routes img.packaging-photo{object-fit:cover}
 @media(min-width:701px){
  .visual-card-grid.custom-routes img{height:auto;aspect-ratio:394/255}

@@ -374,23 +374,23 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
       : p.slug === "270ml-clear-pet-honey-squeeze-bottle-yellow-37-400-flip-top-cap"
       ? "We supply 270 mL ribbed PET honey squeeze bottles with yellow 37-400 flip-top caps. Ask for a sample to test the flow with your honey."
       : p.slug === "235ml-clear-pet-honey-bear-bottle-yellow-37-400-flip-top-cap"
-      ? "Wholesale YGS-SPP2286 235 mL clear PET honey bear bottle with yellow 37-400 flip-top cap and 250 mL brimful capacity."
+      ? "We supply this 235 mL clear PET honey bear bottle with a wide yellow 37-400 flip-top cap. Ask us about labels and samples."
       : p.slug === "183ml-clear-pet-honey-jar-white-37-400-flip-top-cap"
-      ? "Wholesale YGS-SPP1988 183 mL clear PET honey jar with white 37-400 flip-top cap, liner options and 196 mL brimful capacity."
+      ? "Our 183 mL clear PET honey jar has a wide white 37-400 flip-top cap. Try a sample with your honey."
       : p.slug === "360ml-brown-pet-honey-jar-black-63mm-tamper-evident-cap"
-      ? "Wholesale YGS-SPP1968-Z 360 mL brown PET honey jar with black 63 mm tamper-evident cap, liner options and 400 mL brimful capacity."
+      ? "We pair this 360 mL brown PET honey jar with a black 63 mm tamper-evident screw cap. Ask us about liners."
       : p.slug === "195ml-black-pet-honey-jar-black-57mm-tamper-evident-cap"
-      ? "Wholesale YGS-SPP1967 195 mL black PET honey jar with black 57 mm tamper-evident cap, liner options and 225 mL brimful capacity."
+      ? "This 195 mL PET honey jar is shown in black with a 57 mm tamper-evident screw cap. Ask us to confirm colour availability."
       : p.slug === "500ml-clear-pet-honey-bottle-clear-tamper-evident-spout-cap"
-      ? "Wholesale YGS-SPP1794 500 mL clear PET honey bottle with tamper-evident spout cap, protective cover, sealing ring and 514 mL brimful capacity."
+      ? "Our 500 mL clear PET honey bottle has a tamper-evident spout cap with a protective cover and a built-in sealing ring. Test the flow with your honey."
       : p.slug === "320ml-clear-pet-honey-squeeze-bottle-yellow-37-400-flip-top-cap"
-      ? "Wholesale YGS-SPP1658 320 mL clear PET ribbed honey squeeze bottle with yellow flip-top cap, 334.6 mL brimful capacity and liner options."
+      ? "Our 320 mL clear PET honey squeeze bottle has a broad front panel and ribbed sides. Ask us to check the fit of the 37-400 cap."
       : p.slug === "356ml-clear-pet-honey-squeeze-bottle-yellow-37-400-flip-top-cap"
-      ? "Wholesale YGS-SPP1640 356 mL clear PET ribbed honey squeeze bottle with yellow 37-400 flip-top cap, 371 mL brimful capacity and liner options."
+      ? "We supply this 356 mL clear PET honey squeeze bottle with a yellow 37-400 flip-top cap. Ask us for a sample."
       : p.slug === "369ml-clear-pet-honey-squeeze-bottle-yellow-37-400-flip-top-cap"
-      ? "Wholesale YGS-SPP1612 369 mL clear PET ribbed honey squeeze bottle with yellow 37-400 flip-top cap, 381 mL brimful capacity and liner options."
+      ? "Our 369 mL clear PET honey squeeze bottle has a yellow 37-400 flip-top cap and a broad, ribbed body. Check your label size with us."
       : p.slug === "175ml-clear-pet-honey-squeeze-bottle-yellow-37-400-flip-top-cap"
-      ? "Wholesale YGS-SPP1477 175 mL clear PET ribbed honey squeeze bottle with yellow 37-400 flip-top cap, 190 mL brimful capacity and liner options."
+      ? "We pair our compact 175 mL clear PET honey squeeze bottle with a yellow 37-400 flip-top cap. Ask about white caps."
       : p.slug === "225ml-clear-pet-inverted-honey-squeeze-bottle-gold-silicone-valve-cap"
       ? "Wholesale YGS-SPP1229 225 mL clear PET inverted honey squeeze bottle with deep-gold silicone-valve stand-up cap and 230 mL brimful capacity."
       : p.slug === "283ml-clear-pet-honey-squeeze-bottle-white-37-400-flip-top-cap"
@@ -1372,7 +1372,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
     : isPetHoneyJar195BlackTamperEvidentCap
     ? [
         "Model YGS-SPP1967",
-        "Black PET presentation",
+        "Jar shown in black",
         "195 mL water capacity",
         "225 mL brimful capacity",
         "Black tamper-evident cap",

@@ -70,60 +70,64 @@
   },
   {
     "slug": "bear-bottle-size-selection",
-    "title": "Building a 250 mL and 320 mL Honey Bear Bottle Range",
+    "title": "Choosing 250 mL and 320 mL Honey Bear Bottles",
     "kind": "Capacity & format selection",
-    "displayKind": "Honey bear bottle range project",
+    "displayKind": "Honey packaging case study",
     "image": "/assets/honey-cases/empty-250ml-320ml-pet-honey-bear-bottles.webp",
     "imageCaption": "Empty 250 mL and 320 mL clear PET honey bear bottles with red and yellow dispensing caps.",
-    "summary": "A customer wanted two honey pack sizes with a consistent bear-bottle appearance. Our factory team configured the range using Gracepack’s 250 mL and 320 mL PET bottles, with defined fill, closure and label requirements for each size.",
+    "summary": "Our customer wanted two sizes with the same recognizable bear shape. We recommended our 250 mL and 320 mL PET honey bear bottles.",
     "status": "Two-size bottle range completed",
-    "displayStatus": "Two coordinated bottle specifications confirmed",
+    "displayStatus": "Both bottles have a 38-400 neck finish, but the label panels differ in size.",
     "facts": [
       [
         "250 mL bear bottle",
-        "250 mL · approximately 350 g honey fill"
+        "About 350 g of honey"
       ],
       [
         "320 mL bear bottle",
-        "320 mL · approximately 450 g honey fill"
+        "About 450 g of honey"
       ],
       [
-        "Closure direction",
-        "38-400 neck finish; approve each assembly"
+        "Neck finish",
+        "38-400 on both bottles"
       ]
     ],
     "sections": [
       [
-        "Defining the Two-Size Product Range",
-        "The customer wanted two related honey pack sizes with the same recognizable bear-bottle appearance. Our team selected Gracepack’s 250 mL and 320 mL PET formats and compared their capacities, proportions and shelf presentation as one coordinated range."
+        "How We Compared the Two Sizes",
+        "We compared the two bottles side by side. Along with the difference in capacity, we looked at the proportions of each bear and how much space its front panel offered for the customer’s branding."
       ],
       [
-        "Confirming Capacity and Honey Fill",
-        "We provided the water-capacity specifications and reference honey fills: approximately 350 g for the 250 mL bottle and 450 g for the 320 mL bottle. The customer would confirm the final net weight and headspace through filling trials with their own honey."
+        "How Much Honey Would Each Bottle Hold?",
+        "We estimated about 350 g of honey for the 250 mL bottle and 450 g for the 320 mL bottle. We recommended a filling trial with the customer’s own honey to confirm the net weight and the space left under the cap in each size."
       ],
       [
-        "Defining the Label Area for Each Bottle",
-        "Both bottles keep the molded bear visible around the front panel, but their usable label areas are different. We therefore specified a separate actual-size artwork proof for each bottle instead of scaling one label file across two curved bodies."
+        "Why Each Bottle Needed Its Own Label",
+        "The two bears have different amounts of space for a label on the front. Simply enlarging the smaller label could push the artwork onto the curved sides. We specified a separate full-size proof for each bottle so the customer could check the fit and keep the bear’s features visible."
       ],
       [
-        "Coordinating the Closures",
-        "Both bottles use a 38-400 neck finish, allowing the range to share a consistent closure appearance. Before production, each bottle, cap, liner and seal would still be tested and approved as a complete assembly."
+        "Could Both Bottles Use the Same Cap?",
+        "Both bottles have a 38-400 neck finish, so we could consider the same cap for both sizes. To confirm the fit before production, we recommended testing each bottle with the proposed cap and any liner or seal."
       ],
       [
-        "Finalizing the Two Packaging Formats",
-        "Our team prepared two defined bottle specifications with reference fill weights and a consistent closure direction. Each size retained its own label-panel requirements, allowing the finished packs to look related without using unsuitable artwork dimensions."
-      ],
-      [
-        "The Completed Bottle Range",
-        "The completed project provided the customer with coordinated 250 mL and 320 mL PET honey bear bottles, reference fill weights, a shared closure direction and a separate label specification for each size."
+        "What We Prepared for Our Customer",
+        "We put together a specification for each bottle with its estimated honey weight, neck finish and label dimensions. That gave our customer a way to use the same branding on both sizes while checking each label and cap separately."
       ]
     ],
     "links": [
       [
-        "Explore honey bear bottles",
+        "Compare our honey bear bottles",
         "/honey-bear-bottles/"
+      ],
+      [
+        "Explore our dispensing caps",
+        "/honey-jar-lids-and-caps/"
       ]
-    ]
+    ],
+    "navLabel": "HOW WE HELPED",
+    "relatedTitle": "Honey Bear Bottles and Caps",
+    "ctaTitle": "Which Honey Bear Bottle Fits Your Brand?",
+    "ctaText": "Tell us how much honey you want to pack in each bottle, how many bottles you need and where to ship them. If you have a label design, upload it here. We’ll help you compare sizes, choose caps and arrange samples for your filling trials."
   },
   {
     "slug": "mini-glass-honey-jar-packing-review",

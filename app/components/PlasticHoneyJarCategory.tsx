@@ -35,13 +35,6 @@ const support=[
  ['Custom Packaging Support',['Custom jar and lid colors','Label sizing and placement','Checks against your reference sample','Carton sizes and packing quantities','New molds for custom PET jars']]
 ] as const;
 
-const choices=[
- ['Start with the honey fill and use','Tell us the target net weight, filling temperature, spoon or serving method and required headspace. These details narrow the practical jar capacities.'],
- ['Choose the opening and body','Compare the filling nozzle and spoon access with the mouth opening, then review round, square, ribbed or handled bodies for label and packing needs.'],
- ['Match the complete cap assembly','We pair the full neck finish with its PP, PE or aluminum cap and identify the liner or seal required for the sample and quotation.'],
- ['Approve the finished jar pack','The filled sample, cap fit, label proof, carton quantity and protective packing become the reference for the confirmed order.']
-];
-
 const questions=[
  ['When should we choose a PET jar instead of a squeeze bottle?','Use a wide-mouth PET jar when spoon access, inclusions or a conventional jar format matters. Choose a squeeze bottle when controlled dispensing is the main requirement.'],
  ['Can a PP, PE or aluminum cap fit any PET jar?','No. Match the complete neck finish, thread and sealing surface. Cap diameter alone does not confirm compatibility, so approve the jar and cap together.'],
@@ -61,7 +54,6 @@ export default function PlasticHoneyJarCategory(){return <div className="plastic
  <section className="plastic-category-section plastic-supply"><div className="wrap"><div className="plastic-centered-heading"><h2>Plastic Honey Jar Sizes, Shapes & Lids</h2><p>We supply PET honey jars with matching lids for wholesale orders. Whether you pack 500 g or 1 kg of honey, we can help you choose a jar that fits your filling line. The weights below are estimates. We recommend filling a sample with your own honey to check the final weight.</p></div><div className="plastic-supply-grid">{supply.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
  <section className="plastic-category-section plastic-documents"><div className="wrap plastic-document-layout"><div><p className="section-label">DOCUMENTS WE PROVIDE</p><h2>Quality Documents for Plastic Honey Jar Orders</h2><p>You can download our ISO 22000 certificate and SGS test reports here. Each report covers only the sample tested. Tell us which jar and lid you need, the colour of each and your destination market. We’ll confirm which documents we can provide for your order.</p></div><div className="plastic-document-list">{documents.map(([title,text,href])=><a href={href} target="_blank" rel="noopener" key={href}><span className="plastic-doc-icon" aria-hidden="true">↗</span><div><h3>{title}</h3><p>{text}</p><b>Open document</b></div></a>)}</div></div></section>
  <section className="plastic-category-section plastic-support"><div className="wrap"><div className="plastic-centered-heading"><h2>How Our Factory Supports Your Order</h2></div><div className="plastic-support-grid">{support.map(([title,items])=><article key={title}><span className="plastic-cube" aria-hidden="true">◇</span><h3>{title}</h3><ul>{items.map(item=><li key={item}>{item}</li>)}</ul></article>)}</div></div></section>
- <section className="plastic-category-section plastic-choosing"><div className="wrap"><div className="plastic-centered-heading"><h2>Choosing Plastic Honey Jars with Gracepack</h2><p>We begin with the intended honey weight, filling method and opening requirement, then match the jar body, complete cap assembly, label area and shipping pack.</p></div><div className="plastic-choice-grid">{choices.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
  <section className="plastic-category-section plastic-questions"><div className="wrap"><div className="plastic-centered-heading"><h2>Questions Customers Ask Us About Plastic Honey Jars</h2></div><div className="plastic-question-grid">{questions.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
  <RelatedProductCategories items={related}/>
  </div>}

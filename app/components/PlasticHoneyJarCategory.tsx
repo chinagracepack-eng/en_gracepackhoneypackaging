@@ -11,12 +11,12 @@ const moreLinks=[
 ];
 
 const supply=[
- ['Wide-mouth PET honey jars','Clear PET jars with openings suited to filling and spoon access, including the 370 ml model with a 63-400 finish and approximate 500 g reference fill.'],
- ['Small wide-mouth jars','Compact 180–200 ml-class formats for smaller honey packs. PP or PE cap options and neck finishes vary by model.'],
- ['Square PET honey jars','Defined front and side panels provide useful label space. The current range includes 360 and 440 ml models with reference fills around 500 and 610 g.'],
- ['Round and ribbed PET jars','Different body proportions, shoulder profiles and ribbed panels cover 360 ml through 850 ml-class formats for spoonable honey.'],
- ['PET jars with carry handles','Larger wide-mouth jars from 500 to 2,200 ml with model-specific handles and cap assemblies for heavier honey packs.'],
- ['PP, PE and aluminum caps','Closure material and appearance depend on the selected jar. We quote the jar with its matched cap and identify any liner or seal in the specification.']
+ ['Wide-mouth PET honey jars','The wide opening makes it easy to fill the jar and scoop out thick honey. Our 370 mL jar has a 63-400 neck finish and holds about 500 g of honey.'],
+ ['Small wide-mouth jars','We offer compact PET jars from 180 mL to 200 mL. Tell us which size you need and we’ll confirm whether a PP or PE cap fits the jar.'],
+ ['Square PET honey jars','Our square jars have flat front and side panels for labels. The 360 mL jar holds about 500 g of honey, and the 440 mL jar holds about 610 g.'],
+ ['Round and ribbed PET jars','Choose from round and ribbed jars ranging from 360 mL to 850 mL. We can help you check how much space the shoulder and ribs leave for your label.'],
+ ['PET jars with carry handles','We offer wide-mouth jars with carry handles in sizes from 500 mL to 2,200 mL. The handle makes heavier jars easier to lift and carry.'],
+ ['PP, PE and aluminum lids','We match the lid to the neck finish of your jar. Your quote specifies the lid material and lists any liner or seal included with your order.']
 ];
 
 const documents=[
@@ -58,7 +58,7 @@ const related=[
 
 export default function PlasticHoneyJarCategory(){return <div className="plastic-category-content">
  <section className="plastic-category-section plastic-more"><div className="wrap plastic-more-layout"><div><p className="section-label">MORE FROM OUR TEAM</p><h2>More Honey Packaging from Gracepack</h2></div><div className="plastic-link-grid">{moreLinks.map(([title,text,href])=><Link href={href} key={href}><div><h3>{title}</h3><p>{text}</p></div><span aria-hidden="true">→</span></Link>)}</div></div></section>
- <section className="plastic-category-section plastic-supply"><div className="wrap"><div className="plastic-centered-heading"><h2>Plastic Honey Jars We Supply</h2><p>Our PET jar range covers compact wide-mouth formats, 500 g and 1 kg-class packs, square and round bodies, ribbed profiles and larger jars with carry handles. Each selected jar is supplied with its compatible cap and model-specific packing information.</p></div><div className="plastic-supply-grid">{supply.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
+ <section className="plastic-category-section plastic-supply"><div className="wrap"><div className="plastic-centered-heading"><h2>Plastic Honey Jar Sizes, Shapes & Lids</h2><p>We supply PET honey jars with matching lids for wholesale orders. Whether you pack 500 g or 1 kg of honey, we can help you choose a jar that fits your filling line. The weights below are estimates. We recommend filling a sample with your own honey to check the final weight.</p></div><div className="plastic-supply-grid">{supply.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
  <section className="plastic-category-section plastic-documents"><div className="wrap plastic-document-layout"><div><p className="section-label">DOCUMENTS WE PROVIDE</p><h2>Documents Available for Plastic Honey Jars</h2><p>We provide our manufacturing certificate and the material reports available for the jar and cap in your quotation. Send us the selected model, closure and destination market so we can identify the documents held for that pack.</p></div><div className="plastic-document-list">{documents.map(([title,text,href])=><a href={href} target="_blank" rel="noopener" key={href}><span className="plastic-doc-icon" aria-hidden="true">↗</span><div><h3>{title}</h3><p>{text}</p><b>Open document</b></div></a>)}</div></div></section>
  <section className="plastic-category-section plastic-support"><div className="wrap"><div className="plastic-centered-heading"><h2>What This Category Supports</h2></div><div className="plastic-support-grid">{support.map(([title,items])=><article key={title}><span className="plastic-cube" aria-hidden="true">◇</span><h3>{title}</h3><ul>{items.map(item=><li key={item}>{item}</li>)}</ul></article>)}</div></div></section>
  <section className="plastic-category-section plastic-choosing"><div className="wrap"><div className="plastic-centered-heading"><h2>Choosing Plastic Honey Jars with Gracepack</h2><p>We begin with the intended honey weight, filling method and opening requirement, then match the jar body, complete cap assembly, label area and shipping pack.</p></div><div className="plastic-choice-grid">{choices.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>

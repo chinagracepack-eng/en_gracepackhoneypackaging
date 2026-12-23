@@ -258,7 +258,7 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
     : p.slug === "247ml-clear-pet-inverted-honey-squeeze-bottle-gold-silicone-valve-cap"
     ? "247 mL PET Inverted Honey Bottle with Gold Silicone Valve Cap"
     : p.slug === "183ml-clear-pet-honey-squeeze-bottle-red-silicone-valve-flip-top-cap"
-    ? "183 mL PET Honey Squeeze Bottle with Red Silicone Valve Flip-Top Cap"
+    ? "183 mL PET Honey Bottle with Red Cap & Optional Silicone Valve"
     : p.slug === "357ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap"
     ? "357 mL PET Honey Squeeze Bottle with Yellow Pointed-Nozzle Cap"
     : p.slug === "290ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap"
@@ -410,41 +410,41 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
       : p.slug === "170ml-clear-pet-honey-jar-black-57mm-tamper-evident-cap"
       ? "Our 170 mL clear PET honey jar lets customers see the colour of your honey. Ask us about the black 57 mm tamper-evident cap."
       : p.slug === "750ml-clear-pet-honey-jar-white-82mm-tamper-evident-cap"
-      ? "Wholesale FD-98 750 mL clear PET honey jar with white PE GZ-85 tamper-evident cap, 82 mm neck, 835 mL brimful capacity and foamed-foil liner for bulk orders."
+      ? "We supply this 750 mL clear PET honey jar with a white 82 mm tamper-evident cap. Ask us about labels and samples."
       : p.slug === "325ml-clear-pet-honey-jar-white-63-410-tamper-evident-cap"
-      ? "Wholesale FD-85 325 mL clear PET honey jar with white PE GZ-90 tamper-evident cap, 63-410 finish, 378 mL brimful capacity and selectable liner routes."
+      ? "Our 325 mL clear PET honey jar has a white 63-410 tamper-evident cap. Request a sample to check the fit."
       : p.slug === "91ml-clear-pet-honey-squeeze-bottle-yellow-silicone-valve-flip-top-cap"
-      ? "Wholesale F-003 91 mL clear PET honey squeeze bottle with protected yellow silicone valve flip-top cap, 32 mm finish and 97 mL brimful capacity."
+      ? "Our 91 mL clear PET honey squeeze bottle has a yellow silicone valve under a clear flip-top cover. Try a sample with your honey."
       : p.slug === "220ml-clear-pet-honey-jar-gold-57mm-screw-lid"
-      ? "Wholesale AD-4 220 mL clear PET honey jar with gold PP GZ-75 screw lid, 57 mm finish, 255 mL brimful capacity and selectable liner routes."
+      ? "We pair our 220 mL clear PET honey jar with a gold 57 mm screw lid. Ask us about labels and samples."
       : p.slug === "498ml-clear-pet-honey-jar-black-perforated-screw-cap"
-      ? "Restricted AD-10 498 mL clear PET honey jar with barrel profile, black perforated PP screw cap and 63 mm finish reference. Authorisation required."
+      ? "Our 498 mL PET jar with a black perforated cap requires written authorisation. Ask us about alternative designs."
       : p.slug === "375ml-clear-pet-honey-squeeze-bottle-orange-pointed-nozzle-cap"
-      ? "Wholesale A54 375 mL clear PET honey squeeze bottle with orange PP pointed-nozzle cap, 41-410 neck, foamed foil liner route and export carton specifications."
+      ? "Our 375 mL clear PET honey squeeze bottle has an orange pointed nozzle. Try a sample with your honey."
       : p.slug === "183ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap"
-      ? "Wholesale A52 183 mL clear PET honey squeeze bottle with yellow PP pointed-nozzle cap, 33 mm neck reference, selectable liner routes and export carton specifications."
+      ? "We supply our 183 mL clear PET honey squeeze bottle with a yellow pointed nozzle. Ask us about labels and samples."
       : p.slug === "368ml-clear-pet-honey-squeeze-bottle-orange-pointed-nozzle-cap"
-      ? "Wholesale A51 368 mL clear PET honey squeeze bottle with orange PP pointed-nozzle cap, 41-410 neck, foamed foil liner route and export carton specifications."
+      ? "Our 368 mL clear PET honey squeeze bottle pairs a tapered oval body with an orange pointed nozzle. Request a sample to check the fit."
       : p.slug === "223ml-clear-pet-round-honey-jar-white-57-410-screw-lid"
-      ? "Wholesale A42-1 223 mL clear PET round honey jar with white PP 57-410 ribbed screw lid, selectable liner routes and export carton specifications."
+      ? "We pair our 223 mL round PET honey jar with a white 57-410 screw lid. Try a sample with your honey."
       : p.slug === "306ml-semi-transparent-pp-honey-beverage-bottle-flip-top-spout-cap"
-      ? "Wholesale YGS-SPP1712 306 mL semi-transparent PP honey and beverage bottle with hinged flip-top spout cap, 38 mm finish reference and export carton specifications."
+      ? "Our 306 mL translucent PP bottle has a hinged spout cap for honey drinks and syrups. Ask us about labels and samples."
       : p.slug === "78ml-clear-pet-mini-honey-jar-clamp-lid"
-      ? "Wholesale YGS-SPP1642 78 mL clear PET mini honey jar with transparent swing-top clamp lid, metal wire bail, 45 mm finish reference and export carton specifications."
+      ? "Our 78 mL clear PET mini honey jar has a swing-top clamp lid. Request a sample to check the fit."
       : p.slug === "346ml-semi-transparent-pe-honey-squeeze-bottle-yellow-flip-top-cap"
-      ? "Wholesale YGS-SPP1468 346 mL semi-transparent PE honey squeeze bottle with yellow PP flip-top cap, 31-400 neck and export carton specifications."
+      ? "Our 346 mL translucent PE squeeze bottle comes with a yellow 31-400 flip-top cap. Try a sample with your honey."
       : p.slug === "247ml-clear-pet-inverted-honey-squeeze-bottle-gold-silicone-valve-cap"
-      ? "Wholesale YGS-SPP1230 247 mL clear PET inverted honey squeeze bottle with deep-gold stand-up cap, silicone valve and 28 mm finish reference."
+      ? "Our 247 mL inverted PET honey bottle stands on a deep-gold cap with a silicone valve. Ask us about labels and samples."
       : p.slug === "183ml-clear-pet-honey-squeeze-bottle-red-silicone-valve-flip-top-cap"
-      ? "Wholesale A72 183 mL clear PET honey squeeze bottle with red flip-top cap, optional silicone valve, 42-400 neck and selectable liner routes."
+      ? "Our 183 mL PET honey squeeze bottle has a red flip-top cap and an optional silicone valve. Request a sample to check the fit."
       : p.slug === "357ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap"
-      ? "Wholesale A53 357 mL clear PET honey squeeze bottle with yellow pointed-nozzle cap, 38 mm finish and selectable sealing routes."
+      ? "We offer two yellow nozzle caps for our 357 mL clear PET honey squeeze bottle. Try a sample with your honey."
       : p.slug === "290ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap"
-      ? "Wholesale A26 290 mL clear PET honey squeeze bottle with yellow GZ-43 pointed-nozzle cap, transparent overcap and selectable liner routes."
+      ? "Our 290 mL clear PET honey squeeze bottle has a yellow GZ-43 pointed nozzle. Ask us about labels and samples."
       : p.slug === "952ml-clear-pet-honey-bottle-yellow-wide-dispensing-cap"
-      ? "Restricted KH-2 952 mL clear PET honey bottle with yellow wide dispensing cap; confirm authorised supply or open-sale alternatives."
+      ? "Our 952 mL PET honey bottle with a wide yellow dispensing cap requires written authorisation. Ask us about alternative designs."
       : p.slug === "730ml-clear-pet-inverted-honey-squeeze-bottle-white-silicone-valve-cap"
-      ? "Restricted G-113 730 mL clear PET inverted honey squeeze bottle with white silicone valve cap; confirm authorised supply or open-sale alternatives."
+      ? "Our 730 mL inverted PET honey bottle with a silicone valve requires written authorisation. Ask us about alternative designs."
       : p.slug === "729ml-clear-pet-inverted-honey-squeeze-bottle-red-stand-up-flip-top-cap"
       ? "Restricted G-107 729 mL clear PET inverted honey squeeze bottle with red stand-up flip-top cap; confirm authorised supply or open-sale alternatives."
       : p.slug === "420ml-clear-pet-honey-squeeze-bottle-white-silicone-valve-flip-top-cap"
@@ -1005,13 +1005,13 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
     : isPetHoneyJar170BlackTamperEvidentCap
       ? "FD-99 compact clear PET honey jar with a 57 mm neck reference, black GZ-89 tamper-evident cap and liner options"
     : isPetHoneyJar750WhiteTamperEvidentCap
-      ? "FD-98 large clear PET honey jar with an 82 mm neck reference, white GZ-85 tamper-evident cap and foamed-foil liner route"
+      ? "FD-98 large clear PET honey jar with an 82 mm neck reference, white GZ-85 tamper-evident cap and foamed-foil liner option"
     : isPetHoneyJar325WhiteTamperEvidentCap
-      ? "FD-85 compact clear PET honey jar with a 63-410 finish, white GZ-90 tamper-evident cap and selectable liner routes"
+      ? "FD-85 compact clear PET honey jar with a 63-410 finish, white GZ-90 tamper-evident cap and liner options"
     : isPetHoneySqueezeBottle91YellowValve
       ? "F-003 slim clear PET squeeze bottle with a 32 mm finish and protected yellow silicone valve flip-top cap"
     : isPetHoneyJar220GoldScrewLid
-      ? "AD-4 compact rounded clear PET jar with a wide 57 mm finish, gold GZ-75 screw lid and selectable liner routes"
+      ? "AD-4 compact rounded clear PET jar with a wide 57 mm finish, gold GZ-75 screw lid and liner options"
     : isPetHoneyJar498BlackPerforatedCapRestricted
       ? "Restricted AD-10 barrel-profile clear PET honey jar with a 63 mm finish and black perforated screw cap"
     : isPetHoneySqueezeBottle375OrangeNozzle
@@ -1021,7 +1021,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
     : isPetHoneySqueezeBottle368OrangeNozzle
       ? "A51 tapered clear PET squeeze bottle with a 41-410 neck and orange pointed-nozzle dispensing cap"
     : isPetRoundHoneyJar223WhiteScrewLid
-      ? "A42-1 rounded clear PET jar with a wide 57-410 finish, white ribbed screw lid and selectable liner routes"
+      ? "A42-1 rounded clear PET jar with a wide 57-410 finish, white ribbed screw lid and liner options"
     : isPpHoneyBeverageBottle306FlipTopSpout
       ? "YGS-SPP1712 semi-transparent PP liquid bottle with a recessed label panel and hinged flip-top spout cap"
     : isPetMiniHoneyJar78ClampLid
@@ -2302,33 +2302,33 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
                     : isPetHoneyJar170BlackTamperEvidentCap
                     ? ["170 mL clear PET honey jar", "Black 57 mm tamper-evident cap", "215 mL brimful capacity", "Honey net weight by fill validation"]
                     : isPetHoneyJar750WhiteTamperEvidentCap
-                    ? ["750 mL clear PET honey jar", "White 82 mm tamper-evident cap", "835 mL brimful capacity", "Honey net weight by fill validation"]
+                    ? ["750 mL clear PET honey jar", "White 82 mm tamper-evident cap", "835 mL brimful capacity", "Test the fill weight with your honey"]
                     : isPetHoneyJar325WhiteTamperEvidentCap
-                    ? ["325 mL clear PET honey jar", "White 63-410 tamper-evident cap", "378 mL brimful capacity", "Honey net weight by fill validation"]
+                    ? ["325 mL clear PET honey jar", "White 63-410 tamper-evident cap", "378 mL brimful capacity", "Test the fill weight with your honey"]
                     : isPetHoneySqueezeBottle91YellowValve
-                    ? ["91 mL honey squeeze bottle", "Yellow silicone valve flip-top cap", "Clear PET", "Honey net weight by fill validation"]
+                    ? ["91 mL honey squeeze bottle", "Yellow silicone valve flip-top cap", "Clear PET", "Test the fill weight with your honey"]
                     : isPetHoneyJar220GoldScrewLid
-                    ? ["220 mL clear PET honey jar", "Gold 57 mm screw lid", "255 mL brimful capacity", "Honey net weight by fill validation"]
+                    ? ["220 mL clear PET honey jar", "Gold 57 mm screw lid", "255 mL brimful capacity", "Test the fill weight with your honey"]
                     : isPetHoneyJar498BlackPerforatedCapRestricted
                     ? ["498 mL clear PET honey jar", "Black perforated screw cap", "63 mm finish", "Restricted private mould"]
                     : isPetHoneySqueezeBottle375OrangeNozzle
-                    ? ["375 mL honey squeeze bottle", "Orange pointed-nozzle cap", "Clear PET", "Honey net weight by fill validation"]
+                    ? ["375 mL honey squeeze bottle", "Orange pointed-nozzle cap", "Clear PET", "Test the fill weight with your honey"]
                     : isPetHoneySqueezeBottle183YellowNozzle
-                    ? ["183 mL honey squeeze bottle", "Yellow pointed-nozzle cap", "Clear PET", "Honey net weight by fill validation"]
+                    ? ["183 mL honey squeeze bottle", "Yellow pointed-nozzle cap", "Clear PET", "Test the fill weight with your honey"]
                     : isPetHoneySqueezeBottle368OrangeNozzle
-                    ? ["368 mL honey squeeze bottle", "Orange pointed-nozzle cap", "Clear PET", "Honey net weight by fill validation"]
+                    ? ["368 mL honey squeeze bottle", "Orange pointed-nozzle cap", "Clear PET", "Test the fill weight with your honey"]
                     : isPetRoundHoneyJar223WhiteScrewLid
-                    ? ["223 mL round honey jar", "White ribbed screw lid", "Clear PET", "Honey net weight by fill validation"]
+                    ? ["223 mL round honey jar", "White ribbed screw lid", "Clear PET", "Test the fill weight with your honey"]
                     : isPpHoneyBeverageBottle306FlipTopSpout
                     ? ["306 mL honey & beverage bottle", "Flip-top spout cap", "Semi-transparent PP", "Net weight by fill validation"]
                     : isPetMiniHoneyJar78ClampLid
-                    ? ["78 mL mini honey jar", "Swing-top clamp lid", "Clear PET", "Honey net weight by fill validation"]
+                    ? ["78 mL mini honey jar", "Swing-top clamp lid", "Clear PET", "Test the fill weight with your honey"]
                     : isPeHoneySqueezeBottle346YellowFlipTop
-                    ? ["346 mL PE squeeze bottle", "Yellow flip-top dispensing cap", "Semi-transparent PE", "Honey net weight by fill validation"]
+                    ? ["346 mL PE squeeze bottle", "Yellow flip-top dispensing cap", "Semi-transparent PE", "Test the fill weight with your honey"]
                     : isPetInvertedHoneyBottle247GoldValve
                     ? ["247 mL inverted honey bottle", "Gold silicone valve stand-up cap", "Clear PET", "255 mL brimful capacity"]
                     : isPetHoneySqueezeBottle183RedValve
-                    ? ["183 mL honey squeeze bottle", "Red silicone valve flip-top cap", "Clear PET", "Approx. 250 g honey"]
+                    ? ["183 mL honey squeeze bottle", "Red flip-top cap, optional silicone valve", "Clear PET", "Approx. 250 g honey"]
                     : isPetHoneySqueezeBottle357PointedNozzle
                     ? ["357 mL honey squeeze bottle", "Yellow pointed-nozzle cap", "Clear PET", "Approx. 500 g honey"]
                     : isPetHoneySqueezeBottle290PointedNozzle

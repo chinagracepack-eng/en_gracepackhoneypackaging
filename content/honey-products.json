@@ -997,15 +997,15 @@
     "material": "PET",
     "image": "/assets/honey-gallery/750ml-clear-pet-honey-jar-white-82mm-tamper-evident-cap/full.webp",
     "categories": ["plastic", "plastic-jars"],
-    "description": "Model FD-98 is a large 750 mL clear PET honey jar with an 82 mm neck reference and white PE GZ-85 tamper-evident screw cap. Its broad cylindrical body suits honey and compatible foods.",
+    "description": "We supply this 750 mL clear PET honey jar with a white 82 mm tamper-evident cap. The wide mouth makes it easy to fill the jar and spoon out honey.",
     "volume": "750 mL",
     "honeyWeight": "Confirm with actual honey density and fill level",
     "neck": "82 mm reference",
     "gallery": [],
-    "variants": [{"model":"FD-98","volume":"750 mL","honeyWeight":"Confirm with actual honey density and fill level","neck":"82 mm reference","closure":"White PE GZ-85 tamper-evident screw cap with listed foamed aluminium-foil liner route","image":"/assets/honey-gallery/750ml-clear-pet-honey-jar-white-82mm-tamper-evident-cap/full.webp","imageKind":"Dimensioned product image; confirm the approved jar, cap and liner with a physical sample","specId":"FD-98-750"}],
-    "closure": "White PE GZ-85 tamper-evident screw cap with listed foamed aluminium-foil liner route",
+    "variants": [{"model":"FD-98","volume":"750 mL","honeyWeight":"Confirm with actual honey density and fill level","neck":"82 mm reference","closure":"White PE GZ-85 tamper-evident screw cap with foamed aluminium-foil liner option","image":"/assets/honey-gallery/750ml-clear-pet-honey-jar-white-82mm-tamper-evident-cap/full.webp","imageKind":"Dimensioned product image; confirm the approved jar, cap and liner with a physical sample","specId":"FD-98-750"}],
+    "closure": "White PE GZ-85 tamper-evident screw cap with foamed aluminium-foil liner option",
     "imageKind": "Dimensioned product image; confirm the approved jar, cap and liner with a physical sample",
-    "specNotes": "Water and brimful capacities are volume references. No honey net weight is stated on the source specification. Confirm saleable net weight, complete 82 mm fit, liner compatibility, cap application torque, tamper-band break, seal formation, leakage, filling temperature, label fit and transport performance with the intended contents and an approved assembled sample. The maximum label reference is recorded as L30 × H80 mm without a clearly defined orientation. Reference MOQ is 5,000 pieces."
+    "specNotes": "We measure the 750 mL capacity of FD-98 with water. Filled to the brim, the jar holds about 835 mL. To check your net fill weight, weigh an empty sample and then weigh it again after filling it at your usual temperature. Leave the same amount of space under the cap as you would in production. We can help you test a foam-backed aluminium foil liner. Check the tightening torque, seal and tamper band on a filled jar. Our indicative minimum is 5,000 pieces."
   },
   {
     "slug": "325ml-clear-pet-honey-jar-white-63-410-tamper-evident-cap",
@@ -1014,15 +1014,15 @@
     "material": "PET",
     "image": "/assets/honey-gallery/325ml-clear-pet-honey-jar-white-63-410-tamper-evident-cap/full.webp",
     "categories": ["plastic", "plastic-jars"],
-    "description": "Model FD-85 is a compact 325 mL clear PET honey jar with broad label faces, a 63-410 finish and white PE GZ-90 tamper-evident screw cap. Select and validate a compatible liner for the intended contents.",
+    "description": "Our 325 mL clear PET honey jar has a white 63-410 tamper-evident cap. Choose a single front label or wrap your design around all four sides.",
     "volume": "325 mL",
     "honeyWeight": "Confirm with actual honey density and fill level",
     "neck": "63-410",
     "gallery": [],
-    "variants": [{"model":"FD-85","volume":"325 mL","honeyWeight":"Confirm with actual honey density and fill level","neck":"63-410","closure":"White PE GZ-90 tamper-evident screw cap with selectable compression, foamed-foil or paperboard-backed foil liner route","image":"/assets/honey-gallery/325ml-clear-pet-honey-jar-white-63-410-tamper-evident-cap/full.webp","imageKind":"Dimensioned product image; confirm the approved jar, cap and selected liner with a physical sample","specId":"FD-85-325"}],
-    "closure": "White PE GZ-90 tamper-evident screw cap with selectable compression, foamed-foil or paperboard-backed foil liner route",
+    "variants": [{"model":"FD-85","volume":"325 mL","honeyWeight":"Confirm with actual honey density and fill level","neck":"63-410","closure":"White PE GZ-90 tamper-evident screw cap with selectable compression, foamed-foil or paperboard-backed foil liner option","image":"/assets/honey-gallery/325ml-clear-pet-honey-jar-white-63-410-tamper-evident-cap/full.webp","imageKind":"Dimensioned product image; confirm the approved jar, cap and selected liner with a physical sample","specId":"FD-85-325"}],
+    "closure": "White PE GZ-90 tamper-evident screw cap with selectable compression, foamed-foil or paperboard-backed foil liner option",
     "imageKind": "Dimensioned product image; confirm the approved jar, cap and selected liner with a physical sample",
-    "specNotes": "Water and brimful capacities are volume references. No honey net weight is stated on the source specification. Confirm saleable net weight, complete 63-410 fit, selected liner compatibility, cap application torque, tamper-band break, leakage, filling temperature, label fit and transport performance with the intended contents and an approved assembled sample. Pressure-sensitive liners are not recommended for liquid honey, edible oils or high-oil seasonings. Reference MOQ is 5,000 pieces."
+    "specNotes": "We measure the 325 mL capacity of FD-85 with water. Filled to the brim, the jar holds about 378 mL. To check your net fill weight, weigh an empty sample and then weigh it again after filling it at your usual temperature. Leave the same amount of space under the cap as you would in production. Ask us about compression, foam-backed foil and paperboard-backed foil liners. Test the seal and tamper band on your filling line. We do not recommend pressure-sensitive liners for liquids such as honey, edible oils or seasonings with a high oil content. Our indicative minimum is 5,000 pieces."
   },
   {
     "slug": "91ml-clear-pet-honey-squeeze-bottle-yellow-silicone-valve-flip-top-cap",
@@ -1031,15 +1031,15 @@
     "material": "PET",
     "image": "/assets/honey-gallery/91ml-clear-pet-honey-squeeze-bottle-yellow-silicone-valve-flip-top-cap/full.webp",
     "categories": ["plastic", "squeeze"],
-    "description": "Model F-003 is a slim 91 mL clear PET honey squeeze bottle with a transparent protective flip-top cap and yellow silicone dispensing valve. Its 32 mm finish supports controlled dispensing for honey and compatible viscous foods.",
+    "description": "Our 91 mL clear PET honey squeeze bottle has a yellow silicone valve under a clear flip-top cover. Try it with your honey to see how much pressure it takes to start and stop the flow.",
     "volume": "91 mL",
     "honeyWeight": "Confirm with actual honey density and fill level",
     "neck": "32 mm reference",
     "gallery": [],
-    "variants": [{"model":"F-003","volume":"91 mL","honeyWeight":"Confirm with actual honey density and fill level","neck":"32 mm reference","closure":"Clear PP protective flip-top cap with yellow silicone dispensing valve; no separate liner listed","image":"/assets/honey-gallery/91ml-clear-pet-honey-squeeze-bottle-yellow-silicone-valve-flip-top-cap/full.webp","imageKind":"Dimensioned product image; confirm the approved bottle, valve closure and filled-pack performance with a physical sample","specId":"F-003-91"}],
-    "closure": "Clear PP protective flip-top cap with yellow silicone dispensing valve; no separate liner listed",
+    "variants": [{"model":"F-003","volume":"91 mL","honeyWeight":"Confirm with actual honey density and fill level","neck":"32 mm reference","closure":"Clear PP protective flip-top cap with yellow silicone dispensing valve; ask us about liner requirements","image":"/assets/honey-gallery/91ml-clear-pet-honey-squeeze-bottle-yellow-silicone-valve-flip-top-cap/full.webp","imageKind":"Dimensioned product image; confirm the approved bottle, valve closure and filled-pack performance with a physical sample","specId":"F-003-91"}],
+    "closure": "Clear PP protective flip-top cap with yellow silicone dispensing valve; ask us about liner requirements",
     "imageKind": "Dimensioned product image; confirm the approved bottle, valve closure and filled-pack performance with a physical sample",
-    "specNotes": "Water and brimful capacities are volume references. No honey net weight is stated on the source specification. Confirm saleable net weight, complete 32 mm fit, cap application torque, hinge performance, silicone-valve flow and cut-off, leakage, filling temperature, label fit and transport performance with the intended honey and an approved assembled sample. The source label reference does not clearly define orientation; verify the usable panel and die line. Reference MOQ is 5,000 pieces."
+    "specNotes": "We measure the 91 mL capacity of F-003 with water. Filled to the brim, the bottle holds about 97 mL. To check your net fill weight, weigh an empty sample and then weigh it again after filling it at your usual temperature. Leave the same amount of space under the cap as you would in production. Try a filled sample to check the hinge, cap fit and valve. Check how cleanly the flow stops and whether the closed bottle leaks. Our indicative minimum is 5,000 pieces."
   },
   {
     "slug": "220ml-clear-pet-honey-jar-gold-57mm-screw-lid",
@@ -1048,15 +1048,15 @@
     "material": "PET",
     "image": "/assets/honey-gallery/220ml-clear-pet-honey-jar-gold-57mm-screw-lid/full.webp",
     "categories": ["plastic", "plastic-jars"],
-    "description": "Model AD-4 is a compact 220 mL clear PET honey jar with a rounded panelled body and gold PP GZ-75 screw lid. Its wide 57 mm finish suits honey and compatible solid, granular or powdered foods.",
+    "description": "We pair our 220 mL clear PET honey jar with a gold 57 mm screw lid. The rounded body has curved panels for small labels.",
     "volume": "220 mL",
     "honeyWeight": "Confirm with actual honey density and fill level",
     "neck": "57 mm reference",
     "gallery": [],
-    "variants": [{"model":"AD-4","volume":"220 mL","honeyWeight":"Confirm with actual honey density and fill level","neck":"57 mm reference","closure":"Gold PP GZ-75 screw lid with selectable pressure-sensitive or foamed-foil liner route","image":"/assets/honey-gallery/220ml-clear-pet-honey-jar-gold-57mm-screw-lid/full.webp","imageKind":"Dimensioned product image; confirm the approved jar, lid and selected liner with a physical sample","specId":"AD-4-220"}],
-    "closure": "Gold PP GZ-75 screw lid with selectable pressure-sensitive or foamed-foil liner route",
+    "variants": [{"model":"AD-4","volume":"220 mL","honeyWeight":"Confirm with actual honey density and fill level","neck":"57 mm reference","closure":"Gold PP GZ-75 screw lid with selectable pressure-sensitive or foamed-foil liner option","image":"/assets/honey-gallery/220ml-clear-pet-honey-jar-gold-57mm-screw-lid/full.webp","imageKind":"Dimensioned product image; confirm the approved jar, lid and selected liner with a physical sample","specId":"AD-4-220"}],
+    "closure": "Gold PP GZ-75 screw lid with selectable pressure-sensitive or foamed-foil liner option",
     "imageKind": "Dimensioned product image; confirm the approved jar, lid and selected liner with a physical sample",
-    "specNotes": "Water and brimful capacities are volume references. No honey net weight is stated on the source specification. Confirm saleable net weight, complete 57 mm thread fit, selected liner compatibility, cap application torque, leakage, filling temperature, label fit and transport performance with the intended contents and an approved assembled sample. Pressure-sensitive liners are not recommended for liquids, edible oils or high-oil seasonings. Reference MOQ is 5,000 pieces."
+    "specNotes": "We measure the 220 mL capacity of AD-4 with water. Filled to the brim, the jar holds about 255 mL. To check your net fill weight, weigh an empty sample and then weigh it again after filling it at your usual temperature. Leave the same amount of space under the cap as you would in production. We can help you test a foam-backed foil liner with your honey. Check the seal and opening torque on a sample. A pressure-sensitive liner is also an option for suitable dry products. We do not recommend pressure-sensitive liners for liquids such as honey, edible oils or seasonings with a high oil content. Our indicative minimum is 5,000 pieces."
   },
   {
     "slug": "498ml-clear-pet-honey-jar-black-perforated-screw-cap",
@@ -1065,15 +1065,15 @@
     "material": "PET",
     "image": "/assets/honey-gallery/498ml-clear-pet-honey-jar-black-perforated-screw-cap/full.webp",
     "categories": ["plastic", "plastic-jars"],
-    "description": "Model AD-10 is a restricted Felice private-mould 498 mL clear PET honey jar with a barrel-inspired ribbed profile and black PP perforated screw cap. Its wide 63 mm finish and centre opening require complete pack validation.",
+    "description": "Our 498 mL PET jar with a black perforated cap requires written authorisation. AD-10 uses a private mould and is not for general sale.",
     "volume": "498 mL",
     "honeyWeight": "Confirm with actual honey density and fill level",
     "neck": "63 mm reference",
     "gallery": [],
-    "variants": [{"model":"AD-10","volume":"498 mL","honeyWeight":"Confirm with actual honey density and fill level","neck":"63 mm reference","closure":"Black PP ribbed screw cap with central straw-marked opening; select and validate one liner route","image":"/assets/honey-gallery/498ml-clear-pet-honey-jar-black-perforated-screw-cap/full.webp","imageKind":"Dimensioned product image; confirm private-mould authorisation and the approved jar, cap, liner and centre-opening use","specId":"AD-10-498"}],
-    "closure": "Black PP ribbed screw cap with central straw-marked opening; select and validate one liner route",
+    "variants": [{"model":"AD-10","volume":"498 mL","honeyWeight":"Confirm with actual honey density and fill level","neck":"63 mm reference","closure":"Black PP ribbed screw cap with central straw-marked opening; select and validate one liner option","image":"/assets/honey-gallery/498ml-clear-pet-honey-jar-black-perforated-screw-cap/full.webp","imageKind":"Dimensioned product image; confirm private-mould authorisation and the approved jar, cap, liner and centre-opening use","specId":"AD-10-498"}],
+    "closure": "Black PP ribbed screw cap with central straw-marked opening; select and validate one liner option",
     "imageKind": "Dimensioned product image; confirm private-mould authorisation and the approved jar, cap, liner and centre-opening use",
-    "specNotes": "Restricted Felice private-mould model; the source sheet states not for sale. Water and brimful capacities are volume references. No honey net weight is stated. Confirm authorisation, saleable net weight, complete 63 mm fit, centre-opening use, liner compatibility, cap application torque, leakage, filling temperature, label fit and transport performance with an approved assembled sample. The source records conflicting 135 mm bottle and 134.48 mm assembled-height values. Reference MOQ is 5,000 pieces subject to authorisation."
+    "specNotes": "Our 498 mL PET jar with a black perforated cap requires written authorisation. AD-10 uses a private mould and is not for general sale. We measure the 498 mL capacity of AD-10 with water. Filled to the brim, the jar holds about 540 mL. To check your net fill weight, weigh an empty sample and then weigh it again after filling it at your usual temperature. Leave the same amount of space under the cap as you would in production. We can discuss paperboard-backed foil, foam-backed foil and pressure-sensitive liners. Test the seal with the accessory you intend to use. We do not recommend pressure-sensitive liners for liquids such as honey, edible oils or seasonings with a high oil content. Our indicative minimum is 5,000 pieces, subject to written authorisation."
   },
   {
     "slug": "375ml-clear-pet-honey-squeeze-bottle-orange-pointed-nozzle-cap",
@@ -1082,15 +1082,15 @@
     "material": "PET",
     "image": "/assets/honey-gallery/375ml-clear-pet-honey-squeeze-bottle-orange-pointed-nozzle-cap/full.webp",
     "categories": ["plastic", "squeeze"],
-    "description": "Model A54 is a 375 mL clear PET honey squeeze bottle with a cylindrical body, honeycomb-textured base and an orange PP pointed-nozzle cap. Its 41-410 finish suits honey, sauces and compatible viscous foods.",
+    "description": "Our 375 mL clear PET honey squeeze bottle has an orange pointed nozzle. The straight sides leave space for a wraparound label above the honeycomb pattern at the base.",
     "volume": "375 mL",
     "honeyWeight": "Confirm with actual honey density and fill level",
     "neck": "41-410",
     "gallery": [],
-    "variants": [{"model":"A54","volume":"375 mL","honeyWeight":"Confirm with actual honey density and fill level","neck":"41-410","closure":"Orange PP pointed-nozzle dispensing cap with listed foamed foil liner","image":"/assets/honey-gallery/375ml-clear-pet-honey-squeeze-bottle-orange-pointed-nozzle-cap/full.webp","imageKind":"Dimensioned product image; confirm the approved bottle, cap and liner with a physical sample","specId":"A54-375"}],
-    "closure": "Orange PP pointed-nozzle dispensing cap with listed foamed foil liner",
+    "variants": [{"model":"A54","volume":"375 mL","honeyWeight":"Confirm with actual honey density and fill level","neck":"41-410","closure":"Orange PP pointed-nozzle dispensing cap with foamed foil liner","image":"/assets/honey-gallery/375ml-clear-pet-honey-squeeze-bottle-orange-pointed-nozzle-cap/full.webp","imageKind":"Dimensioned product image; confirm the approved bottle, cap and liner with a physical sample","specId":"A54-375"}],
+    "closure": "Orange PP pointed-nozzle dispensing cap with foamed foil liner",
     "imageKind": "Dimensioned product image; confirm the approved bottle, cap and liner with a physical sample",
-    "specNotes": "Water and brimful capacities are volume references. No honey net weight is stated on the source specification. Confirm saleable net weight, complete 41-410 fit, liner compatibility, cap application torque, nozzle flow, leakage, filling temperature, label fit and transport performance with the intended honey or sauce and an approved assembled sample. Reference MOQ is 5,000 pieces."
+    "specNotes": "We measure the 375 mL capacity of A54 with water. Filled to the brim, the bottle holds about 400 mL. To check your net fill weight, weigh an empty sample and then weigh it again after filling it at your usual temperature. Leave the same amount of space under the cap as you would in production. Try the foam-backed foil liner with your sealing equipment. Test the nozzle flow and check for leaks with your honey. Our indicative minimum is 5,000 pieces."
   },
   {
     "slug": "183ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap",
@@ -1099,7 +1099,7 @@
     "material": "PET",
     "image": "/assets/honey-gallery/183ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap/full.webp",
     "categories": ["plastic", "squeeze"],
-    "description": "Model A52 is a 183 mL clear PET honey squeeze bottle with a tapered oval body and a yellow PP pointed-nozzle cap. Its 33 mm neck reference and narrow outlet suit honey, sauces and compatible high-viscosity liquids.",
+    "description": "We supply our 183 mL clear PET honey squeeze bottle with a yellow pointed nozzle. The tapered oval body fits in your hand, and a removable cover protects the tip.",
     "volume": "183 mL",
     "honeyWeight": "Confirm with actual honey density and fill level",
     "neck": "33 mm reference",
@@ -1107,7 +1107,7 @@
     "variants": [{"model":"A52","volume":"183 mL","honeyWeight":"Confirm with actual honey density and fill level","neck":"33 mm reference","closure":"Yellow PP pointed-nozzle cap with paperboard foil / pressure-sensitive liner options","image":"/assets/honey-gallery/183ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap/full.webp","imageKind":"Dimensioned product image; confirm the approved bottle, cap and selected liner with a physical sample","specId":"A52-183"}],
     "closure": "Yellow PP pointed-nozzle cap with paperboard foil / pressure-sensitive liner options",
     "imageKind": "Dimensioned product image; confirm the approved bottle, cap and selected liner with a physical sample",
-    "specNotes": "Water and brimful capacities are volume references. No honey net weight is stated on the source specification. Confirm saleable net weight, complete 33 mm fit, liner compatibility, cap application torque, nozzle flow, leakage, filling temperature, label fit and transport performance with the intended honey or sauce and an approved assembled sample. Pressure-sensitive liners are not recommended for liquids, edible oils or high-oil seasonings. Reference MOQ is 5,000 pieces."
+    "specNotes": "We measure the 183 mL capacity of A52 with water. Filled to the brim, the bottle holds about 194 mL. To check your net fill weight, weigh an empty sample and then weigh it again after filling it at your usual temperature. Leave the same amount of space under the cap as you would in production. Ask us about paperboard-backed foil for your honey. We can also discuss pressure-sensitive liners for suitable dry products. Test the nozzle flow and seal with a sample. We do not recommend pressure-sensitive liners for liquids such as honey, edible oils or seasonings with a high oil content. Our indicative minimum is 5,000 pieces."
   },
   {
     "slug": "368ml-clear-pet-honey-squeeze-bottle-orange-pointed-nozzle-cap",
@@ -1116,15 +1116,15 @@
     "material": "PET",
     "image": "/assets/honey-gallery/368ml-clear-pet-honey-squeeze-bottle-orange-pointed-nozzle-cap/full.webp",
     "categories": ["plastic", "squeeze"],
-    "description": "Model A51 is a 368 mL clear PET honey squeeze bottle with a tapered oval body and an orange PP pointed-nozzle dispensing cap. Its 41-410 finish and directed outlet suit honey, sauces and compatible viscous foods.",
+    "description": "Our 368 mL clear PET honey squeeze bottle pairs a tapered oval body with an orange pointed nozzle. Ask for a sample to test the flow and check the label fit.",
     "volume": "368 mL",
     "honeyWeight": "Confirm with actual honey density and fill level",
     "neck": "41-410",
     "gallery": [],
-    "variants": [{"model":"A51","volume":"368 mL","honeyWeight":"Confirm with actual honey density and fill level","neck":"41-410","closure":"Orange PP pointed-nozzle dispensing cap with listed foamed foil liner","image":"/assets/honey-gallery/368ml-clear-pet-honey-squeeze-bottle-orange-pointed-nozzle-cap/full.webp","imageKind":"Dimensioned product image; confirm the approved bottle, cap and selected liner with a physical sample","specId":"A51-368"}],
-    "closure": "Orange PP pointed-nozzle dispensing cap with listed foamed foil liner",
+    "variants": [{"model":"A51","volume":"368 mL","honeyWeight":"Confirm with actual honey density and fill level","neck":"41-410","closure":"Orange PP pointed-nozzle dispensing cap with foamed foil liner","image":"/assets/honey-gallery/368ml-clear-pet-honey-squeeze-bottle-orange-pointed-nozzle-cap/full.webp","imageKind":"Dimensioned product image; confirm the approved bottle, cap and selected liner with a physical sample","specId":"A51-368"}],
+    "closure": "Orange PP pointed-nozzle dispensing cap with foamed foil liner",
     "imageKind": "Dimensioned product image; confirm the approved bottle, cap and selected liner with a physical sample",
-    "specNotes": "Water and brimful capacities are volume references. No honey net weight is stated on the source specification. Confirm saleable net weight, complete 41-410 fit, liner compatibility, cap application torque, nozzle flow, leakage, filling temperature, label fit and transport performance with the intended honey or sauce and an approved assembled sample. MOQ is confirmed with quotation."
+    "specNotes": "We measure the 368 mL capacity of A51 with water. Filled to the brim, the bottle holds about 387 mL. To check your net fill weight, weigh an empty sample and then weigh it again after filling it at your usual temperature. Leave the same amount of space under the cap as you would in production. We can help you test the foam-backed foil liner. Fill a sample to check the seal and how cleanly the nozzle stops dispensing. We’ll confirm the minimum order in your quote."
   },
   {
     "slug": "223ml-clear-pet-round-honey-jar-white-57-410-screw-lid",
@@ -1133,7 +1133,7 @@
     "material": "PET",
     "image": "/assets/honey-gallery/223ml-clear-pet-round-honey-jar-white-57-410-screw-lid/full.webp",
     "categories": ["plastic", "plastic-jars"],
-    "description": "Model A42-1 is a rounded 223 mL clear PET honey jar with a white PP ribbed 57-410 screw lid. Its wide finish, circular front panel and selectable liner routes suit honey, compatible solid foods, gift packs and distinctive retail presentation.",
+    "description": "We pair our 223 mL round PET honey jar with a white 57-410 screw lid. The ribbed edge makes the lid easy to grip, and the round front panel frames your label.",
     "volume": "223 mL",
     "honeyWeight": "Confirm with actual honey density and fill level",
     "neck": "57-410",
@@ -1141,7 +1141,7 @@
     "variants": [{"model":"A42-1","volume":"223 mL","honeyWeight":"Confirm with actual honey density and fill level","neck":"57-410","closure":"White PP ribbed screw lid; select and validate paperboard foil, pressure-sensitive or foamed-foil liner","image":"/assets/honey-gallery/223ml-clear-pet-round-honey-jar-white-57-410-screw-lid/full.webp","imageKind":"Dimensioned product image; confirm the approved jar, lid and selected liner with a physical sample","specId":"A42-1-223"}],
     "closure": "White PP ribbed screw lid; select and validate paperboard foil, pressure-sensitive or foamed-foil liner",
     "imageKind": "Dimensioned product image; confirm the approved jar, lid and selected liner with a physical sample",
-    "specNotes": "Water and brimful capacities are volume references. No honey net weight is stated on the source specification. Confirm saleable net weight, complete 57-410 fit, liner compatibility, cap application torque, leakage, filling temperature, label fit and transport performance with the intended honey or food and an approved assembled sample. Pressure-sensitive liners are not recommended for liquids, edible oils or high-oil seasonings."
+    "specNotes": "We measure the 223 mL capacity of A42-1 with water. Filled to the brim, the jar holds about 271 mL. To check your net fill weight, weigh an empty sample and then weigh it again after filling it at your usual temperature. Leave the same amount of space under the cap as you would in production. Choose a liner to suit your sealing equipment. Options include paperboard-backed foil, foam-backed foil and pressure-sensitive liners. We do not recommend pressure-sensitive liners for liquids such as honey, edible oils or seasonings with a high oil content. Our indicative minimum is 5,000 sets."
   },
   {
     "slug": "306ml-semi-transparent-pp-honey-beverage-bottle-flip-top-spout-cap",
@@ -1150,15 +1150,15 @@
     "material": "PP",
     "image": "/assets/honey-gallery/306ml-semi-transparent-pp-honey-beverage-bottle-flip-top-spout-cap/full.webp",
     "categories": ["plastic", "squeeze"],
-    "description": "Model YGS-SPP1712 is a 306 mL semi-transparent PP liquid bottle with a rectangular profile, recessed label panel and matched PP hinged flip-top spout cap. It is intended for compatible liquids and can be evaluated for honey beverages, syrups and products whose viscosity suits the outlet.",
+    "description": "Our 306 mL translucent PP bottle has a hinged spout cap for honey drinks and syrups. If you pack thicker honey, try a sample to check how well it flows through the spout.",
     "volume": "306 mL",
     "honeyWeight": "Confirm with actual product density, viscosity and fill level",
     "neck": "38 mm finish reference",
     "gallery": [],
-    "variants": [{"model":"YGS-SPP1712","volume":"306 mL","honeyWeight":"Confirm with actual product density, viscosity and fill level","neck":"38 mm finish reference","closure":"Semi-transparent PP hinged flip-top spout cap; no separate liner recorded","image":"/assets/honey-gallery/306ml-semi-transparent-pp-honey-beverage-bottle-flip-top-spout-cap/full.webp","imageKind":"Dimensioned product image; confirm the approved bottle and complete spout-cap assembly with a physical sample","specId":"YGS-SPP1712-306"}],
-    "closure": "Semi-transparent PP hinged flip-top spout cap; no separate liner recorded",
+    "variants": [{"model":"YGS-SPP1712","volume":"306 mL","honeyWeight":"Confirm with actual product density, viscosity and fill level","neck":"38 mm finish reference","closure":"Semi-transparent PP hinged flip-top spout cap; ask us about liner requirements","image":"/assets/honey-gallery/306ml-semi-transparent-pp-honey-beverage-bottle-flip-top-spout-cap/full.webp","imageKind":"Dimensioned product image; confirm the approved bottle and complete spout-cap assembly with a physical sample","specId":"YGS-SPP1712-306"}],
+    "closure": "Semi-transparent PP hinged flip-top spout cap; ask us about liner requirements",
     "imageKind": "Dimensioned product image; confirm the approved bottle and complete spout-cap assembly with a physical sample",
-    "specNotes": "Water and brimful capacities are volume references. No honey net weight is stated on the source specification. Confirm saleable net weight, complete 38 mm fit, outlet flow, hinge durability, cap retention, leakage, filling temperature, label fit and transport performance with the intended liquid and an approved assembled sample. Thicker honey requires viscosity and dispensing trials. MOQ is confirmed with quotation."
+    "specNotes": "We measure the 306 mL capacity of YGS-SPP1712 with water. Filled to the brim, the bottle holds about 321 mL. Test the spout with your drink at its usual serving temperature. We can help you choose a different outlet if the liquid is too thick to pour easily. Try a sample to check the hinge, flow and seal. Ask us to confirm liner requirements for your filling process. We’ll confirm the minimum order in your quote."
   },
   {
     "slug": "78ml-clear-pet-mini-honey-jar-clamp-lid",
@@ -1167,15 +1167,15 @@
     "material": "PET",
     "image": "/assets/honey-gallery/78ml-clear-pet-mini-honey-jar-clamp-lid/full.webp",
     "categories": ["plastic", "jars"],
-    "description": "Model YGS-SPP1642 is a compact 78 mL clear PET mini honey jar paired with a transparent PET swing-top clamp lid and metal wire bail. It suits honey samples, gift sets, granules and powders while supporting label, silk-screen and heat-transfer decoration routes.",
+    "description": "Our 78 mL clear PET mini honey jar has a swing-top clamp lid. The compact size suits tasting samples and gift sets.",
     "volume": "78 mL",
     "honeyWeight": "Confirm with actual honey density and fill level",
     "neck": "45 mm finish reference",
     "gallery": [],
-    "variants": [{"model":"YGS-SPP1642","volume":"78 mL","honeyWeight":"Confirm with actual honey density and fill level","neck":"45 mm finish reference","closure":"Transparent PET swing-top clamp lid with metal wire bail; no separate liner recorded","image":"/assets/honey-gallery/78ml-clear-pet-mini-honey-jar-clamp-lid/full.webp","imageKind":"Dimensioned product image; confirm the approved jar, transparent lid and complete wire-bail assembly","specId":"YGS-SPP1642-78"}],
-    "closure": "Transparent PET swing-top clamp lid with metal wire bail; no separate liner recorded",
+    "variants": [{"model":"YGS-SPP1642","volume":"78 mL","honeyWeight":"Confirm with actual honey density and fill level","neck":"45 mm finish reference","closure":"Transparent PET swing-top clamp lid with metal wire bail; ask us about liner requirements","image":"/assets/honey-gallery/78ml-clear-pet-mini-honey-jar-clamp-lid/full.webp","imageKind":"Dimensioned product image; confirm the approved jar, transparent lid and complete wire-bail assembly","specId":"YGS-SPP1642-78"}],
+    "closure": "Transparent PET swing-top clamp lid with metal wire bail; ask us about liner requirements",
     "imageKind": "Dimensioned product image; confirm the approved jar, transparent lid and complete wire-bail assembly",
-    "specNotes": "Water and brimful capacities are volume references. No honey net weight is stated on the source specification. Confirm saleable net weight, complete 45 mm fit, wire-bail hardware, opening force, closure retention, leakage, filling temperature, usable decoration area and transport performance with the intended contents and an approved assembled sample. MOQ is confirmed with quotation."
+    "specNotes": "We measure the 78 mL capacity of YGS-SPP1642 with water. Filled to the brim, the jar holds about 99 mL. To check your net fill weight, weigh an empty sample and then weigh it again after filling it at your usual temperature. Leave the same amount of space under the cap as you would in production. Open and close the clamp on a filled jar to check how much force it takes. Check for leaks and let us know if you need a separate liner. We’ll confirm the minimum order in your quote."
   },
   {
     "slug": "346ml-semi-transparent-pe-honey-squeeze-bottle-yellow-flip-top-cap",
@@ -1184,15 +1184,15 @@
     "material": "PE",
     "image": "/assets/honey-gallery/346ml-semi-transparent-pe-honey-squeeze-bottle-yellow-flip-top-cap/full.webp",
     "categories": ["plastic", "squeeze"],
-    "description": "Model YGS-SPP1468 is a soft semi-transparent 346 mL PE honey and sauce squeeze bottle paired with a yellow PP 31-400 hinged flip-top dispensing cap. The pack supports controlled dispensing, multiple decoration routes and separately specified export cartons.",
+    "description": "Our 346 mL translucent PE squeeze bottle comes with a yellow 31-400 flip-top cap. The soft sides flex as you squeeze to dispense honey or sauce.",
     "volume": "346 mL",
     "honeyWeight": "Confirm with actual honey density and fill level",
     "neck": "31-400",
     "gallery": [],
-    "variants": [{"model":"YGS-SPP1468","volume":"346 mL","honeyWeight":"Confirm with actual honey density and fill level","neck":"31-400","closure":"Yellow PP hinged flip-top dispensing cap; no separate liner recorded","image":"/assets/honey-gallery/346ml-semi-transparent-pe-honey-squeeze-bottle-yellow-flip-top-cap/full.webp","imageKind":"Dimensioned product image; confirm the approved bottle and complete closure with a physical sample","specId":"YGS-SPP1468-346"}],
-    "closure": "Yellow PP hinged flip-top dispensing cap; no separate liner recorded",
+    "variants": [{"model":"YGS-SPP1468","volume":"346 mL","honeyWeight":"Confirm with actual honey density and fill level","neck":"31-400","closure":"Yellow PP hinged flip-top dispensing cap; ask us about liner requirements","image":"/assets/honey-gallery/346ml-semi-transparent-pe-honey-squeeze-bottle-yellow-flip-top-cap/full.webp","imageKind":"Dimensioned product image; confirm the approved bottle and complete closure with a physical sample","specId":"YGS-SPP1468-346"}],
+    "closure": "Yellow PP hinged flip-top dispensing cap; ask us about liner requirements",
     "imageKind": "Dimensioned product image; confirm the approved bottle and complete closure with a physical sample",
-    "specNotes": "Water and brimful capacities are volume references. No honey net weight is stated on the source specification. Confirm saleable net weight, complete 31-400 fit, outlet flow, cap retention, leakage, filling temperature, decoration and transport performance with the intended honey or sauce and an approved assembled sample. MOQ is confirmed with quotation."
+    "specNotes": "We measure the 346 mL capacity of YGS-SPP1468 with water. Filled to the brim, the bottle holds about 355 mL. To check your net fill weight, weigh an empty sample and then weigh it again after filling it at your usual temperature. Leave the same amount of space under the cap as you would in production. Squeeze a filled sample to check how easily the product flows and how cleanly it stops. Check the cap for leaks and tell us if you need a liner. We’ll confirm the minimum order in your quote."
   },
   {
     "slug": "247ml-clear-pet-inverted-honey-squeeze-bottle-gold-silicone-valve-cap",
@@ -1201,32 +1201,32 @@
     "material": "PET",
     "image": "/assets/honey-gallery/247ml-clear-pet-inverted-honey-squeeze-bottle-gold-silicone-valve-cap/full.webp",
     "categories": ["plastic", "squeeze", "inverted"],
-    "description": "Model YGS-SPP1230 is a compact 247 mL clear PET inverted honey squeeze bottle supplied with a deep-gold PP stand-up cap and silicone dispensing valve. The cap-down pack keeps honey ready at the outlet, while valve flow, fit, decoration and export packing are confirmed as one assembled specification.",
+    "description": "Our 247 mL inverted PET honey bottle stands on a deep-gold cap with a silicone valve. Storing the bottle cap-down keeps honey near the outlet.",
     "volume": "247 mL",
     "honeyWeight": "Confirm with actual honey density and fill level",
     "neck": "28 mm finish reference",
     "gallery": [],
-    "variants": [{"model":"YGS-SPP1230","volume":"247 mL","honeyWeight":"Confirm with actual honey density and fill level","neck":"28 mm finish reference","closure":"Deep-gold PP stand-up cap with silicone dispensing valve; no separate liner recorded","image":"/assets/honey-gallery/247ml-clear-pet-inverted-honey-squeeze-bottle-gold-silicone-valve-cap/full.webp","imageKind":"Dimensioned product image; confirm the approved bottle and complete valve closure with a physical sample","specId":"YGS-SPP1230-247"}],
-    "closure": "Deep-gold PP stand-up cap with silicone dispensing valve; no separate liner recorded",
+    "variants": [{"model":"YGS-SPP1230","volume":"247 mL","honeyWeight":"Confirm with actual honey density and fill level","neck":"28 mm finish reference","closure":"Deep-gold PP stand-up cap with silicone dispensing valve; ask us about liner requirements","image":"/assets/honey-gallery/247ml-clear-pet-inverted-honey-squeeze-bottle-gold-silicone-valve-cap/full.webp","imageKind":"Dimensioned product image; confirm the approved bottle and complete valve closure with a physical sample","specId":"YGS-SPP1230-247"}],
+    "closure": "Deep-gold PP stand-up cap with silicone dispensing valve; ask us about liner requirements",
     "imageKind": "Dimensioned product image; confirm the approved bottle and complete valve closure with a physical sample",
-    "specNotes": "Water and brimful capacities are volume references. No honey net weight is stated on the source specification. Confirm the saleable net weight, complete 28 mm fit, silicone-valve specification, dispensing flow, cap retention, leakage, inversion stability, filling temperature and decoration with the intended honey and approved assembled sample."
+    "specNotes": "We measure the 247 mL capacity of YGS-SPP1230 with water. Filled to the brim, the bottle holds about 255 mL. To check your net fill weight, weigh an empty sample and then weigh it again after filling it at your usual temperature. Leave the same amount of space under the cap as you would in production. We’ll check the 28 mm neck and the wide stand-up cap together. Confirm the fit on a sample before setting up your filling line. Our indicative minimum is 5,000 sets."
   },
   {
     "slug": "183ml-clear-pet-honey-squeeze-bottle-red-silicone-valve-flip-top-cap",
-    "title": "183 mL Clear PET Honey Squeeze Bottle with Red Silicone Valve Flip-Top Cap",
+    "title": "183 mL Clear PET Honey Squeeze Bottle with Red Flip-Top Cap and Optional Silicone Valve",
     "model": "A72",
     "material": "PET",
     "image": "/assets/honey-gallery/183ml-clear-pet-honey-squeeze-bottle-red-silicone-valve-flip-top-cap/full.webp",
     "categories": ["plastic", "squeeze"],
-    "description": "Model A72 is a compact 183 mL clear PET honey squeeze bottle paired with a red PP flip-top dispensing cap and optional silicone valve. It suits approximately 250 g reference honey fills and supports selectable liner, decoration and export-packing routes.",
+    "description": "Our 183 mL PET honey squeeze bottle has a red flip-top cap and an optional silicone valve. Tell us whether you want the valve included in your sample and quote.",
     "volume": "183 mL",
     "honeyWeight": "Approx. 250 g reference fill",
     "neck": "42-400",
     "gallery": [],
-    "variants": [{"model":"A72","volume":"183 mL","honeyWeight":"Approx. 250 g reference fill","neck":"42-400","closure":"Red PP flip-top dispensing cap with optional silicone valve; select and validate one liner route","image":"/assets/honey-gallery/183ml-clear-pet-honey-squeeze-bottle-red-silicone-valve-flip-top-cap/full.webp","imageKind":"Dimensioned product image; confirm the approved bottle, optional valve and complete closure assembly","specId":"A72-183"}],
-    "closure": "Red PP flip-top dispensing cap with optional silicone valve; select and validate one liner route",
+    "variants": [{"model":"A72","volume":"183 mL","honeyWeight":"Approx. 250 g reference fill","neck":"42-400","closure":"Red PP flip-top dispensing cap with optional silicone valve; select and validate one liner option","image":"/assets/honey-gallery/183ml-clear-pet-honey-squeeze-bottle-red-silicone-valve-flip-top-cap/full.webp","imageKind":"Dimensioned product image; confirm the approved bottle, optional valve and complete closure assembly","specId":"A72-183"}],
+    "closure": "Red PP flip-top dispensing cap with optional silicone valve; select and validate one liner option",
     "imageKind": "Dimensioned product image; confirm the approved bottle, optional valve and complete closure assembly",
-    "specNotes": "Water and brimful capacities are volume references. Confirm the saleable honey net weight, complete 42-400 fit, silicone-valve requirement, dispensing flow, selected liner, leakage, filling temperature and decoration with the intended honey and approved assembled sample."
+    "specNotes": "We measure the 183 mL capacity of A72 with water. Filled to the brim, the bottle holds about 200 mL. Allow about 250 g of honey as a guide. Your actual fill weight depends on honey density, filling temperature and the space you leave under the cap. We’ll match the 42-400 neck to your chosen cap. Test how easily the valve opens and how well it seals after dispensing. Our indicative minimum is 5,000 sets."
   },
   {
     "slug": "357ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap",
@@ -1235,15 +1235,15 @@
     "material": "PET",
     "image": "/assets/honey-gallery/357ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap/full.webp",
     "categories": ["plastic", "squeeze"],
-    "description": "Model A53 is a straight-sided 357 mL clear PET honey squeeze bottle paired with a yellow PP pointed-nozzle cap. It suits approximately 500 g reference honey fills and supports GZ-26 or GZ-62 closure, selectable liner, decoration and export-packing routes.",
+    "description": "We offer two yellow nozzle caps for our 357 mL clear PET honey squeeze bottle. Compare the GZ-26 with the smaller GZ-62 to choose the flow you prefer.",
     "volume": "357 mL",
     "honeyWeight": "Approx. 500 g reference fill",
     "neck": "38 mm finish reference",
     "gallery": [],
-    "variants": [{"model":"A53","volume":"357 mL","honeyWeight":"Approx. 500 g reference fill","neck":"38 mm finish reference","closure":"Yellow GZ-26 or GZ-62 pointed-nozzle cap; select and validate one liner route","image":"/assets/honey-gallery/357ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap/full.webp","imageKind":"Dimensioned product image; complete pack and label area require sample approval","specId":"A53-357"}],
-    "closure": "Yellow GZ-26 or GZ-62 pointed-nozzle cap; select and validate one liner route",
+    "variants": [{"model":"A53","volume":"357 mL","honeyWeight":"Approx. 500 g reference fill","neck":"38 mm finish reference","closure":"Yellow GZ-26 or GZ-62 pointed-nozzle cap; select and validate one liner option","image":"/assets/honey-gallery/357ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap/full.webp","imageKind":"Dimensioned product image; complete pack and label area require sample approval","specId":"A53-357"}],
+    "closure": "Yellow GZ-26 or GZ-62 pointed-nozzle cap; select and validate one liner option",
     "imageKind": "Dimensioned product image; complete pack and label area require sample approval",
-    "specNotes": "Capacity and honey weight are references. Confirm the complete physical bottle, finish, selected liner and pointed-nozzle closure assembly. Validate outlet flow, cap retention, leakage, filling temperature, decoration and transport before production."
+    "specNotes": "We measure the 357 mL capacity of A53 with water. Filled to the brim, the bottle holds about 386 mL. Allow about 500 g of honey as a guide. Your actual fill weight depends on honey density, filling temperature and the space you leave under the cap. We’ll check the 38 mm neck with your chosen nozzle. Use a filled sample to check the flow and seal. Our indicative minimum is 5,000 sets."
   },
   {
     "slug": "290ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap",
@@ -1252,15 +1252,15 @@
     "material": "PET",
     "image": "/assets/honey-gallery/290ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap/full.webp",
     "categories": ["plastic", "squeeze"],
-    "description": "Model A26 is a tapered 290 mL clear PET honey squeeze bottle paired with a yellow PP GZ-43 pointed-nozzle cap and transparent protective overcap. It suits approximately 400 g reference honey fills and supports selectable liner, decoration and export-packing routes.",
+    "description": "Our 290 mL clear PET honey squeeze bottle has a yellow GZ-43 pointed nozzle. A clear cover protects the tip between uses.",
     "volume": "290 mL",
     "honeyWeight": "Approx. 400 g reference fill",
     "neck": "30 mm finish reference",
     "gallery": [],
-    "variants": [{"model":"A26","volume":"290 mL","honeyWeight":"Approx. 400 g reference fill","neck":"30 mm finish reference","closure":"Yellow GZ-43 pointed-nozzle cap with transparent overcap; select and validate one liner route","image":"/assets/honey-gallery/290ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap/full.webp","imageKind":"Dimensioned product image; complete pack and label area require sample approval","specId":"A26-290"}],
-    "closure": "Yellow GZ-43 pointed-nozzle cap with transparent overcap; select and validate one liner route",
+    "variants": [{"model":"A26","volume":"290 mL","honeyWeight":"Approx. 400 g reference fill","neck":"30 mm finish reference","closure":"Yellow GZ-43 pointed-nozzle cap with transparent overcap; select and validate one liner option","image":"/assets/honey-gallery/290ml-clear-pet-honey-squeeze-bottle-yellow-pointed-nozzle-cap/full.webp","imageKind":"Dimensioned product image; complete pack and label area require sample approval","specId":"A26-290"}],
+    "closure": "Yellow GZ-43 pointed-nozzle cap with transparent overcap; select and validate one liner option",
     "imageKind": "Dimensioned product image; complete pack and label area require sample approval",
-    "specNotes": "Capacity and honey weight are references. The source records a 30 mm finish and 30/33.5 mm neck diameters but also includes a conflicting 26 mm opening note; confirm the complete physical assembly. Validate outlet flow, cap retention, selected liner, leakage, filling temperature, decoration and transport before production."
+    "specNotes": "We measure the 290 mL capacity of A26 with water. Filled to the brim, the bottle holds about 300 mL. Allow about 400 g of honey as a guide. Your actual fill weight depends on honey density, filling temperature and the space you leave under the cap. The nominal finish is 30 mm. We’ll verify the actual opening and thread fit with the GZ-43 cap before you order. Our indicative minimum is 5,000 sets."
   },
   {
     "slug": "952ml-clear-pet-honey-bottle-yellow-wide-dispensing-cap",
@@ -1269,15 +1269,15 @@
     "material": "PET",
     "image": "/assets/honey-gallery/952ml-clear-pet-honey-bottle-yellow-wide-dispensing-cap/full.webp",
     "categories": ["plastic", "squeeze"],
-    "description": "Model KH-2 is a barrel-profile 952 mL clear PET honey bottle paired with a wide yellow PP GZ-131 dispensing cap. It suits approximately 1.3 kg reference honey fills, but the source sheet identifies it as a Becky private-mould pack that is not available for standard sale.",
+    "description": "Our 952 mL PET honey bottle with a wide yellow dispensing cap requires written authorisation. KH-2 uses a private mould and is not for general sale.",
     "volume": "952 mL",
     "honeyWeight": "Approx. 1.3 kg reference fill",
     "neck": "62 mm finish reference",
     "gallery": [],
-    "variants": [{"model":"KH-2","volume":"952 mL","honeyWeight":"Approx. 1.3 kg reference fill","neck":"62 mm finish reference","closure":"Yellow GZ-131 wide dispensing cap; select and validate the 63 mm liner route","image":"/assets/honey-gallery/952ml-clear-pet-honey-bottle-yellow-wide-dispensing-cap/full.webp","imageKind":"Dimensioned product image; restricted Becky private-mould model, confirm availability or an open-sale alternative","specId":"KH-2-952"}],
-    "closure": "Yellow GZ-131 wide dispensing cap; select and validate the 63 mm liner route",
+    "variants": [{"model":"KH-2","volume":"952 mL","honeyWeight":"Approx. 1.3 kg reference fill","neck":"62 mm finish reference","closure":"Yellow GZ-131 wide dispensing cap; select and validate the 63 mm liner option","image":"/assets/honey-gallery/952ml-clear-pet-honey-bottle-yellow-wide-dispensing-cap/full.webp","imageKind":"Dimensioned product image; restricted Becky private-mould model, confirm availability or an open-sale alternative","specId":"KH-2-952"}],
+    "closure": "Yellow GZ-131 wide dispensing cap; select and validate the 63 mm liner option",
     "imageKind": "Dimensioned product image; restricted Becky private-mould model, confirm availability or an open-sale alternative",
-    "specNotes": "The source sheet marks this Becky private-mould model as not available for standard sale. Confirm whether supply is authorised or request an open-sale alternative. Capacity and honey weight are references; any approved route still requires complete finish, outlet flow, selected liner, cap retention, leakage, filling-temperature, decoration and transport validation."
+    "specNotes": "Our 952 mL PET honey bottle with a wide yellow dispensing cap requires written authorisation. KH-2 uses a private mould and is not for general sale. We measure the 952 mL capacity of KH-2 with water. Filled to the brim, the bottle holds about 1,014 mL. Allow about 1.3 kg of honey as a guide. Your actual fill weight depends on honey density, filling temperature and the space you leave under the cap. We’ll confirm the 62 mm finish and test the fit of the wide cap on an authorised sample. Our indicative minimum is 5,000 sets, subject to written authorisation."
   },
   {
     "slug": "730ml-clear-pet-inverted-honey-squeeze-bottle-white-silicone-valve-cap",
@@ -1286,15 +1286,15 @@
     "material": "PET",
     "image": "/assets/honey-gallery/730ml-clear-pet-inverted-honey-squeeze-bottle-white-silicone-valve-cap/full.webp",
     "categories": ["plastic", "squeeze", "inverted"],
-    "description": "Model G-113 is a ribbed 730 mL clear PET inverted honey squeeze bottle paired with a wide white or black PP stand-up cap and silicone dispensing valve. It suits approximately 1 kg reference honey fills, but the source sheet identifies it as a private-mould pack that is not available for standard sale.",
+    "description": "Our 730 mL inverted PET honey bottle with a silicone valve requires written authorisation. G-113 uses a private mould and is not for general sale.",
     "volume": "730 mL",
     "honeyWeight": "Approx. 1 kg reference fill",
     "neck": "42 mm finish reference",
     "gallery": [],
-    "variants": [{"model":"G-113","volume":"730 mL","honeyWeight":"Approx. 1 kg reference fill","neck":"42 mm finish reference","closure":"White or black PP stand-up cap with silicone dispensing valve; no separate liner recorded","image":"/assets/honey-gallery/730ml-clear-pet-inverted-honey-squeeze-bottle-white-silicone-valve-cap/full.webp","imageKind":"Dimensioned product image; restricted private-mould model, confirm availability or an open-sale alternative","specId":"G-113-730"}],
-    "closure": "White or black PP stand-up cap with silicone dispensing valve; no separate liner recorded",
+    "variants": [{"model":"G-113","volume":"730 mL","honeyWeight":"Approx. 1 kg reference fill","neck":"42 mm finish reference","closure":"White or black PP stand-up cap with silicone dispensing valve; ask us about liner requirements","image":"/assets/honey-gallery/730ml-clear-pet-inverted-honey-squeeze-bottle-white-silicone-valve-cap/full.webp","imageKind":"Dimensioned product image; restricted private-mould model, confirm availability or an open-sale alternative","specId":"G-113-730"}],
+    "closure": "White or black PP stand-up cap with silicone dispensing valve; ask us about liner requirements",
     "imageKind": "Dimensioned product image; restricted private-mould model, confirm availability or an open-sale alternative",
-    "specNotes": "The source sheet marks this private-mould model as not available for standard sale. Confirm whether supply is authorised or request an open-sale alternative. Capacity and honey weight are references; any approved route still requires complete finish, silicone-valve flow, cap retention, leakage, filling-temperature, decoration and transport validation."
+    "specNotes": "Our 730 mL inverted PET honey bottle with a silicone valve requires written authorisation. G-113 uses a private mould and is not for general sale. We measure the 730 mL capacity of G-113 with water. Filled to the brim, the bottle holds about 746 mL. Allow about 1 kg of honey as a guide. Your actual fill weight depends on honey density, filling temperature and the space you leave under the cap. We’ll check the 42 mm finish with the wide valve cap. Test the filled sample upside down for stability and leaks. Ask us about liner requirements. Our indicative minimum is 5,000 sets, subject to written authorisation."
   },
   {
     "slug": "729ml-clear-pet-inverted-honey-squeeze-bottle-red-stand-up-flip-top-cap",

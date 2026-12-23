@@ -85,7 +85,22 @@ export default function CompanyPage({slug}:{slug:string}){return <><VisualHero s
   href="/custom-honey-packaging/"
   link="Explore custom honey packaging"
 /><ProjectTeam/><DocumentProof about/><OrderJourney about title="How We Handle Your Honey Packaging Order"/></>}
-{slug==='factory'&&<><div id="explore"><FactoryEvidence/></div><ImageBand label="FROM DRAWING TO SAMPLE" title="How We Develop a Custom Plastic Bottle" text="For a new plastic format, our product team develops the drawing around the shape, size, neck finish and matched cap. We then prepare the sample for your approval." image="bear-g05-open" alt="Open honey bear bottle showing flip-top closure and bottle profile" items={['Set the overall dimensions and intended fill level','Develop the neck specification with the assembled closure','Define the label panel, material and color reference','Show tooling cost, ownership and sample stages in our quote']} href="/custom-honey-packaging/" link="See our custom packaging options"/><OrderJourney/><PackingSupport/></>}
+{slug==='factory'&&<><div id="explore"><FactoryEvidence/></div><ImageBand
+  label="FROM SKETCH TO SAMPLE"
+  title="How We Design Your Custom Honey Bottle"
+  text="Send us a sketch or a bottle you like. We’ll draw up a design for your filling line and show you where your label will fit. Once you approve the design, we’ll make the mold and prepare samples for you to try with your honey."
+  responsiveSquare
+  image="/assets/honey/custom-honey-bear-bottle-sample-and-sketch"
+  alt="Empty honey bear bottle with a yellow flip-top cap beside a pencil sketch of the same design"
+  items={[
+    'We size the bottle for your target honey weight and fill level.',
+    'We design the bottle neck to fit your chosen cap.',
+    'We confirm the label dimensions, plastic type and color with you.',
+    'Our quote covers mold costs, ownership and the sampling schedule.'
+  ]}
+  href="/custom-honey-packaging/"
+  link="Explore custom honey packaging"
+/><OrderJourney/><PackingSupport/></>}
 {slug==='quality'&&<><QualityChecks/><PPWRReports/><DocumentProof includePPWR={false}/><QualityLibrary/><ImageBand
   label="SAMPLE TESTING"
   title="Try Our Bottles with Your Honey"

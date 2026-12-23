@@ -52,8 +52,8 @@ const keyBenefits = [
   "Wide opening supports filling and spoon access",
   "Matched tamper-evident closure provides a visible first-open feature",
   "Straight 63 mm body gives a practical area for labels and decoration",
-  "White and black cap directions support different brand presentations",
-  "Multiple 57 mm liner routes can be evaluated with the actual honey",
+  "Choose a white or black cap",
+  "Compare three 57 mm liners with your honey",
   "Carton and container-loading references support export planning",
 ] as const;
 
@@ -61,7 +61,7 @@ const quotationDetails = [
   "Target net weight and honey type",
   "Order quantity",
   "Filling temperature and production-line details",
-  "Preferred cap colour and liner route",
+  "Preferred cap colour and liner type",
   "Label or decoration method",
   "Destination port and delivery requirements",
 ] as const;
@@ -80,7 +80,7 @@ export default function PetHoneyJar180Detail() {
               <section>
                 <h2 id="fd95-specifications-heading">Product Specifications</h2>
                 <p>Model FD-95 combines a clear 180 mL PET honey jar with a matched wide-mouth tamper-evident PE cap and selected 57 mm liner. Its compact cylindrical profile keeps the honey visible and provides a clean surface for labels, silk-screen printing or other decoration.</p>
-                <p>The jar holds 180 mL of water to its stated capacity and 220 mL when filled to the brim. It is a practical starting point for an approximately 250 g honey pack, but the final saleable net weight must be confirmed with the intended honey, filling temperature, headspace and approved fill level.</p>
+                <p>We measure capacity with water. This jar holds 180 mL at the nominal fill level and about 220 mL to the brim. For honey, start with about 250 g. Use your own honey at your usual filling temperature to check the net weight and headspace.</p>
                 <p>We coordinate the jar, cap and liner as one pack so the thread fit, seal, tamper-evident feature and packing arrangement can be checked before production.</p>
               </section>
 
@@ -97,19 +97,19 @@ export default function PetHoneyJar180Detail() {
 
               <section>
                 <h3>Tamper-Evident Cap and Liner Options</h3>
-                <p>The standard route uses the GZ-89 wide-mouth tamper-evident PE cap, available in white or black. A selected aluminium-cap direction can also be reviewed when a metallic presentation is required.</p>
-                <p>Recorded liner options include a compression liner, foamed aluminium-foil liner and paperboard-backed aluminium-foil liner in the 57 mm size. The liner must be selected and tested with the actual honey, filling process, closure application and required shelf life. The visible tamper-evident feature does not replace seal-integrity and leakage testing.</p>
+                <p>We offer the GZ-89 tamper-evident PE cap in white or black. If you prefer an aluminium cap, ask us to check compatibility with your jar.</p>
+                <p>We can help you compare three 57 mm liners. Choose a compression liner, a foamed aluminium foil liner or a paperboard-backed aluminium foil liner. Test your choice with your honey and sealing equipment.</p>
               </section>
 
               <section>
                 <h3>Clear PET Jar</h3>
                 <p>The 21.5 g PET jar is clear and lightweight. Its 78 mm jar height, 63 mm body diameter and 80 mm assembled height create a compact pack that is easy to handle, case-pack and present on shelf.</p>
-                <p>This jar is not intended for hot filling. Keep machine filling at or below <strong>60°C / 140°F</strong>. The recorded maximum jar-temperature reference is approximately <strong>67°C / 153°F</strong>. Empty PET jars should be protected from prolonged direct sunlight and temperatures above approximately 35°C / 95°F.</p>
+                <p>This jar is not intended for hot filling. Keep machine filling at or below <strong>60°C / 140°F</strong>. The maximum jar temperature is approximately <strong>67°C / 153°F</strong>. Empty PET jars should be protected from prolonged direct sunlight and temperatures above approximately 35°C / 95°F.</p>
               </section>
 
               <section>
                 <h3>Labels and Custom Decoration</h3>
-                <p>The maximum reference label area is 40 mm long × 45 mm high. Available decoration routes include pressure-sensitive labels, silk-screen printing, heat-transfer decoration and shrink sleeves. Jar and cap colours can also be reviewed against order quantity and production feasibility.</p>
+                <p>The maximum label area is 40 mm long × 45 mm high. We can discuss labels, screen printing, heat transfers and shrink sleeves. Tell us your order quantity so we can check custom colour options.</p>
                 <p>Artwork dimensions, label position and adhesion should be approved on a current production sample before bulk printing.</p>
               </section>
 
@@ -126,7 +126,7 @@ export default function PetHoneyJar180Detail() {
               </section>
 
               <div className="a71-detail-cta" id="ordering">
-                <p>Send us your honey, target fill, cap colour, decoration and destination details, and we will prepare the FD-95 sample and quotation around the complete pack.</p>
+                <p>For a quote or a FD-95 sample, send us your target fill weight, preferred cap, order quantity and delivery destination.</p>
                 <div>
                   <a href="#product-inquiry">Request a Quote</a>
                   <a href="#product-inquiry">Request a Sample</a>

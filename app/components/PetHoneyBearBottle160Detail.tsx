@@ -53,7 +53,7 @@ const keyBenefits = [
   "Hinged flip-top cap supports convenient, reclosable dispensing",
   "37-400 neck is coordinated with the cap and 37 mm liner",
   "Small footprint suits gift sets, market stalls and retail shelves",
-  "Label, printing and colour-customisation routes are available",
+  "Ask us about labels, printing and custom colours",
   "Carton and container-loading references support export planning",
 ] as const;
 
@@ -61,7 +61,7 @@ const quotationDetails = [
   "Target net weight, honey type and expected viscosity",
   "Order quantity",
   "Filling temperature and production-line details",
-  "Preferred cap colour and liner route",
+  "Preferred cap colour and liner type",
   "Label or decoration method",
   "Destination port and delivery requirements",
 ] as const;
@@ -76,7 +76,7 @@ export default function PetHoneyBearBottle160Detail() {
             <section>
               <h2 id="g02-specifications-heading">Product Specifications</h2>
               <p>Model G-02 combines a clear 160 mL PET bear bottle with a matched yellow PP flip-top cap and Ø37 mm foamed induction liner. The moulded character shape makes the pack easy to recognise as honey, while the compact format is practical for farmers’ markets, gift selections and retail shelves.</p>
-              <p>The bottle holds 160 mL of water to its stated capacity and 170 mL when filled to the brim. Approximately 225 g is a useful reference honey fill, but the final saleable net weight must be confirmed with the intended honey, filling temperature, headspace and approved fill level.</p>
+              <p>We measure capacity with water. This bottle holds 160 mL at the nominal fill level and about 170 mL to the brim. For honey, start with about 225 g. Use your own honey at your usual filling temperature to check the net weight and headspace.</p>
               <p>We coordinate the bottle, cap and liner as one pack so the thread fit, seal, dispensing action and packing arrangement can be checked before production.</p>
             </section>
             <section><h3>Key Benefits</h3><ul>{keyBenefits.map((benefit)=><li key={benefit}>{benefit}</li>)}</ul></section>
@@ -87,17 +87,17 @@ export default function PetHoneyBearBottle160Detail() {
             </section>
             <section>
               <h3>Matched Flip-Top Cap and Induction Liner</h3>
-              <p>The standard closure is a yellow PP hinged flip-top cap, measuring approximately 40 mm in diameter and 21.4 mm high. White is also recorded as a standard colour direction. The cap opens for dispensing and closes over the outlet for everyday reclosure.</p>
-              <p>A Ø37 mm foamed aluminium induction liner is the recorded sealing route. Induction settings, cap application and seal integrity must be established with the actual bottle, cap, liner and honey. Test flow, cutoff, reclosure and leakage under realistic use and transport conditions.</p>
+              <p>We offer yellow and white PP flip-top caps for the 37-400 neck. The cap measures about 40 mm across and 21.4 mm high.</p>
+              <p>We supply a 37 mm foamed aluminium induction liner. Test the capping torque and induction settings on your line, then check the seal on a filled sample.</p>
             </section>
             <section>
               <h3>Clear PET Bottle</h3>
               <p>The 22.6 g clear PET bottle displays the colour of the honey while remaining lightweight for packing and transport. Its bottle height is 115.6 mm, and the assembled pack is approximately 126 mm high.</p>
-              <p>This bottle is not intended for hot filling. Keep machine filling at or below <strong>60°C / 140°F</strong>. The recorded maximum bottle-temperature reference is approximately <strong>67°C / 153°F</strong>. Protect empty PET bottles from prolonged direct sunlight and temperatures above approximately 35°C / 95°F.</p>
+              <p>This bottle is not intended for hot filling. Keep machine filling at or below <strong>60°C / 140°F</strong>. The maximum bottle temperature is approximately <strong>67°C / 153°F</strong>. Protect empty PET bottles from prolonged direct sunlight and temperatures above approximately 35°C / 95°F.</p>
             </section>
             <section>
               <h3>Labels and Custom Decoration</h3>
-              <p>The maximum reference label area is 35 mm long × 40 mm high. Available decoration routes include pressure-sensitive labels, silk-screen printing, heat-transfer decoration and shrink sleeves. Bottle and cap colours can also be reviewed against order quantity and production feasibility.</p>
+              <p>The maximum label area is 35 mm long × 40 mm high. We can discuss labels, screen printing, heat transfers and shrink sleeves. Tell us your order quantity so we can check custom colour options.</p>
               <p>Approve artwork dimensions, label position, adhesion and barcode scanning on a current production sample before bulk printing.</p>
             </section>
             <section>
@@ -109,7 +109,7 @@ export default function PetHoneyBearBottle160Detail() {
               <h3>Confirm the Filled Pack Before Production</h3>
               <p>We recommend approving the bottle, cap, liner and decoration as one filled pack. The trial should cover net weight, headspace, squeeze force, flow, clean cutoff, reclosure, seal integrity, label adhesion, storage and transport. Dimensions, capacities and component weights may have normal manufacturing tolerances.</p>
             </section>
-            <div className="a71-detail-cta" id="ordering"><p>Send us your honey, target fill, cap colour, decoration and destination details, and we will prepare the G-02 sample and quotation around the complete pack.</p><div><a href="#product-inquiry">Request a Quote</a><a href="#product-inquiry">Request a Sample</a><a href="#product-inquiry">Ask About the Cap</a><a href="#product-inquiry">Discuss Labels and Packing</a></div></div>
+            <div className="a71-detail-cta" id="ordering"><p>For a quote or a G-02 sample, send us your target fill weight, preferred cap, order quantity and delivery destination.</p><div><a href="#product-inquiry">Request a Quote</a><a href="#product-inquiry">Request a Sample</a><a href="#product-inquiry">Ask About the Cap</a><a href="#product-inquiry">Discuss Labels and Packing</a></div></div>
           </article>
           <aside className="a71-additional-information" aria-labelledby="g02-additional-heading"><h2 id="g02-additional-heading">Additional Information</h2><div className="a71-spec-table-wrap"><table><tbody>{additionalInformation.map(([label,value])=><tr key={label}><th scope="row">{label}</th><td>{value}</td></tr>)}</tbody></table></div></aside>
         </div>

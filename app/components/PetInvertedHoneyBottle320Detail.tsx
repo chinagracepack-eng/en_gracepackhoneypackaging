@@ -43,7 +43,7 @@ const additionalInformation = [
   ["Closure Dimensions", "Approximately 65 mm × 30 mm"],
   ["Closure Style", "Stand-up cap with silicone dispensing valve"],
   ["Standard Closure Colour", "Black"],
-  ["Liner", "No separate liner recorded"],
+  ["Liner", "Ask us to confirm whether a separate liner is needed."],
   ["Maximum Reference Label Area", "46.67 mm L × 75.83 mm H"],
   ["Recommended Contents", "Honey and other high-viscosity liquids"],
   ["Recommended Filling Temperature", "Below 60°C / 140°F"],
@@ -89,7 +89,7 @@ export default function PetInvertedHoneyBottle320Detail() {
             <section>
               <h2 id="g104-specifications-heading">Product Specifications</h2>
               <p>Model G-104 combines a clear 320 mL PET inverted honey squeeze bottle with a matched black PP stand-up cap and silicone dispensing valve. The cap-down format keeps viscous honey close to the outlet, while the clear body shows the product colour and remaining quantity.</p>
-              <p>The stated 320 mL capacity is measured with water; brimful capacity is approximately 330 mL. A reference honey fill is approximately 450 g, but the final saleable net weight must be confirmed with the customer&apos;s honey density, temperature, headspace and approved fill level.</p>
+              <p>We measure capacity with water. This bottle holds 320 mL at the nominal fill level and about 330 mL to the brim. For honey, start with about 450 g. Use your own honey at your usual filling temperature to check the net weight and headspace.</p>
             </section>
             <section><h3>Key Benefits</h3><ul>{keyBenefits.map((benefit)=><li key={benefit}>{benefit}</li>)}</ul></section>
             <section>
@@ -99,17 +99,17 @@ export default function PetInvertedHoneyBottle320Detail() {
             </section>
             <section>
               <h3>Matched Stand-Up Valve Cap</h3>
-              <p>The recorded closure is a black PP supporting cap with a silicone dispensing valve, approximately 65 mm × 30 mm. It is matched to the bottle&apos;s 28-400 neck and is supplied without a separately recorded liner.</p>
+              <p>We fit a black PP stand-up cap with a silicone valve to the 28-400 neck. The cap measures approximately 65 × 30 mm. Ask us to confirm the sealing arrangement for your order.</p>
               <p>Approve the bottle, cap and valve as one assembly. Testing should cover cap application, inversion, standing stability, leakage, dispensing, reclosure, drop handling and transport vibration using the actual honey.</p>
             </section>
             <section>
               <h3>Clear PET and Temperature Limits</h3>
-              <p>The clear PET body weighs approximately 27 g and provides good product visibility. The product record recommends a filling temperature below <strong>60°C / 140°F</strong> and lists an approximate maximum bottle-temperature reference of <strong>67°C / 153°F</strong>.</p>
+              <p>The clear PET bottle weighs about 27 g. Keep the filling temperature below 60°C / 140°F. The maximum bottle temperature is approximately 67°C / 153°F.</p>
               <p>This bottle is not intended for hot filling. Avoid prolonged direct-sunlight exposure above approximately 35°C / 95°F, because excessive heat may deform the PET body. Validate the complete filled pack under the intended process and storage conditions.</p>
             </section>
             <section>
               <h3>Labels and Custom Decoration</h3>
-              <p>The maximum reference label area is approximately 46.67 mm long × 75.83 mm high. Available customization routes may include pressure-sensitive labels, silk-screen printing, heat-transfer decoration, shrink sleeves and selected bottle or cap colours.</p>
+              <p>The maximum label area is approximately 46.67 mm long × 75.83 mm high. We can discuss labels, screen printing, heat transfers and shrink sleeves. Tell us your order quantity so we can check custom colour options.</p>
               <p>Approve final artwork dimensions, label orientation and adhesion on a current production sample, including the cap-down display position, before bulk printing.</p>
             </section>
             <section>
@@ -121,7 +121,7 @@ export default function PetInvertedHoneyBottle320Detail() {
               <h3>Confirm the Complete Filled Pack</h3>
               <p>Approve the bottle, cap, silicone valve and decoration as one filled package. Trials should cover fill weight, headspace, squeeze performance, valve cut-off, cap-down leakage, standing stability, label adhesion, storage temperature and transportation. Dimensions, capacities and component weights may have normal manufacturing tolerances.</p>
             </section>
-            <div className="a71-detail-cta" id="ordering"><p>Tell us your honey viscosity, target fill, quantity, decoration and destination. We will confirm the complete G-104 bottle-and-valve-cap specification before sampling or production.</p><div><a href="#product-inquiry">Request a Quote</a><a href="#product-inquiry">Request a Sample</a><a href="#product-inquiry">Discuss Valve Performance</a><a href="#product-inquiry">Discuss Labels and Packing</a></div></div>
+            <div className="a71-detail-cta" id="ordering"><p>For a quote or a G-104 sample, send us your target fill weight, preferred cap, order quantity and delivery destination.</p><div><a href="#product-inquiry">Request a Quote</a><a href="#product-inquiry">Request a Sample</a><a href="#product-inquiry">Discuss Valve Performance</a><a href="#product-inquiry">Discuss Labels and Packing</a></div></div>
           </article>
           <aside className="a71-additional-information" aria-labelledby="g104-additional-heading"><h2 id="g104-additional-heading">Additional Information</h2><div className="a71-spec-table-wrap"><table><tbody>{additionalInformation.map(([label,value])=><tr key={label}><th scope="row">{label}</th><td>{value}</td></tr>)}</tbody></table></div></aside>
         </div>

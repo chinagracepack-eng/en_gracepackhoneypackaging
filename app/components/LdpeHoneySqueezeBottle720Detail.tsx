@@ -48,8 +48,8 @@ const additionalInformation = [
   ["Liner", "Ø37 mm foamed aluminium induction liner"],
   ["Maximum Reference Label Area", "265 mm L × 70 mm H"],
   ["Recommended Contents", "Honey and other high-viscosity liquids"],
-  ["Recorded Filling Temperature Limit", "Up to 120°C / 248°F; validate the full process"],
-  ["Recorded Bottle Temperature Limit", "Up to 120°C / 248°F"],
+  ["Filling Temperature Limit", "Up to 120°C / 248°F; validate the full process"],
+  ["Bottle Temperature Limit", "Up to 120°C / 248°F"],
   ["Bottle Case Pack", "144 pieces"],
   ["Bottle Case Dimensions", "73.5 × 46.5 × 49.5 cm"],
   ["Bottle Case Net / Gross Weight", "6.5 kg / 8 kg"],
@@ -68,7 +68,7 @@ const keyBenefits = [
   "Broad 84 mm body provides a generous wraparound label area",
   "37-400 neck is coordinated with the cap and 37 mm liner",
   "Hinged flip-top cap supports convenient reclosure",
-  "Recorded high-temperature data can be evaluated for the intended filling process",
+  "Check temperature limits with us before running a filling trial",
   "Carton and container-loading references support export planning",
 ] as const;
 
@@ -91,8 +91,8 @@ export default function LdpeHoneySqueezeBottle720Detail() {
             <section>
               <h2 id="g09-specifications-heading">Product Specifications</h2>
               <p>Model G-09 combines a natural 720 mL LDPE squeeze bottle with a matched yellow PP flip-top cap and Ø37 mm foamed induction liner. The flexible, semi-transparent body is designed for honey and other high-viscosity liquids, while its broad cylindrical shape provides a generous area for labels and decoration.</p>
-              <p>The bottle holds 720 mL of water to its stated capacity and 730 mL when filled to the brim. Honey net weight is not the same as water capacity, so the saleable fill must be confirmed with the intended honey, filling temperature, headspace and approved fill level.</p>
-              <p><strong>Supply note:</strong> G-09 is recorded as a restricted private-mould product and is not a standard open-sale item. We must confirm authorised availability before samples, artwork or production are planned. If it is unavailable, we can review comparable stock bottle formats for the same application.</p>
+              <p>We measure capacity with water. This bottle holds 720 mL at the nominal fill level and about 730 mL to the brim. Use your own honey at your usual filling temperature to check the net weight and headspace.</p>
+              <p>We need to verify your authorisation to use the G-09 mould before we arrange samples, prepare artwork or start production.</p>
             </section>
             <section><h3>Key Benefits</h3><ul>{keyBenefits.map((benefit)=><li key={benefit}>{benefit}</li>)}</ul></section>
             <section>
@@ -102,17 +102,17 @@ export default function LdpeHoneySqueezeBottle720Detail() {
             </section>
             <section>
               <h3>Matched Flip-Top Cap and Induction Liner</h3>
-              <p>The recorded closure is a yellow PP hinged flip-top cap, approximately 40 mm in diameter and 21.4 mm high. White is also recorded as a standard colour direction. The 37-400 neck, cap and Ø37 mm liner should be approved as one assembly.</p>
+              <p>We pair the 37-400 neck with a yellow or white PP flip-top cap and a 37 mm foamed induction liner. The cap measures about 40 mm across and 21.4 mm high.</p>
               <p>Establish closure application, induction settings and seal integrity using the actual bottle, cap, liner and contents. Testing should cover dispensing, reclosure, inversion, leakage and transport conditions.</p>
             </section>
             <section>
               <h3>Hot-Fill Process Validation</h3>
-              <p>The product record lists a machine-filling and bottle-temperature reference of up to <strong>120°C / 248°F</strong>. This figure is not a universal operating recommendation. Confirm the actual liquid temperature, contact time, line speed, capping sequence, cooling method, bottle deformation and seal performance under production conditions.</p>
+              <p>The 120°C / 248°F figure is an upper reference limit for the bottle and machine filling. It does not establish a suitable operating temperature for your line. Test your filling temperature, contact time, line speed, capping sequence and cooling method, then check the bottle shape and seal.</p>
               <p>Avoid excessive compression or weight stacking while the bottle is warm. Approve the complete filled pack only after temperature, dimensional recovery, leakage and shelf-life trials.</p>
             </section>
             <section>
               <h3>Labels and Custom Decoration</h3>
-              <p>The maximum reference label area is 265 mm long × 70 mm high. Available decoration routes include pressure-sensitive labels, silk-screen printing, heat-transfer decoration and shrink sleeves. Bottle and cap colours can be reviewed when mould access and production feasibility are confirmed.</p>
+              <p>The maximum label area is 265 mm long × 70 mm high. We can discuss labels, screen printing, heat transfers and shrink sleeves. Tell us your order quantity so we can check custom colour options.</p>
               <p>Approve artwork dimensions, label position, adhesion and barcode scanning on a current authorised production sample before bulk printing.</p>
             </section>
             <section>
@@ -124,7 +124,7 @@ export default function LdpeHoneySqueezeBottle720Detail() {
               <h3>Confirm the Complete Filled Pack</h3>
               <p>We recommend approving the bottle, cap, liner and decoration as one filled pack. The trial should cover fill weight, headspace, squeeze performance, cap fit, seal integrity, label adhesion, temperature exposure, cooling, storage and transport. Dimensions, capacities and component weights may have normal manufacturing tolerances.</p>
             </section>
-            <div className="a71-detail-cta" id="ordering"><p>Tell us the intended contents, fill process, quantity and destination. We will first confirm whether the restricted G-09 mould is available, then advise on sampling or a comparable stock alternative.</p><div><a href="#product-inquiry">Check Availability</a><a href="#product-inquiry">Ask for a Comparable Bottle</a><a href="#product-inquiry">Discuss Hot-Fill Testing</a><a href="#product-inquiry">Discuss Labels and Packing</a></div></div>
+            <div className="a71-detail-cta" id="ordering"><p>If you don’t have mould authorisation, send us your target fill weight, filling temperature and quantity. We’ll suggest a similar bottle for your application.</p><div><a href="#product-inquiry">Check Availability</a><a href="#product-inquiry">Ask for a Comparable Bottle</a><a href="#product-inquiry">Discuss Hot-Fill Testing</a><a href="#product-inquiry">Discuss Labels and Packing</a></div></div>
           </article>
           <aside className="a71-additional-information" aria-labelledby="g09-additional-heading"><h2 id="g09-additional-heading">Additional Information</h2><div className="a71-spec-table-wrap"><table><tbody>{additionalInformation.map(([label,value])=><tr key={label}><th scope="row">{label}</th><td>{value}</td></tr>)}</tbody></table></div></aside>
         </div>

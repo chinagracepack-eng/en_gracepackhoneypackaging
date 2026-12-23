@@ -59,7 +59,7 @@ const keyBenefits = [
   "Straight 58 mm body supports a generous label area",
   "38-410 neck is paired with the specified 37 mm closure",
   "Double-wall cap provides a defined tamper-evident format",
-  "Foamed induction liner supports the selected sealing route",
+  "We supply a 37 mm foamed induction liner",
   "Suitable for branded retail, foodservice and private-label honey packs",
 ] as const;
 
@@ -86,7 +86,7 @@ export default function PetHoneySqueezeBottle360Detail() {
               <section>
                 <h2 id="f001-specifications-heading">Product Specifications</h2>
                 <p>Model F-001 combines a clear 360 mL PET bottle with a matched 38-410 double-wall tamper-evident PP cap and foamed induction liner. The tall cylindrical body gives honey brands a generous label area and a compact shelf footprint for retail, breakfast service and foodservice packs.</p>
-                <p>The bottle holds 360 mL of water to its stated capacity and 380 mL when filled to the brim. It is suitable as a starting point for an approximately 500 g honey pack, but the final saleable net weight must be confirmed with the intended honey, filling temperature, headspace and approved fill level.</p>
+                <p>We measure capacity with water. This bottle holds 360 mL at the nominal fill level and about 380 mL to the brim. For honey, start with about 500 g. Use your own honey at your usual filling temperature to check the net weight and headspace.</p>
                 <p>We supply the bottle, cap and liner as one coordinated set so the thread fit, seal and dispensing performance can be checked together before production.</p>
               </section>
 
@@ -103,19 +103,19 @@ export default function PetHoneySqueezeBottle360Detail() {
 
               <section>
                 <h3>Double-Wall Tamper-Evident Cap and Liner</h3>
-                <p>The matched PP closure has a 37 mm double-wall tamper-evident format and a recorded outside diameter of 41.5 mm. The standard direction is clear, creating a coordinated appearance with the transparent PET bottle.</p>
-                <p>A Ø37 mm foamed induction liner is the recorded sealing route. Induction settings, closure application and seal integrity must be established with the actual bottle, cap, liner and honey. The approved filled sample becomes the practical reference for leakage checks, transport trials and repeat orders.</p>
+                <p>We fit a clear 37 mm double-wall tamper-evident PP cap to the 38-410 neck. The cap’s outside diameter is 41.5 mm.</p>
+                <p>We supply a 37 mm foamed induction liner. Test the capping torque and induction settings on your line, then check the seal on a filled sample.</p>
               </section>
 
               <section>
                 <h3>Clear PET Bottle</h3>
                 <p>The 30.5 g PET bottle is clear and lightweight. Its 58 mm body diameter, 149.7 mm shoulder height and 172 mm assembled height provide a tall format that can be guided through filling, labelling and packing equipment.</p>
-                <p>This bottle is not intended for hot filling. Keep the filling temperature at or below <strong>60°C / 140°F</strong>. The recorded maximum bottle-temperature reference is approximately <strong>67°C / 153°F</strong>. Empty PET bottles should also be protected from prolonged direct sunlight and temperatures above approximately 35°C / 95°F.</p>
+                <p>This bottle is not intended for hot filling. Keep the filling temperature at or below <strong>60°C / 140°F</strong>. The maximum bottle temperature is approximately <strong>67°C / 153°F</strong>. Empty PET bottles should also be protected from prolonged direct sunlight and temperatures above approximately 35°C / 95°F.</p>
               </section>
 
               <section>
                 <h3>Labels and Custom Decoration</h3>
-                <p>The maximum reference label area is 180 mm long × 120 mm high. Available decoration routes include pressure-sensitive labels, silk-screen printing, heat-transfer decoration and shrink sleeves. Bottle and cap colours can also be reviewed against order quantity and production feasibility.</p>
+                <p>The maximum label area is 180 mm long × 120 mm high. We can discuss labels, screen printing, heat transfers and shrink sleeves. Tell us your order quantity so we can check custom colour options.</p>
                 <p>Artwork dimensions, label position and adhesion should be approved on a current bottle sample before printing the production run.</p>
               </section>
 
@@ -132,7 +132,7 @@ export default function PetHoneySqueezeBottle360Detail() {
               </section>
 
               <div className="a71-detail-cta" id="ordering">
-                <p>Send us your honey, target fill, cap colour, decoration and destination details, and we will prepare the F-001 sample and quotation around the complete pack.</p>
+                <p>For a quote or a F-001 sample, send us your target fill weight, preferred cap, order quantity and delivery destination.</p>
                 <div>
                   <a href="#product-inquiry">Request a Quote</a>
                   <a href="#product-inquiry">Request a Sample</a>

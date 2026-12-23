@@ -50,7 +50,7 @@ const additionalInformation = [
   ["Assembled Profile", "Approximately 82 mm wide × 47 mm deep × 147 mm high"],
   ["Closure Dimensions", "Approximately 76 mm wide × 34 mm high"],
   ["Closure Style", "Yellow PP supporting stand-up cap for inverted presentation"],
-  ["Liner", "No separate liner recorded; confirm the complete sealing route"],
+  ["Liner", "Ask us to confirm the sealing options."],
   ["Maximum Label Area", "Approximately 43.61 mm wide × 90.4 mm high; confirm on a current sample"],
   ["Recommended Contents", "Honey and other high-viscosity liquids"],
   ["Recommended Filling Temperature", "Below 60°C / 140°F"],
@@ -72,9 +72,9 @@ const keyBenefits = [
   "Shallow oval body offers broad display faces and an easy-to-hold profile",
   "Wide yellow supporting closure forms a stable base for inverted presentation",
   "Clear PET presents the honey colour and remaining quantity",
-  "Matched bottle and cap route supports repeatable capping and filled-pack trials",
+  "Test the bottle and cap together on your filling line",
   "Custom label, printing, colour and shrink-sleeve options",
-  "Recorded export-carton and container-loading references support planning",
+  "We provide carton sizes and estimated container loads",
 ] as const;
 
 const quotationDetails = [
@@ -96,27 +96,27 @@ export default function OvalInvertedHoneyBottle360Detail() {
             <section>
               <h2 id="g12-specifications-heading">Product Specifications</h2>
               <p>Model G-12 is a 360 mL clear PET oval inverted honey bottle supplied with a matched yellow PP supporting stand-up cap. The cap-down format keeps high-viscosity honey close to the outlet, while the shallow oval body provides broad faces for branding and a comfortable squeeze profile.</p>
-              <p>The stated 360 mL capacity is measured with water; brimful capacity is approximately 367 mL. Approximately 500 g is a useful reference honey fill, but the final saleable net weight must be confirmed with the customer&apos;s honey density, temperature, headspace and approved fill level.</p>
+              <p>We measure capacity with water. This bottle holds 360 mL at the nominal fill level and about 367 mL to the brim. For honey, start with about 500 g. Use your own honey at your usual filling temperature to check the net weight and headspace.</p>
             </section>
             <section><h3>Key Benefits</h3><ul>{keyBenefits.map((benefit)=><li key={benefit}>{benefit}</li>)}</ul></section>
             <section>
               <h3>Compact Oval Cap-Down Format</h3>
               <p>The assembled G-12 is approximately 147 mm high, 82 mm wide and 47 mm deep. Its cap-down orientation uses gravity to keep honey near the outlet, supporting convenient dispensing while limiting the tall shelf profile of a conventional upright bottle.</p>
-              <p>The recorded maximum label area is approximately 43.61 mm wide × 90.4 mm high. Confirm the final label outline, orientation and barcode position on a current sample so the principal display panel reads correctly while the bottle stands on its cap.</p>
+              <p>The maximum label area is approximately 43.61 mm wide × 90.4 mm high. Confirm the final label outline, orientation and barcode position on a current sample so the principal display panel reads correctly while the bottle stands on its cap.</p>
             </section>
             <section>
               <h3>Yellow Supporting Stand-Up Cap</h3>
-              <p>The yellow PP closure is approximately 76 mm wide and 34 mm high, forming a broad base for inverted presentation. The recorded inner and outer diameters are approximately 73 mm and 75 mm, with a 28 mm bottle-neck reference.</p>
-              <p>No separate liner is recorded in the supplied specification. Confirm the exact outlet, any valve or seal, cap application, flow, clean cutoff, reclosure, standing stability and leakage performance with the complete filled pack.</p>
+              <p>The yellow PP closure is approximately 76 mm wide and 34 mm high, forming a broad base for inverted presentation. The inner and outer diameters are approximately 73 mm and 75 mm, with a 28 mm bottle-neck reference.</p>
+              <p>We’ll confirm the outlet, valve and sealing options with you. Test the filled bottle for stability and leaks when stored cap down. Check the flow, cutoff and cap fit after repeated use.</p>
             </section>
             <section>
               <h3>Clear PET and Temperature Limits</h3>
               <p>The clear PET bottle weighs approximately 30 g and presents the colour and clarity of the honey. Bottle height is approximately 140 mm, with a shoulder height of 127 mm and an assembled height of 147 mm.</p>
-              <p>This bottle is not intended for hot filling. Keep machine filling below <strong>60°C / 140°F</strong>. The recorded maximum bottle-temperature reference is approximately <strong>67°C / 153°F</strong>. Protect empty PET bottles from prolonged direct sunlight and temperatures above approximately 35°C / 95°F.</p>
+              <p>This bottle is not intended for hot filling. Keep machine filling below <strong>60°C / 140°F</strong>. The maximum bottle temperature is approximately <strong>67°C / 153°F</strong>. Protect empty PET bottles from prolonged direct sunlight and temperatures above approximately 35°C / 95°F.</p>
             </section>
             <section>
               <h3>Labels and Custom Decoration</h3>
-              <p>Customisation routes may include bottle or cap colours, labels, silk-screen printing, heat-transfer decoration and shrink sleeves. Approve colour standards, artwork dimensions, label position, adhesion and barcode scanning on a current assembled sample before bulk production.</p>
+              <p>Ask us about bottle and cap colours, labels, screen printing, heat transfers and shrink sleeves. Check label adhesion and barcode readability with the sample standing on its cap.</p>
             </section>
             <section>
               <h3>Carton Packing and Export Planning</h3>
@@ -127,7 +127,7 @@ export default function OvalInvertedHoneyBottle360Detail() {
               <h3>Confirm the Complete Filled Pack</h3>
               <p>Approve the bottle, closure and decoration as one filled package. Trials should cover net weight, headspace, squeeze force, flow, clean cutoff, reclosure, cap-down leakage, standing stability, label adhesion, storage and transport.</p>
             </section>
-            <div className="a71-detail-cta" id="ordering"><p>Tell us your honey viscosity, target fill, quantity, cap requirements, decoration and destination so we can confirm the complete G-12 pack.</p><div><a href="#product-inquiry">Request a Quote</a><a href="#product-inquiry">Request a Sample</a><a href="#product-inquiry">Discuss Closure Testing</a></div></div>
+            <div className="a71-detail-cta" id="ordering"><p>For a quote or a G-12 sample, send us your target fill weight, preferred cap, order quantity and delivery destination.</p><div><a href="#product-inquiry">Request a Quote</a><a href="#product-inquiry">Request a Sample</a><a href="#product-inquiry">Discuss Closure Testing</a></div></div>
           </article>
           <aside className="a71-additional-information" aria-labelledby="g12-additional-heading"><h2 id="g12-additional-heading">Additional Information</h2><div className="a71-spec-table-wrap"><table><tbody>{additionalInformation.map(([label,value])=><tr key={label}><th scope="row">{label}</th><td>{value}</td></tr>)}</tbody></table></div></aside>
         </div>

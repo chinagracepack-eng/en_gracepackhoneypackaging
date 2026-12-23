@@ -46,7 +46,22 @@ export default function AbsHoneycombBox112Detail(){return <>
       <section><h3>Pack-Out, Sampling and Customisation</h3><p>We pack 240 boxes per 68.5 × 46.5 × 44 cm carton. We’ll confirm the gross and net carton weights before calculating freight.</p><p>Our indicative minimum order is 5,000 pieces, subject to quotation. Allow about three days for in-stock samples. Ask us about custom colours, labels, screen printing, heat transfers or shrink film.</p></section>
       <section><h3>Filling and Storage Notes</h3><p>Do not hot-fill this box. Keep machine filling below 60°C. The maximum container temperature is about 67°C. Avoid prolonged exposure to temperatures above 35°C, direct sunlight and heavy pressure.</p></section>
       <div className="a71-detail-cta" id="ordering"><p>Send us the length, width and thickness of your honeycomb, your target weight, quantity and destination. We’ll help you check the fit and quote any printing or labels you need.</p><div><a href="#product-inquiry">Request a Quote</a><a href="#product-inquiry">Request Samples</a><a href="#product-inquiry">Discuss Pack-Out</a></div></div>
-    </article><aside className="a71-specification-table" aria-label="H-07 specifications"><h2>Additional Information</h2><dl>{info.map(([k,v])=><div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl></aside></div>
+    </article>
+    <aside className="a71-additional-information" aria-labelledby="h07-additional-heading">
+      <h2 id="h07-additional-heading">Additional Information</h2>
+      <div className="a71-spec-table-wrap">
+        <table>
+          <tbody>
+            {info.map(([label, value]) => (
+              <tr key={label}>
+                <th scope="row">{label}</th>
+                <td>{value}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </aside></div>
   </div></section>
   <section className="a71-related-section"><div className="wrap"><h2>You May Also Like</h2><div className="a71-related-grid">{related.map(x=><article key={x.href}><Link href={x.href}><img src={x.image} alt="" width="420" height="420" loading="lazy" decoding="async"/><span>{x.meta}</span><h3>{x.title}</h3><p>{x.text}</p></Link></article>)}</div></div></section>
 </>}

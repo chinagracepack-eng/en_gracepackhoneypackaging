@@ -46,7 +46,7 @@ export default function GlassBeehiveHoneyJarRangeDetail() {
           <a className="active" href="#specifications">Specifications</a>
         </nav>
         <div className="a71-specification-panel">
-          <article className="a71-product-copy">
+          <article className="a71-product-copy" style={{ minWidth: 0 }}>
             <section>
               <h2 id="glass-beehive-specifications-heading">Glass Beehive Honey Jar Specifications</h2>
               <p>Our smallest beehive jar holds about 140 g of honey and our largest holds about 1 kg. Use the table below to compare all four sizes.</p>

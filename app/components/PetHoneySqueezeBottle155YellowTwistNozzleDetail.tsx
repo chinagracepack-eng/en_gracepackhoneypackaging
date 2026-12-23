@@ -16,10 +16,10 @@ const specifications = [
 const benefits = [
   "Approximately 155 mL water capacity suits about 220 g of honey",
   "Twist-open pointed nozzle supports direct, controlled dispensing",
-  "Clear PET body presents the honey colour and remaining fill level",
+  "Clear PET body presents the honey color and remaining fill level",
   "Tall tapered profile creates a clean retail silhouette",
   "Broad lower body provides a practical squeeze and label surface",
-  "Bottle and closure are supplied and approved as one matched pack",
+  "We supply the empty bottle with a matching nozzle cap",
 ] as const;
 
 export default function PetHoneySqueezeBottle155YellowTwistNozzleDetail() {
@@ -31,34 +31,34 @@ export default function PetHoneySqueezeBottle155YellowTwistNozzleDetail() {
           <article className="a71-product-copy">
             <section>
               <h2 id="pet-twist-nozzle-155-specifications-heading">155 mL PET Honey Squeeze Bottle Specifications</h2>
-              <p>We supply this clear PET honey squeeze bottle with a yellow PP twist-open pointed-nozzle cap for approximately 220 g honey fills. The tall tapered body gives branded honey a clean retail profile while keeping the pack easy to grip, invert and squeeze.</p>
-              <p>The bottle and cap are supplied as a matched pack for commercial filling. We confirm the final fill line, outlet performance, label area and transport packing with your honey and approved production sample.</p>
+              <p>We supply the 155 mL bottle empty with its matching cap. You can request a sample to try with your own honey and filling equipment.</p>
+              <p>We’ll check the cap fit and sealing options with you and use the sample you approve as our production reference.</p>
             </section>
             <section><h3>Key Benefits</h3><ul>{benefits.map((item) => <li key={item}>{item}</li>)}</ul></section>
             <section>
               <h3>Approximately 220 g Honey Fill</h3>
-              <p>This bottle is intended for approximately 220 g of honey, with an estimated water capacity of about 155 mL. The honey weight is a reference fill because density changes with honey variety, moisture, temperature and the selected headspace.</p>
-              <p>We use your intended honey and filling conditions to confirm declared net weight, fill height and closure clearance. A filled sample brings pack weight, shelf appearance and dispensing performance into the same approval.</p>
+              <p>The bottle has a water capacity of about 155 mL. Use 220 g as a starting point for your honey fill.</p>
+              <p>Honey density varies with moisture content and temperature. Fill a sample at your usual temperature, weigh the honey and check how much space remains under the cap.</p>
             </section>
             <section>
               <h3>Clear Tall Tapered PET Body</h3>
-              <p>The transparent PET body keeps the honey colour and remaining quantity visible. Its narrow shoulder, tapered sidewalls and broad base form a distinctive silhouette while providing a practical squeeze surface.</p>
-              <p>Front and back decoration can be developed around the approved bottle drawing and physical sample. Send us the label size, coding position and artwork route so we can check the usable panel before printing.</p>
+              <p>The clear body widens toward the base, giving you more room to grip the bottle and place a front label.</p>
+              <p>Use the sample to check how the narrow shoulder fits your filling equipment.</p>
             </section>
             <section>
               <h3>Yellow Twist-Open Pointed Nozzle</h3>
-              <p>The yellow PP closure uses a pointed dispensing outlet with a twist-open action. Customers turn the nozzle to open the pack, invert the bottle and squeeze honey directly onto toast, yoghurt, drinks, baking ingredients or plated food.</p>
-              <p>We match the bottle finish and nozzle cap as one assembly. Opening movement, outlet flow, cutoff, cap retention and leakage are checked with the intended honey before the pack is approved for production.</p>
+              <p>Twist the nozzle open, turn the bottle over and squeeze gently. Twist it closed again after use.</p>
+              <p>When you try the sample, check how easily the nozzle turns and how cleanly the stream stops. Tell us if you need a different flow rate or seal.</p>
             </section>
             <section>
               <h3>Branding and Retail Presentation</h3>
-              <p>The clear bottle shows the product itself, while the yellow closure creates a familiar honey colour cue. The smooth tapered body suits pressure-sensitive labels and other decoration routes selected for the project.</p>
-              <p>Custom closure colours can be reviewed according to order quantity and the approved colour standard. We coordinate bottle, closure, decoration and carton presentation as one packaging project.</p>
+              <p>On this tapered bottle, the width near the shoulder limits the top of your label. We can check your label dimensions against the sample before you print.</p>
+              <p>For custom colors, send us your color reference and order quantity. We’ll confirm which options we can offer.</p>
             </section>
             <section>
               <h3>Wholesale Orders and Export Packing</h3>
-              <p>We supply empty bottles and matched caps for commercial honey filling. Carton quantity, inner protection and pallet arrangement are prepared around the order volume and destination to protect the clear bodies and nozzle closures in transit.</p>
-              <p>Include your target honey weight, quantity, filling temperature, sealing requirements, label plan and destination with the enquiry. We will prepare the sample route and quotation for the complete pack.</p>
+              <p>We’ll confirm how many bottles and caps go in each carton and plan protective packing and pallet arrangements for your destination.</p>
+              <p>To request a sample or quote for the 155 mL bottle, send us your target fill weight, filling temperature, order quantity and delivery destination. Include any sealing and labeling requirements.</p>
             </section>
           </article>
           <aside className="a71-additional-information" aria-labelledby="pet-twist-nozzle-155-additional-heading">

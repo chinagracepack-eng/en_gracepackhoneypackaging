@@ -15,10 +15,10 @@ const specifications = [
 
 const benefits = [
   "Approximately 320 mL water capacity suits about 454 g or 16 oz of honey",
-  "Clear PET body keeps honey colour and fill level visible",
-  "Honeycomb-textured shoulder reinforces the honey-packaging presentation",
+  "Clear PET body keeps honey color and fill level visible",
+  "Molded honeycomb pattern above the label",
   "Side ribs improve grip while preserving a large central label panel",
-  "Green flip-top cap supports controlled dispensing and convenient reclosure",
+  "Green flip-top cap supports controlled dispensing and convenient resealing",
   "Upright format suits retail shelves, breakfast service and online sales",
 ] as const;
 
@@ -31,34 +31,34 @@ export default function PetHoneySqueezeBottle320GreenFlipTopDetail() {
           <article className="a71-product-copy">
             <section>
               <h2 id="pet-green-320-specifications-heading">320 mL PET Honey Squeeze Bottle Specifications</h2>
-              <p>Our approximately 320 mL clear PET squeeze bottle is designed for about 454 g or 16 oz honey fills. The honeycomb-textured shoulder, ribbed sides and large central label panel create a practical pack for branded retail honey.</p>
-              <p>We supply the bottle with a green PP flip-top dispensing cap for controlled pouring and convenient reclosure. The upright shape works well for everyday honey, breakfast service, gift packs and online product ranges.</p>
+              <p>We supply the 320 mL bottle empty with its matching cap. You can request a sample to try with your own honey and filling equipment.</p>
+              <p>We’ll check the cap fit and sealing options with you and use the sample you approve as our production reference.</p>
             </section>
             <section><h3>Key Benefits</h3><ul>{benefits.map((item) => <li key={item}>{item}</li>)}</ul></section>
             <section>
               <h3>320 mL Capacity and 16 oz Honey Fill</h3>
-              <p>The bottle has an approximate 320 mL water capacity and is intended for an approximately 454 g or 16 oz honey fill. The ounce value describes honey net weight, while millilitres describe the bottle&apos;s approximate water capacity.</p>
-              <p>Honey density changes with variety, moisture and filling temperature. We confirm final net weight, fill line and headspace using your actual honey and approved production sample.</p>
+              <p>The bottle has a water capacity of about 320 mL. Use 454 g (16 oz) as a starting point for your honey fill. The ounce figure refers to weight.</p>
+              <p>Honey density varies with moisture content and temperature. Fill a sample at your usual temperature, weigh the honey and check how much space remains under the cap.</p>
             </section>
             <section>
               <h3>Clear PET Body with Honeycomb Shoulder</h3>
-              <p>The transparent PET body presents the honey colour and remaining fill level directly. Molded honeycomb cells around the shoulder add a honey-specific visual detail, while the smooth central panel provides space for brand, ingredient, nutrition and barcode labels.</p>
-              <p>Horizontal side ribs provide grip during squeezing and handling. The reference retail pack is approximately 45 × 67 × 159 mm, subject to confirmation with the selected bottle and cap sample.</p>
+              <p>The upright bottle measures approximately 45 × 67 × 159 mm with the cap. Check the sample against your shelf height and carton layout.</p>
+              <p>The side ribs give your customers a grip without covering the artwork on the front.</p>
             </section>
             <section>
               <h3>Green Flip-Top Dispensing Cap</h3>
-              <p>The green ribbed PP cap provides a broad gripping surface and a hinged top for repeated dispensing. We match the cap to the bottle finish and select the liner or sealing route around your filling method, storage requirements and delivery conditions.</p>
-              <p>Opening force, honey flow, cutoff, reclosure and leakage resistance are tested with the intended product. The approved assembled sample becomes the reference for filling and production.</p>
+              <p>The hinged green lid stays attached when you open it. We’ll help you select a liner or seal for your filling and storage conditions.</p>
+              <p>When you try the sample, check how the honey flows as you squeeze and whether the cap stays sealed after use. Tell us if you need a different flow rate or seal.</p>
             </section>
             <section>
               <h3>Labeling and Retail Presentation</h3>
-              <p>The large central front and back panels support pressure-sensitive labels for branding and regulatory information without covering the honeycomb shoulder or grip ribs. We can help confirm label width, height, placement and batch-code clearance using the sample.</p>
-              <p>Custom bottle or cap colours can be reviewed for branded projects according to the required quantity and approved colour standard.</p>
+              <p>Send us your label artwork. We can check the width between the side ribs and leave space for a batch code below the honeycomb shoulder.</p>
+              <p>For custom colors, send us your color reference and order quantity. We’ll confirm which options we can offer.</p>
             </section>
             <section>
               <h3>Wholesale Orders and Export Packing</h3>
-              <p>We supply empty bottles and matched caps for commercial honey filling. Carton quantity, inner protection and pallet arrangement are prepared around your order volume and destination to protect the bottle ribs, shoulder detail and cap finish during transport.</p>
-              <p>Include your target fill, quantity, filling temperature, cap and sealing requirements, label plan and destination with the enquiry. We will prepare the sample route and quotation for the complete pack.</p>
+              <p>We’ll confirm how many bottles and caps go in each carton and plan protective packing and pallet arrangements for your destination.</p>
+              <p>To request a sample or quote for the 320 mL bottle, send us your target fill weight, filling temperature, order quantity and delivery destination. Include any sealing and labeling requirements.</p>
             </section>
           </article>
           <aside className="a71-additional-information" aria-labelledby="pet-green-320-additional-heading">

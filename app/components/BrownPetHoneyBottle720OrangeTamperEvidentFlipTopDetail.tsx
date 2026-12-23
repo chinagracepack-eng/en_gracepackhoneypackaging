@@ -17,8 +17,8 @@ const benefits = [
   "Approximately 720 mL water capacity suits about 1 kg of honey",
   "Brown PET helps create a distinctive premium retail presentation",
   "Straight cylindrical body provides generous front and back label space",
-  "Stepped shoulder adds grip and a recognisable honey-bottle profile",
-  "Orange flip-top cap supports controlled dispensing and reclosure",
+  "Stepped shoulder adds grip and a recognizable honey-bottle profile",
+  "Orange flip-top cap supports controlled dispensing and resealing",
   "Transparent tamper-evident band provides visible first-opening evidence",
 ] as const;
 
@@ -31,34 +31,34 @@ export default function BrownPetHoneyBottle720OrangeTamperEvidentFlipTopDetail()
           <article className="a71-product-copy">
             <section>
               <h2 id="brown-pet-orange-720-specifications-heading">720 mL Brown PET Honey Bottle Specifications</h2>
-              <p>We supply this approximately 720 mL brown PET honey bottle with an orange PP flip-top dispensing cap and transparent tamper-evident band for about 1 kg honey fills. The upright cylindrical format combines a broad label area with a distinctive deep-brown retail presentation.</p>
-              <p>The bottle, dispensing cap and tamper-evident component are supplied as a matched pack for commercial filling. We confirm the final fill line, cap flow, seal route, label area and transport packing with your honey and approved production sample.</p>
+              <p>We supply the 720 mL bottle empty with its matching cap. Ask us for a sample to check how the clear band separates on first opening.</p>
+              <p>We’ll check the cap fit and sealing options with you and use the sample you approve as our production reference.</p>
             </section>
             <section><h3>Key Benefits</h3><ul>{benefits.map((item) => <li key={item}>{item}</li>)}</ul></section>
             <section>
               <h3>Approximately 1 kg Honey Fill</h3>
-              <p>This bottle is intended for approximately 1 kg of honey, with an estimated water capacity of about 720 mL. The honey weight is a reference fill because density varies with variety, moisture, temperature and selected headspace.</p>
-              <p>We use your intended honey and filling conditions to confirm declared net weight, fill height and closure clearance. A filled sample brings pack weight, shelf appearance, dispensing performance and tamper evidence into the same approval.</p>
+              <p>The bottle has a water capacity of about 720 mL. Use 1 kg as a starting point for your honey fill.</p>
+              <p>Honey density varies with moisture content and temperature. Fill a sample at your usual temperature, weigh the honey and check how much space remains under the cap.</p>
             </section>
             <section>
               <h3>Translucent Brown PET Body</h3>
-              <p>The brown PET body gives the pack a rich visual tone while allowing the fill level to remain visible under suitable lighting. Its straight cylindrical walls provide generous space for branding, product information, nutrition panels and barcodes.</p>
-              <p>Molded rings around the stepped shoulder strengthen the bottle profile and create additional grip during handling. We confirm the label die line, batch-code position and filled-pack stability using the approved sample.</p>
+              <p>The stepped shoulder has raised rings for grip. You can see the fill level through the brown PET in good light.</p>
+              <p>We can mark the label area on the bottle drawing so you can size your artwork before printing.</p>
             </section>
             <section>
               <h3>Orange Tamper-Evident Flip-Top Cap</h3>
-              <p>The orange PP closure combines a ribbed gripping surface with a hinged flip-top for repeated dispensing. A transparent tamper-evident band beneath the cap provides visible evidence of first opening and coordinates with the bottle finish.</p>
-              <p>We match the closure, band and sealing route as one assembly. Opening force, honey flow, cutoff, reclosure, band separation and leakage resistance are tested with the intended honey before production approval.</p>
+              <p>The band below the cap shows when the bottle has been opened. The ribbed cap is easy to grip, and the hinged lid snaps shut between uses.</p>
+              <p>Try opening the hinged lid, dispensing honey and closing it again. Check the seal after repeated use. Tell us if you need a different flow rate or seal.</p>
             </section>
             <section>
               <h3>Labeling and Retail Presentation</h3>
-              <p>The uninterrupted central body supports large pressure-sensitive labels for brand artwork and regulatory information. The brown bottle, bright orange closure and transparent band create clear visual separation between the container, dispensing feature and tamper-evident element.</p>
-              <p>Alternative bottle or closure colours can be reviewed for branded projects according to order quantity and the approved colour standard.</p>
+              <p>Keep your label below the shoulder rings. We can check the space for your barcode and batch code on the straight section.</p>
+              <p>For custom colors, send us your color reference and order quantity. We’ll confirm which options we can offer.</p>
             </section>
             <section>
               <h3>Wholesale Orders and Export Packing</h3>
-              <p>We supply empty bottles and matched closure assemblies for commercial honey filling. Carton quantity, inner protection and pallet arrangement are prepared around the order volume and destination to protect the bottle walls, shoulder rings, cap and tamper-evident band during transport.</p>
-              <p>Include your target honey weight, quantity, filling temperature, sealing requirements, label plan and destination with the enquiry. We will prepare the sample route and quotation for the complete pack.</p>
+              <p>We’ll confirm how many bottles and caps go in each carton and plan protective packing and pallet arrangements for your destination.</p>
+              <p>To request a sample or quote for the 720 mL bottle, send us your target fill weight, filling temperature, order quantity and delivery destination. Include any sealing and labeling requirements.</p>
             </section>
           </article>
           <aside className="a71-additional-information" aria-labelledby="brown-pet-orange-720-additional-heading">
@@ -69,7 +69,7 @@ export default function BrownPetHoneyBottle720OrangeTamperEvidentFlipTopDetail()
       </div>
     </section>
     <section className="a71-related-section"><div className="wrap"><h2>You May Also Like</h2><div className="a71-related-grid">
-      <article><Link href="/plastic-honey-bottles/"><img src="/assets/honey-gallery/clear-pet-honey-squeeze-bottle-range/full.webp" alt="PET honey bottle range with dispensing caps" width="1254" height="1254" loading="lazy" decoding="async"/><span>PET HONEY PACKAGING</span><h3>Plastic Honey Bottles</h3><p>Compare additional PET bottle capacities, colours, body shapes and dispensing closure options.</p></Link></article>
+      <article><Link href="/plastic-honey-bottles/"><img src="/assets/honey-gallery/clear-pet-honey-squeeze-bottle-range/full.webp" alt="PET honey bottle range with dispensing caps" width="1254" height="1254" loading="lazy" decoding="async"/><span>PET HONEY PACKAGING</span><h3>Plastic Honey Bottles</h3><p>Compare additional PET bottle capacities, colors, body shapes and dispensing closure options.</p></Link></article>
     </div></div></section>
   </>;
 }

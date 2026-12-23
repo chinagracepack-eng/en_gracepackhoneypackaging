@@ -18,7 +18,7 @@ import MiniHoneyJarCategory from '../components/MiniHoneyJarCategory';
 import PlasticHoneyJarCategory from '../components/PlasticHoneyJarCategory';
 import InvertedHoneyBottleCategory from '../components/InvertedHoneyBottleCategory';
 import HoneyClosureCategory from '../components/HoneyClosureCategory';
-const seoTitles:Record<string,string>={about:'About Our Honey Bottle Factory in Ningbo',factory:'Honey Packaging Factory & Product Development',quality:'Honey Packaging Quality & Test Reports',contact:'Contact Gracepack | Honey Packaging Quotes',faq:'Honey Packaging FAQs | Bottles, Jars & Caps','privacy-policy':'Privacy Policy','cookie-policy':'Cookie Policy'};
+const seoTitles:Record<string,string>={factory:'Honey Packaging Factory & Product Development',quality:'Honey Packaging Quality & Test Reports',contact:'Contact Gracepack | Honey Packaging Quotes',faq:'Honey Packaging FAQs | Bottles, Jars & Caps','privacy-policy':'Privacy Policy','cookie-policy':'Cookie Policy'};
 const categoryFaqs:Record<string,[string,string][]>= {
  plastic:[['Which plastic bottle shape is best for honey?','Bear and ribbed bottles suit upright squeeze dispensing, flat and oval bodies offer larger label panels, and inverted bottles keep honey at the outlet. Choose by target fill, serving method and line handling.'],['Are the listed honey weights exact?','They are reference fills. We set the production weight with your honey because density, temperature and required headspace affect the result.'],['Can Gracepack develop a custom plastic bottle?','Yes. Send the target capacity, shape, neck finish, closure and artwork area. We will prepare the tooling and sampling plan for a feasible custom format.']],
  glass:[['Which glass jar size should I choose?','Start with the net honey weight, then compare the jar opening, label face, assembled height and case weight. Our range includes mini portion jars through 1 kg-class formats.'],['Are lids included with the glass jars?','We quote the selected jar with its matching metal lid and any specified sealing component. Lid finish and packing arrangement are stated in the quotation.'],['How are glass jars packed for export?','We size dividers and inner protection around the selected jar and lid. Pallet requirements depend on the model, order quantity and shipping route.']],
@@ -43,7 +43,12 @@ const categoryOrderText:Record<string,string>={
 };
 export const dynamicParams=false;
 export function generateStaticParams(){return [...categories.map(c=>({slug:c.slug})),...infoPages.map(slug=>({slug}))];}
-export function generateMetadata({params}:{params:{slug:string}}){const c=categories.find(c=>c.slug===params.slug),i=information[params.slug];if(c)return meta(c.id==='plastic'?'Wholesale Plastic Honey Bottles':`${c.title} Wholesale`,c.id==='plastic'?'Wholesale plastic honey bottles in PET, LDPE, PE and PP, with matched closures, samples, custom colors and export packing from Gracepack.':c.description,`/${c.slug}/`,c.image);return i?meta(seoTitles[params.slug]||i.title,i.description,`/${params.slug}/`,i.image):{};}
+const aboutTitle = 'About Gracepack | Honey Bottle Manufacturer in China';
+export function generateMetadata({params}:{params:{slug:string}}){const c=categories.find(c=>c.slug===params.slug),i=information[params.slug];if(c)return meta(c.id==='plastic'?'Wholesale Plastic Honey Bottles':`${c.title} Wholesale`,c.id==='plastic'?'Wholesale plastic honey bottles in PET, LDPE, PE and PP, with matched closures, samples, custom colors and export packing from Gracepack.':c.description,`/${c.slug}/`,c.image);if(params.slug==='about'){
+  const data=meta(aboutTitle,i.description,'/about/',i.image);
+  return {...data,title:{absolute:aboutTitle}};
+}
+return i?meta(seoTitles[params.slug]||i.title,i.description,`/${params.slug}/`,i.image):{};}
 export default function Page({params}:{params:{slug:string}}){
  const c=categories.find(c=>c.slug===params.slug);
  if(c){
@@ -67,4 +72,15 @@ if(params.slug==='custom-honey-packaging'){
   <CompanyPage slug={params.slug}/>
  </>;
 }
-if(['about','quality','factory'].includes(params.slug))return <CompanyPage slug={params.slug}/>;return <><div className="wrap"><Breadcrumbs items={[{name:page.title,url:`/${params.slug}/`}]}/></div><Intro title={page.title} description={page.description} image={page.image}/><section className="section"><div className="wrap"><InformationBody slug={params.slug}/></div></section>{params.slug==='factory'&&<><FactoryEvidence/><OrderJourney/><PackingSupport/></>}{!['contact','privacy-policy','cookie-policy'].includes(params.slug)&&<CTA/>}</>;}
+if(params.slug==='about'){
+  const url=siteUrl+'/about/';
+  return <>
+    <JsonLd data={{
+      '@context':'https://schema.org','@type':'AboutPage','@id':url+'#webpage',
+      url,name:aboutTitle,description:page.description,inLanguage:'en-US',
+      about:{'@id':siteUrl+'/#organization'},image:siteUrl+page.image
+    }}/>
+    <CompanyPage slug="about"/>
+  </>;
+}
+if(['quality','factory'].includes(params.slug))return <CompanyPage slug={params.slug}/>;return <><div className="wrap"><Breadcrumbs items={[{name:page.title,url:`/${params.slug}/`}]}/></div><Intro title={page.title} description={page.description} image={page.image}/><section className="section"><div className="wrap"><InformationBody slug={params.slug}/></div></section>{params.slug==='factory'&&<><FactoryEvidence/><OrderJourney/><PackingSupport/></>}{!['contact','privacy-policy','cookie-policy'].includes(params.slug)&&<CTA/>}</>;}

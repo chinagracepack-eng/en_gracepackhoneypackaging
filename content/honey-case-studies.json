@@ -131,63 +131,63 @@
   },
   {
     "slug": "mini-glass-honey-jar-packing-review",
-    "title": "25 mL Glass Honey Jar with Export Packaging",
+    "title": "Packing 25 mL Glass Honey Jars for Export",
     "kind": "Mini glass jar export packaging",
-    "displayKind": "Mini glass jar export project",
+    "displayKind": "Honey packaging case study",
     "image": "/assets/honey-gallery/mini-glass-honey-jar-25ml/full.webp",
     "imageCaption": "The 25 mL round glass honey jar and matching metal lid supplied for the project.",
-    "summary": "A customer needed a compact glass jar for individual honey portions. Gracepack supplied the 25 mL jar with a matching metal lid and confirmed the label area, carton quantity and protective export packaging.",
+    "summary": "Our customer needed glass jars for single servings of honey. We supplied 25 mL jars with metal lids and planned protective packing for export.",
     "status": "Jar and export packaging completed",
-    "displayStatus": "Jar, lid and export packaging confirmed",
+    "displayStatus": "We planned for 280 jars per carton, with dividers to keep the jars apart.",
     "facts": [
       [
-        "Jar format",
-        "Mini round glass jar"
+        "Jar capacity",
+        "25 mL"
       ],
       [
-        "Catalog volume",
-        "25 mL water capacity"
+        "Estimated honey weight",
+        "About 35 g per jar"
       ],
       [
-        "Reference honey fill",
-        "Approximately 35 g; confirm by filling trial"
+        "Packing plan",
+        "280 jars per carton"
       ]
     ],
     "sections": [
       [
-        "Selecting the 25 mL Glass Jar",
-        "The customer needed a compact glass container for an individual honey portion. We selected the 25 mL round jar and paired it with a compatible metal lid so the container and closure could be approved as one complete pack."
+        "Why We Chose a 25 mL Jar",
+        "Our customer wanted a small glass jar for a single serving of honey. We recommended a round 25 mL jar with a matching metal lid. We estimated that each jar would hold about 35 g of honey and recommended a trial fill with the customer’s own honey to confirm the net weight."
       ],
       [
-        "Confirming the Assembled Dimensions",
-        "For the export-carton layout, we used the assembled dimensions: 40.5 mm overall height with the lid and a 40 mm body diameter. These measurements established the space required around each jar for dividers and protective material."
+        "How We Matched the Lid",
+        "We supplied the jar and metal lid as a pair. For the filling trial, we outlined how to check the liner and the seal against the glass rim at the customer’s usual filling temperature."
       ],
       [
-        "Defining the Label Area",
-        "Because the jar body provides limited decoration space, we specified the front label at actual size rather than reducing artwork designed for a larger jar. The metal lid could also carry a separate label when additional brand information was required."
+        "Where the Label Would Fit",
+        "A label designed for a larger jar can be hard to read when reduced to fit a mini jar. We specified the front label at its actual print size and suggested using the lid for a second label if our customer needed more space for branding."
       ],
       [
-        "Matching the Metal Lid",
-        "We matched the jar with its metal lid and defined the liner, seal and filling-temperature checks for the assembled sample. This ensured that the closure was evaluated under the customer’s actual filling conditions."
+        "How We Planned the Carton Layout",
+        "The jar body measured 40 mm across. With the lid on, the jar stood 40.5 mm tall. We used both measurements to work out how much room each jar needed, including space for dividers and protective padding."
       ],
       [
-        "Designing the Export Packaging",
-        "The standard packing reference was 280 jars per carton. Because the containers are glass, we included dividers and protective materials in the packing plan rather than calculating freight from the jar count alone. Final carton dimensions and pallet requirements would be confirmed using the approved packing method."
-      ],
-      [
-        "The Completed Jar Specification",
-        "The completed specification combined the 25 mL glass jar, matching metal lid, assembled dimensions, label area, carton quantity and protective materials required for export shipment."
+        "Our Plan for 280 Jars per Carton",
+        "We based the export packing plan on 280 jars per carton, with dividers to keep neighboring jars from touching in transit. The final carton dimensions and pallet requirements would depend on the packing method our customer approved."
       ]
     ],
     "links": [
       [
-        "Explore mini honey jars",
+        "Explore our mini honey jars",
         "/mini-honey-jars/"
       ],
       [
-        "Discuss a jar order",
-        "/contact/"
+        "Compare jar lids and seals",
+        "/honey-jar-lids-and-caps/"
       ]
-    ]
+    ],
+    "navLabel": "HOW WE HELPED",
+    "relatedTitle": "Mini Honey Jars and Lids",
+    "ctaTitle": "Need Mini Glass Jars for Your Honey?",
+    "ctaText": "Tell us how much honey you want in each jar, how many jars you need and where to ship them. We’ll recommend a jar and lid, help you arrange samples and prepare a quote that includes protective packing."
   }
 ]

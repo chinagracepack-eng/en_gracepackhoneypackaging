@@ -35,13 +35,6 @@ const support=[
  ['What We Check with You',['Bottle stability when filled and inverted','Cap fit and closure','Squeeze pressure and honey flow','Dripping after each squeeze','Leaks during cap-down storage']]
 ] as const;
 
-const choices=[
- ['Start with the honey and serving conditions','Send the target weight, honey viscosity and serving temperature. These affect capacity, squeeze force, stream speed and cutoff.'],
- ['Choose the cap-down body','Compare the compact and oval models by filled-pack stability, grip, recoverability, label area and the footprint of the supporting cap.'],
- ['Select the outlet and closure','Confirm whether the cap uses an open outlet or silicone valve. The bottle, neck finish, supporting cap and any seal are approved as one assembly.'],
- ['Test the finished pack cap-down','Fill the sample with your honey and check stability, startup force, flow, cutoff, reclosure and leakage through storage and handling.']
-];
-
 const questions=[
  ['What keeps an inverted honey bottle from leaking?','The matched neck finish, supporting cap, outlet and any valve or seal work as one system. The filled assembly must be tested cap-down with the intended honey.'],
  ['Is a silicone valve always included?','No. Some closures use an open outlet. A silicone valve is included only when the selected cap and quotation identify it.'],
@@ -61,7 +54,6 @@ export default function InvertedHoneyBottleCategory(){return <div className="pla
  <section className="plastic-category-section plastic-supply"><div className="wrap"><div className="plastic-centered-heading"><h2>Inverted Honey Bottle Styles & Caps</h2><p>Our inverted PET honey bottles stand on their caps to keep honey close to the opening. We match each bottle with a polypropylene (PP) cap and help you choose between an open spout and a silicone valve based on how thick your honey is.</p></div><div className="plastic-supply-grid">{supply.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
  <section className="plastic-category-section plastic-documents"><div className="wrap plastic-document-layout"><div><p className="section-label">DOCUMENTS WE PROVIDE</p><h2>Quality Documents for Inverted Honey Bottles</h2><p>You can download our ISO 22000 certificate and SGS test reports here. Each report covers only the sample tested. Tell us which inverted bottle and cap you’re considering, whether you need a silicone valve and where you plan to sell your honey. We’ll confirm which documents apply to your order.</p></div><div className="plastic-document-list">{documents.map(([title,text,href])=><a href={href} target="_blank" rel="noopener" key={href}><span className="plastic-doc-icon" aria-hidden="true">↗</span><div><h3>{title}</h3><p>{text}</p><b>Open document</b></div></a>)}</div></div></section>
  <section className="plastic-category-section plastic-support"><div className="wrap"><div className="plastic-centered-heading"><h2>How Our Factory Supports Your Order</h2></div><div className="plastic-support-grid">{support.map(([title,items])=><article key={title}><span className="plastic-cube" aria-hidden="true">◇</span><h3>{title}</h3><ul>{items.map(item=><li key={item}>{item}</li>)}</ul></article>)}</div></div></section>
- <section className="plastic-category-section plastic-choosing"><div className="wrap"><div className="plastic-centered-heading"><h2>Choosing Inverted Honey Bottles with Gracepack</h2><p>We select a cap-down pack as a complete dispensing system: honey, bottle body, neck finish, supporting closure, outlet or valve, label orientation and filled-pack testing.</p></div><div className="plastic-choice-grid">{choices.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
  <section className="plastic-category-section plastic-questions"><div className="wrap"><div className="plastic-centered-heading"><h2>Questions Customers Ask Us About Inverted Honey Bottles</h2></div><div className="plastic-question-grid">{questions.map(([title,text])=><article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
  <RelatedProductCategories items={related}/>
  </div>}

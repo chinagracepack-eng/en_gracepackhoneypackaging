@@ -31,8 +31,8 @@ export default function HexagonalGlassHoneyJar85Detail() {
           <article className="a71-product-copy">
             <section>
               <h2 id="hexagonal-glass-jar-specifications-heading">85 mL Hexagonal Glass Honey Jar Specifications</h2>
-              <p>Model YGS-SPP0583 is a compact clear glass honey jar with a six-sided body and black screw lid. Its 85 mL catalog capacity is suitable for an approximately 120 g honey fill.</p>
-              <p>We use your honey density, filling temperature and preferred headspace to set the final net weight and visible fill line.</p>
+              <p>Our clear six-sided jar measures 55 mm in diameter and 72 mm in height. Its flat panels give you space for a front label and product information on the back.</p>
+              <p>For an 85 mL jar, use 120 g of honey as a starting point. Try a sample at your filling temperature to check the net weight and the space under the lid.</p>
             </section>
             <section>
               <h3>Key Benefits</h3>
@@ -40,15 +40,15 @@ export default function HexagonalGlassHoneyJar85Detail() {
             </section>
             <section>
               <h3>Black Screw Lid and Sealing Options</h3>
-              <p>We match the black screw lid, liner or sealing compound to the jar finish and filling process. Sample packs can be prepared for opening, reclosure and filled-pack leakage checks.</p>
+              <p>We help you choose a liner or sealing compound for your filling process. You can test a filled sample for leaks and check how easily the lid opens and closes.</p>
             </section>
             <section>
               <h3>Labels and Export Packing</h3>
-              <p>The flat glass panels support compact front, back or wraparound label layouts. Send us your artwork format and required information, and we will prepare the usable label area and placement details.</p>
-              <p>For wholesale orders, we prepare divider, carton and pallet options around the order quantity and delivery destination.</p>
+              <p>Send us your artwork and we’ll check how a front, back or wraparound label fits the six panels.</p>
+              <p>We can recommend carton dividers and pallet layouts based on your order size and destination.</p>
             </section>
             <div className="a71-detail-cta" id="ordering">
-              <p>Send us the model, target honey weight, order quantity, lid and sealing requirements, label plan and destination. We will prepare the jar, closure and export-packing options with a quotation.</p>
+              <p>For a quote, send us model YGS-SPP0583, your target fill weight, quantity and destination. Include any labelling or sealing requirements.</p>
               <div><a href="#product-inquiry">Request a Quote</a><a href="#product-inquiry">Request Samples</a></div>
             </div>
           </article>

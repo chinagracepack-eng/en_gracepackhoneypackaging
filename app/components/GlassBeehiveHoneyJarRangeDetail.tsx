@@ -49,8 +49,8 @@ export default function GlassBeehiveHoneyJarRangeDetail() {
           <article className="a71-product-copy">
             <section>
               <h2 id="glass-beehive-specifications-heading">Glass Beehive Honey Jar Specifications</h2>
-              <p>This beehive-style glass honey jar is currently available in four capacities with black screw lids, covering compact sample packs through 1 kg-class retail honey packs. We can also develop other capacities for custom orders.</p>
-              <p>The listed honey weights are practical fill guides. We use your honey density, filling temperature and preferred headspace to set the final net weight and visible fill line.</p>
+              <p>Our smallest beehive jar holds about 140 g of honey and our largest holds about 1 kg. Use the table below to compare all four sizes.</p>
+              <p>The actual fill weight depends on your honey’s density, filling temperature and how much space you leave under the lid. We can prepare samples for a filling trial.</p>
             </section>
             <section>
               <h3>Current Capacities</h3>
@@ -67,16 +67,16 @@ export default function GlassBeehiveHoneyJarRangeDetail() {
             </section>
             <section>
               <h3>Black Screw Lids and Sealing Options</h3>
-              <p>Each jar is available with a black screw lid for a consistent shelf presentation. We match the lid finish, liner or sealing compound and application requirements to the selected jar and filling process.</p>
-              <p>For samples and production, we prepare the jar-and-lid combination for checks covering thread engagement, rim contact, opening, reclosure and filled-pack leakage.</p>
+              <p>We match the black screw lid and sealing compound to the jar size and your filling process.</p>
+              <p>Fill a sample with your honey and check for leaks. Try opening and closing the lid several times.</p>
             </section>
             <section>
               <h3>Labels and Protective Export Packing</h3>
-              <p>We size the artwork around the usable straight body area between the ribbed shoulders and base. Send us the label format and required information, and we will prepare the label dimensions and placement guide.</p>
-              <p>We prepare protective export packing for the selected model, including divider, carton and pallet options based on the order quantity and destination.</p>
+              <p>Send us your artwork so we can check how it fits between the ribs on your chosen jar.</p>
+              <p>We can recommend dividers, cartons and pallet layouts for your order quantity and destination.</p>
             </section>
             <div className="a71-detail-cta" id="ordering">
-              <p>Send us your preferred existing capacity or required custom capacity, target honey weight, order quantity, lid and sealing requirements, label plan and destination. We will prepare the glass jar, lid, sealing and export-packing options with a quotation.</p>
+              <p>Tell us your target fill weight, preferred jar size, quantity and destination. We’ll quote the jars, lids and protective packing together.</p>
               <div><a href="#product-inquiry">Request a Quote</a><a href="#product-inquiry">Request Samples</a><a href="#product-inquiry">Choose a Size</a></div>
             </div>
           </article>

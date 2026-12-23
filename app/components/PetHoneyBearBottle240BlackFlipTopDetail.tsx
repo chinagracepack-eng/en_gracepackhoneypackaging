@@ -15,9 +15,9 @@ const specifications = [
 
 const benefits = [
   "Recognizable bear shape gives retail honey a familiar shelf presentation",
-  "Clear PET body keeps the honey colour and fill level visible",
+  "Clear PET body keeps the honey color and fill level visible",
   "Approximately 240 mL water capacity suits about 340 g or 12 oz of honey",
-  "Black flip-top cap supports controlled dispensing and convenient reclosure",
+  "Black flip-top cap supports controlled dispensing and convenient resealing",
   "Central body panels provide space for brand, product and batch labels",
   "Compact format suits retail shelves, gift packs, breakfast service and online sales",
 ] as const;
@@ -31,34 +31,34 @@ export default function PetHoneyBearBottle240BlackFlipTopDetail() {
           <article className="a71-product-copy">
             <section>
               <h2 id="pet-bear-240-specifications-heading">240 mL PET Honey Bear Bottle Specifications</h2>
-              <p>Our 240 mL clear PET honey bear bottle is designed for approximately 340 g or 12 oz of honey. The molded bear profile gives the pack a recognizable retail shape, while the clear body presents the honey colour and fill level directly to the customer.</p>
-              <p>We supply the bottle with a black PP flip-top dispensing cap for convenient opening, controlled pouring and reclosure. The compact pack works well for everyday retail honey, gift sets, breakfast service and branded product ranges.</p>
+              <p>We supply the empty bear bottle with a black PP flip-top cap. The molded face, paws and feet stay visible around a compact front label.</p>
+              <p>For retail shelves or gift boxes, we can send a sample so you can check the fit before ordering.</p>
             </section>
             <section><h3>Key Benefits</h3><ul>{benefits.map((item) => <li key={item}>{item}</li>)}</ul></section>
             <section>
               <h3>240 mL Capacity and 12 oz Honey Fill</h3>
-              <p>Honey containers are commonly sold by honey weight rather than water volume. This bottle holds approximately 240 mL of water and is intended for an approximately 340 g or 12 oz honey fill.</p>
-              <p>Honey density changes with variety and temperature, so we confirm the final net weight, fill line and headspace with your actual honey and filling process before production.</p>
+              <p>The water capacity is about 240 mL. A typical honey fill weighs about 340 g (12 oz).</p>
+              <p>Honey density varies with variety and temperature. Fill a sample with your honey and check the net weight and headspace before finalizing your label.</p>
             </section>
             <section>
               <h3>Clear PET Bear-Shaped Body</h3>
-              <p>The clear PET body combines a rigid, lightweight container with the familiar honey bear shape. Molded facial, hand and foot details create the character, while the smooth central body area leaves room for front and back labels.</p>
-              <p>The reference pack size is approximately 177 × 81 × 63 mm. We can provide samples for shelf-fit, label-position and carton-packing checks before the production order is finalized.</p>
+              <p>The clear PET shows the honey through the molded details. The smooth center panels give you separate areas for branding and product information.</p>
+              <p>The bottle measures approximately 177 × 81 × 63 mm. Check the widest points around the paws and feet when sizing a gift box or carton.</p>
             </section>
             <section>
               <h3>Black Flip-Top Dispensing Cap</h3>
-              <p>The black ribbed PP cap provides a broad gripping surface and a hinged top for repeated dispensing. We match it to the 38-400 neck reference and select the liner or sealing route around your filling method, storage requirements and delivery conditions.</p>
-              <p>Cap opening force, honey flow, cutoff, reclosure and leakage resistance should be tested with the intended honey. This confirms that the complete bottle-and-cap pack performs correctly on your filling line and in customer use.</p>
+              <p>We match the ribbed black cap to the 38-400 neck. Tell us how you fill and store your honey so we can discuss liner and seal options.</p>
+              <p>Try the cap with your honey to check how easily it opens, how the honey flows and whether the lid seals again after use.</p>
             </section>
             <section>
               <h3>Labeling and Retail Presentation</h3>
-              <p>The bottle can be sold unlabelled to show the full bear shape or decorated with compact labels on the central body panels. We can help confirm label width, height, placement and clearance around the molded arms and feet using the approved sample.</p>
-              <p>For branded projects, send us your artwork size, required label direction and any batch-code area so we can coordinate the bottle, cap and decoration plan together.</p>
+              <p>For a front label, measure the space between the paws. The back panel can carry ingredients, a barcode or a batch code.</p>
+              <p>Send us your artwork and label orientation. We’ll check the edges against the molded curves before you print.</p>
             </section>
             <section>
               <h3>Wholesale Orders and Export Packing</h3>
-              <p>We supply the empty bottles and matched caps for commercial honey filling. Carton quantity, inner protection and pallet arrangement are prepared around the order volume and destination to protect the molded bottle details and cap finish during transport.</p>
-              <p>Include your required quantity, target honey weight, filling temperature, cap and sealing requirements, label plan and destination with the enquiry. We will prepare the sample and quotation for the complete pack.</p>
+              <p>We’ll confirm how many bottles fit in each carton and how to protect the bear shape and caps in transit.</p>
+              <p>For a quote, tell us your target honey weight, order quantity, filling temperature and destination. Include any sealing or gift box requirements.</p>
             </section>
           </article>
           <aside className="a71-additional-information" aria-labelledby="pet-bear-240-additional-heading">

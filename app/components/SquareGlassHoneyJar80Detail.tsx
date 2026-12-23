@@ -14,10 +14,10 @@ const specifications = [
 const benefits = [
   "80 mL glass format for approximately 110 g of honey",
   "Compact square body creates a clean shelf and gift-pack presentation",
-  "Clear glass keeps the honey colour and clarity visible",
+  "Clear glass keeps the honey color and clarity visible",
   "Flat body panels provide practical areas for labels or decoration",
   "Black screw lid gives the finished pack a simple, high-contrast appearance",
-  "Protective export-packing options are available for wholesale orders",
+  "We offer protective packing for wholesale shipments",
 ] as const;
 
 export default function SquareGlassHoneyJar80Detail() {
@@ -29,20 +29,20 @@ export default function SquareGlassHoneyJar80Detail() {
           <article className="a71-product-copy">
             <section>
               <h2 id="square-glass-jar-80-specifications-heading">80 mL Square Glass Honey Jar Specifications</h2>
-              <p>Model YGS-SPP0586 is a compact clear glass honey jar with a square body and black screw lid. Its 80 mL catalog capacity is suitable for an approximately 110 g honey fill.</p>
-              <p>We use your honey density, filling temperature and preferred headspace to set the final net weight and visible fill line.</p>
+              <p>If you’re assembling a tasting set, try the jar in your box insert with the lid in place.</p>
+              <p>The final net weight depends on honey density, filling temperature and the space you leave under the lid. We’ll help you check the fill level before you order.</p>
             </section>
             <section><h3>Key Benefits</h3><ul>{benefits.map((item) => <li key={item}>{item}</li>)}</ul></section>
             <section>
               <h3>Black Screw Lid and Sealing Options</h3>
-              <p>We match the black screw lid, liner or sealing compound to the jar finish and filling process. Sample packs can be prepared for opening, reclosure and filled-pack leakage checks.</p>
+              <p>We’ll help you choose a liner or sealing compound for the black screw lid. Fill a sample on your line, then check for leaks and try opening and resealing the jar.</p>
             </section>
             <section>
               <h3>Labels and Export Packing</h3>
-              <p>The flat glass panels support front, back or wraparound label layouts. Send us your artwork format and required information, and we will prepare the usable label area and placement details.</p>
-              <p>For wholesale orders, we prepare divider, carton and pallet options around the order quantity and delivery destination.</p>
+              <p>For a small front panel, start with a short label. We’ll check the fit and show you where a second label or batch code can go.</p>
+              <p>We’ll recommend carton dividers to keep the jars apart and confirm carton quantities and pallet options for your destination.</p>
             </section>
-            <div className="a71-detail-cta" id="ordering"><p>Send us the model, target honey weight, order quantity, lid and sealing requirements, label plan and destination. We will prepare the jar, closure and export-packing options with a quotation.</p><div><a href="#product-inquiry">Request a Quote</a><a href="#product-inquiry">Request Samples</a></div></div>
+            <div className="a71-detail-cta" id="ordering"><p>For a quote on YGS-SPP0586, tell us how many jars you need, where to ship them and how you plan to fill and seal them.</p><div><a href="#product-inquiry">Request a Quote</a><a href="#product-inquiry">Request Samples</a></div></div>
           </article>
           <aside className="a71-additional-information" aria-labelledby="square-glass-jar-80-additional-heading">
             <h2 id="square-glass-jar-80-additional-heading">Additional Information</h2>

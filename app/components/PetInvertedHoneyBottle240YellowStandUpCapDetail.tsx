@@ -16,10 +16,10 @@ const specifications = [
 const benefits = [
   "Cap-down format keeps honey close to the outlet between uses",
   "Approximately 240 mL water capacity suits about 340 g or 12 oz of honey",
-  "Clear PET body presents the honey colour and remaining fill level",
+  "Clear PET body presents the honey color and remaining fill level",
   "Broad body panels provide practical space for front and back labels",
   "Ribbed side details support grip while preserving a clean central label area",
-  "Yellow stand-up flip-top cap supports dispensing, reclosure and stable shelf display",
+  "Yellow stand-up flip-top cap supports dispensing, resealing and stable shelf display",
 ] as const;
 
 export default function PetInvertedHoneyBottle240YellowStandUpCapDetail() {
@@ -31,29 +31,29 @@ export default function PetInvertedHoneyBottle240YellowStandUpCapDetail() {
           <article className="a71-product-copy">
             <section>
               <h2 id="pet-inverted-240-specifications-heading">240 mL PET Inverted Honey Bottle Specifications</h2>
-              <p>Our clear PET inverted honey bottle is designed for an approximately 340 g or 12 oz honey fill. The cap-down format keeps honey close to the dispensing outlet, helping customers squeeze and serve the product without waiting for it to move from the shoulder to the cap.</p>
-              <p>We supply the empty bottle with a yellow PP stand-up flip-top dispensing cap. The broad clear body, grip ribs and flat label panels suit retail honey ranges, breakfast service, foodservice portions and branded private-label projects.</p>
+              <p>We supply the empty bottle with a yellow PP flip-top cap. The wide cap supports the bottle on a shelf, so customers can squeeze honey out as soon as they open the lid.</p>
+              <p>The ribbed sides give you a grip while the flat front and back panels leave room for your branding.</p>
             </section>
             <section><h3>Key Benefits</h3><ul>{benefits.map((item) => <li key={item}>{item}</li>)}</ul></section>
             <section>
               <h3>Approximately 340 g / 12 oz Honey Fill</h3>
-              <p>This pack is intended for approximately 340 g or 12 oz of honey, with a matching water capacity of about 240 mL. The stated honey weight is a reference fill rather than a guaranteed net content because honey density changes with variety, moisture and filling temperature.</p>
-              <p>We confirm the final fill line, net weight and required headspace with your honey and filling process before production. A filled sample is the best way to approve shelf appearance, dispensing and declared pack weight together.</p>
+              <p>The bottle holds about 240 mL of water. We recommend using 340 g (12 oz) as a starting point for a honey filling trial.</p>
+              <p>Fill a sample at your usual temperature and check the net weight and space under the cap. The final weight depends on honey density and the fill line you choose.</p>
             </section>
             <section>
               <h3>Clear PET Cap-Down Bottle</h3>
-              <p>The clear PET body provides a lightweight, rigid pack that keeps the honey colour visible. Its rectangular front and back panels support branded labels, while the rounded shoulder and ribbed sides give the inverted bottle a distinctive retail profile.</p>
-              <p>We can confirm the final bottle drawing, label die line, filled-pack stability and carton arrangement from the approved production sample. Send us your artwork size and coding requirements so the available decoration area can be checked before printing labels.</p>
+              <p>The rounded shoulder and side ribs frame the rectangular label panels. Clear PET lets customers see how much honey is left.</p>
+              <p>Send us your label dimensions and batch code position. We’ll check that the artwork stays clear of the ribs and curves.</p>
             </section>
             <section>
               <h3>Yellow Stand-Up Flip-Top Cap</h3>
-              <p>The wide yellow PP closure forms the supporting base when the pack stands cap-down. Its hinged flip-top gives customers direct access to the dispensing outlet and closes again for storage between uses.</p>
-              <p>We match the bottle finish, outlet and sealing arrangement as one pack. Honey flow, cutoff, opening force, reclosure and cap-down leakage should be tested with the intended honey so the complete bottle and cap perform correctly through filling, transport and consumer use.</p>
+              <p>Lift the hinged lid and squeeze the bottle to dispense honey. Close the lid before placing the bottle back on its cap.</p>
+              <p>We’ll help you check the seal with your honey. Try several pours, then check how cleanly the flow stops and whether the closed cap leaks when the bottle stands upside down.</p>
             </section>
             <section>
               <h3>Wholesale Supply and Samples</h3>
-              <p>We supply the bottle and matched closure as empty packaging for commercial filling. Cap colour, outlet design, label treatment, carton quantity and export protection can be coordinated around the order quantity, filling line and destination.</p>
-              <p>Include your target honey weight, filling temperature, quantity, closure and sealing requirements, label plan and destination with your enquiry. We will prepare the relevant sample and quotation for the complete pack.</p>
+              <p>Tell us if you need a different outlet size or cap color. We’ll confirm the options for your order quantity and plan protective packing for shipment.</p>
+              <p>To request a sample and quote, share your target fill weight, filling temperature, order quantity and delivery destination.</p>
             </section>
           </article>
           <aside className="a71-additional-information" aria-labelledby="pet-inverted-240-additional-heading">

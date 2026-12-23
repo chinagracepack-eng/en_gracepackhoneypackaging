@@ -14,10 +14,10 @@ const specifications = [
 ] as const;
 
 const benefits = [
-  "Tall clear PET body keeps honey colour and fill level visible",
+  "Tall clear PET body keeps honey color and fill level visible",
   "Approximately 240 mL water capacity suits about 340 g or 12 oz of honey",
   "Pointed nozzle supports controlled lines, drizzles and portion dispensing",
-  "Hinged black cap protects the outlet and supports convenient reclosure",
+  "Hinged black cap protects the outlet and supports convenient resealing",
   "Straight front and back panels provide practical space for branded labels",
   "Lightweight format suits retail, foodservice and online hot honey ranges",
 ] as const;
@@ -31,34 +31,34 @@ export default function PetHotHoneyBottle240BlackNozzleCapDetail() {
           <article className="a71-product-copy">
             <section>
               <h2 id="pet-hot-honey-240-specifications-heading">240 mL PET Hot Honey Bottle Specifications</h2>
-              <p>Our 240 mL clear PET squeeze bottle is made for approximately 340 g or 12 oz hot honey fills. The tall straight-sided body presents the honey colour clearly and gives branded labels a clean, practical display area.</p>
-              <p>We supply the bottle with a black PP pointed-nozzle flip-top cap for controlled drizzling and convenient reclosure. This format suits hot honey, infused honey and other pourable sauces sold through retail, foodservice and online channels.</p>
+              <p>We pair this tall squeeze bottle with a black PP cap. Flip the lid open to drizzle honey through the pointed tip, then snap it closed to cover the outlet.</p>
+              <p>If you make chili-infused honey, we can help you check whether the nozzle suits your recipe.</p>
             </section>
             <section><h3>Key Benefits</h3><ul>{benefits.map((item) => <li key={item}>{item}</li>)}</ul></section>
             <section>
               <h3>240 mL Capacity and 12 oz Honey Fill</h3>
-              <p>This bottle has an approximate 240 mL water capacity and is intended for an approximately 340 g or 12 oz honey fill. The 12 oz value describes the packed honey weight rather than the bottle&apos;s water volume.</p>
-              <p>Honey density and flow change with recipe and filling temperature. We confirm the final net weight, fill line and headspace using your hot honey and approved production sample.</p>
+              <p>The bottle holds about 240 mL of water. The 12 oz figure refers to the approximate weight of the honey.</p>
+              <p>Your recipe and filling temperature affect the final fill level. Try a sample with your honey and check the space under the cap at your target weight.</p>
             </section>
             <section>
               <h3>Clear PET Straight-Sided Bottle</h3>
-              <p>The tall cylindrical PET body is lightweight, transparent and easy to arrange in cartons. Its straight walls create broad front and back panels for product branding, ingredients, nutrition information, batch codes and retail barcodes.</p>
-              <p>We can provide samples for shelf-fit, label-position, squeeze-response and filling-line checks before production. Custom bottle or cap colours can also be reviewed against the required quantity.</p>
+              <p>The clear PET shows the color of your honey and any visible spices. The straight sides give you room for a front label and a separate ingredients panel.</p>
+              <p>Send us your artwork dimensions and batch code position. We’ll check how much of the straight section you can use.</p>
             </section>
             <section>
               <h3>Black Pointed-Nozzle Flip-Top Cap</h3>
-              <p>The black PP closure combines a narrow pointed outlet with a hinged protective top. It supports controlled dispensing over pizza, fried chicken, cheese boards and prepared foods while helping keep the outlet covered between uses.</p>
-              <p>We match the cap to the bottle finish and test opening force, flow, cutoff, reclosure and leakage with the intended product. The approved bottle-and-cap sample becomes the reference for filling and production.</p>
+              <p>The narrow opening helps you control the width of the drizzle. Try the sample at the temperature your customers usually serve the honey.</p>
+              <p>We’ll check the cap fit with you. Test how easily the lid opens, how cleanly the flow stops and whether the closed cap leaks.</p>
             </section>
             <section>
               <h3>Hot Honey and Sauce Applications</h3>
-              <p>The bottle works well for hot honey brands that want a direct drizzle format for pizza, wings, sandwiches, cheese, marinades and finishing sauces. Its clear body also makes colour, pepper inclusions and fill level easy to present.</p>
-              <p>For products containing visible spices or suspended ingredients, send us the particle size and viscosity range so we can confirm the nozzle opening and dispensing performance.</p>
+              <p>For smooth sauces, compare the flow with a light squeeze and a firmer grip. A thicker recipe may need a wider opening.</p>
+              <p>If your honey contains chili flakes or other solids, tell us the size of the largest pieces and how thick the honey is. We’ll help you choose a nozzle to test.</p>
             </section>
             <section>
               <h3>Wholesale Orders and Export Packing</h3>
-              <p>We supply empty bottles and matched caps for commercial filling. Carton quantity, inner protection and pallet arrangement are prepared around your order volume and destination to protect the bottle walls, nozzle and cap finish during transport.</p>
-              <p>Include your target fill, quantity, product viscosity, cap colour, sealing requirements, label plan and destination with the enquiry. We will prepare the sample route and quotation for the complete pack.</p>
+              <p>We supply empty bottles and matching caps. We’ll confirm the number per carton and how to protect the nozzles during shipping.</p>
+              <p>For samples and pricing, send us your order quantity, destination and filling temperature. If you want a different cap color or seal, include those details too.</p>
             </section>
           </article>
           <aside className="a71-additional-information" aria-labelledby="pet-hot-honey-240-additional-heading">

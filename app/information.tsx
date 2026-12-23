@@ -3,7 +3,7 @@ import {Photo,FAQ,CategoryLinks} from './components/Common';
 import Inquiry from './components/Inquiry';
 import {email,factoryAddress,phone} from './data';
 export const information:Record<string,{title:string;description:string;image?:string}>={
-'about':{title:'About Gracepack',description:'Meet our Ningbo team. We make plastic honey bottles and caps, supply glass jars through our partners and offer custom packaging for wholesale orders.',image:'/assets/honey/gracepack-factory-entrance.webp'},
+'about':{title:'About Gracepack',description:'Meet Gracepack, the export brand we launched in 2017. We design and manufacture food-grade plastic honey bottles and caps at our factory in Cixi, Ningbo, China.',image:'/assets/honey/gracepack-factory-entrance.webp'},
 'factory':{title:'We Design and Make Plastic Honey Bottles and Caps',description:'See how we make PET honey bottles and caps in Cixi, China. We turn your sketch into a custom bottle design and prepare samples for your filling line.',image:'/assets/honey/custom-honey-bear-bottle-sample-and-sketch.webp'},
 'quality':{title:'How We Check Your Honey Packaging',description:'See how we check honey bottles, jars and caps. Download our ISO 22000 certificate and SGS test reports for selected PET, PP and LDPE samples.',image:'/assets/honey/empty-honey-bear-bottle-cap-quality-check.webp'},
 'custom-honey-packaging':{title:'Custom Honey Packaging for Brands & Packers',description:'Customize honey bottles and jars with your labels, caps and lids. We also design custom PET bottles. Request samples and a wholesale quote from Gracepack.',image:'/assets/honey/custom-honey-squeeze-bottle-design-sketch.webp'},

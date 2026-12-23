@@ -3,62 +3,70 @@
     "slug": "honey-bottle-cap-and-delivered-cost-review",
     "title": "Matching a PET Honey Bottle to an Existing Cap",
     "kind": "Bottle & closure matching",
-    "displayKind": "Bottle & closure matching project",
+    "displayKind": "Honey packaging case study",
     "image": "/assets/honey-cases/bottle-cap-review.webp",
-    "imageCaption": "PET honey bottle and closure options evaluated for the customer’s existing cap.",
-    "summary": "A customer already had caps from a local supplier and needed a compatible PET honey bottle. Our factory team identified a suitable bottle, defined the cap-fit checks and prepared both bottle-only and complete packaging supply options.",
+    "imageCaption": "Two clear PET honey bear bottles with yellow flip-top caps beside a divided shipping carton.",
+    "summary": "Our customer wanted to keep buying caps locally. We selected a PET honey bottle, planned how to check the fit and compared two ways to ship the order.",
     "status": "Bottle and closure route confirmed",
-    "displayStatus": "Bottle specification and cap-fit checks confirmed",
+    "displayStatus": "We quoted both the bottle alone and the bottle with a matching cap.",
     "facts": [
       [
-        "Customer requirement",
-        "PET honey bottle for an existing cap"
+        "Our customer’s goal",
+        "Keep using locally sourced caps"
       ],
       [
-        "Gracepack’s work",
-        "Capacity selection and cap-fit verification"
+        "Our recommendation",
+        "A PET bottle sized for the target honey weight"
       ],
       [
-        "Project outcome",
-        "Bottle specification and supply route confirmed"
+        "Delivery options",
+        "Consolidated shipping or direct delivery"
       ]
     ],
     "sections": [
       [
-        "The Customer’s Packaging Requirement",
-        "The customer had already purchased caps from a local supplier and needed a compatible PET honey bottle. They also asked us to identify a suitable bottle capacity for the intended honey weight and prepare an export delivery quotation."
+        "Could Our Customer Keep Using the Same Cap?",
+        "Our customer had already bought caps from a local supplier. They asked us to find a bottle that would hold the right amount of honey and work with those caps. They also wanted to know what it would cost to have the bottles delivered."
       ],
       [
-        "Selecting Capacity for the Actual Honey Fill",
-        "Our team started with the target honey net weight rather than selecting a bottle by its water-capacity rating alone. Because honey and water have different densities, we shortlisted a bottle with suitable working capacity and headspace for the customer’s actual fill."
+        "How We Chose the Bottle Size",
+        "We started with the net weight of honey our customer wanted in each bottle. The capacity in milliliters tells us how much liquid a bottle holds, but honey is denser than water. We used the target weight to select a bottle with enough space between the honey and the cap."
       ],
       [
-        "Verifying the Existing Cap Fit",
-        "We requested the complete cap specification because visually similar caps can use different threads, sealing surfaces or liners. We then defined two verification routes: test our bottle samples with the customer’s cap, or approve a complete bottle-and-closure assembly supplied by Gracepack, including an optional dispensing valve."
+        "How We Planned to Check the Fit",
+        "Two caps can look alike and still have different threads, liners or sealing surfaces. We asked for the full cap specifications so we could compare them with the bottle neck. The next step was to try the customer’s cap on our bottle samples to check how it threaded on and sealed."
       ],
       [
-        "Preparing the Supply Options",
-        "We prepared separate pricing for the bottle, compatible closure and delivery arrangement, then compared local consolidation with direct delivery. This gave the customer a clear choice between purchasing the bottle alone and ordering a complete matched packaging set."
+        "What We Included in Each Quote",
+        "We priced the bottles on their own so our customer could keep buying caps locally. We also quoted a matching cap with an optional dispensing valve. With that option, our customer could try the bottle and cap together before approving the order."
       ],
       [
-        "Confirming the Packaging Route",
-        "By the end of the project, the bottle specification, cap-fit verification steps and supply route had been confirmed. The customer could see exactly which components, sample checks and delivery items were included before approving production."
+        "How We Compared Delivery Costs",
+        "Would it cost less to ship directly or combine the order with other shipments locally? We compared both options and listed the bottle, cap and delivery charges separately so our customer could see the total cost of each combination."
       ],
       [
-        "Information Required for Production",
-        "The customer provided the target honey weight, existing-cap specification, order quantity and destination. These details allowed our team to confirm the bottle, plan the compatibility test and prepare an accurate production and export delivery quotation."
+        "What We Agreed Before Production",
+        "We agreed on the bottle specifications, how to check the cap fit and how to supply the order. Our customer knew which parts were included in the price and what to check on the samples before giving us the go-ahead for production."
       ]
     ],
     "links": [
       [
-        "Compare caps and seals",
+        "Explore our PET honey bottles",
+        "/plastic-honey-bottles/"
+      ],
+      [
+        "Compare caps, valves and seals",
         "/honey-jar-lids-and-caps/"
       ],
       [
-        "Prepare your order details",
+        "Ask us about your existing cap",
         "/contact/"
       ]
-    ]
+    ],
+    "navLabel": "HOW WE HELPED",
+    "relatedTitle": "Bottles and Caps for Your Project",
+    "ctaTitle": "Need a Honey Bottle to Fit Your Cap?",
+    "ctaText": "Send us your cap specifications or a drawing, along with the net weight of honey per bottle, order quantity and delivery destination. We’ll recommend a bottle, explain how to check the fit and quote the shipping options."
   },
   {
     "slug": "bear-bottle-size-selection",

@@ -464,25 +464,25 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
       : p.slug === "290ml-pet-honey-squeeze-bottle-silicone-valve-flip-top-cap"
       ? "Our 290 mL PET honey squeeze bottle has a white flip-top cap with a T3 silicone valve. Ask about induction liners."
       : p.slug === "730ml-pet-honey-squeeze-bottle-flip-top-cap"
-      ? "Wholesale 730 mL clear PET honey squeeze bottle with yellow flip-top cap, 37-400 neck, induction liner, approx. 1 kg honey reference fill and export packing."
+      ? "Our 730 mL PET honey squeeze bottle has a yellow flip-top cap and a 37 mm induction liner. Request a sample to test a fill of about 1 kg."
       : p.slug === "365ml-pet-honey-squeeze-bottle-flip-top-cap"
-      ? "Wholesale 365 mL clear PET honey squeeze bottle with yellow flip-top cap, 37-400 neck, induction liner, approx. 500 g honey reference fill and export packing."
+      ? "Our 365 mL PET honey squeeze bottle has a yellow flip-top cap and a 37 mm induction liner. Request a sample to test a fill of about 500 g."
       : p.slug === "186ml-pet-honey-squeeze-bottle-flip-top-cap"
-      ? "Wholesale 186 mL clear PET honey squeeze bottle with yellow flip-top cap, 37-400 neck, induction liner, approx. 260 g honey reference fill and export packing."
+      ? "Our 186 mL PET honey squeeze bottle has a yellow flip-top cap and a 37 mm induction liner. Request a sample to test a fill of about 260 g."
       : p.slug === "230ml-pet-honey-squeeze-bottle-flip-top-cap"
-      ? "Wholesale 230 mL clear PET honey squeeze bottle with yellow flip-top cap, 37-400 neck, induction liner, approx. 320 g honey reference fill and export packing."
+      ? "Our 230 mL PET honey squeeze bottle has a yellow flip-top cap and a 37 mm induction liner. Request a sample to test a fill of about 320 g."
       : p.slug === "355ml-pet-inverted-honey-bottle-tamper-evident-stand-up-cap"
-      ? "Restricted G-35 355 mL clear PET inverted honey bottle with yellow stand-up tamper-evident cap, approx. 500 g reference fill and export packing data."
+      ? "Our 355 mL PET inverted honey bottle with a yellow tamper-evident stand-up cap requires authorisation. Ask us about access or a similar design."
       : p.slug === "720ml-pet-inverted-honey-bottle-tamper-evident-cap"
-      ? "Restricted G-112 720 mL clear PET inverted honey bottle with orange stand-up tamper-evident cap, approx. 1 kg honey fill and export packing data."
+      ? "Our 720 mL PET inverted honey bottle with a orange tamper-evident cap requires authorisation. Ask us about access or a similar design."
       : p.slug === "oval-inverted-honey-bottle"
       ? "Wholesale G-12 360 mL clear PET oval inverted honey bottle with yellow stand-up cap, approx. 500 g honey fill, custom decoration and export packing."
       : p.slug === "250ml-pet-honey-bear-bottle-flip-top-cap"
-      ? "Wholesale 250 mL clear PET honey bear bottle with a yellow flip-top cap, 37-400 neck, induction liner, custom decoration and export packing."
+      ? "Our 250 mL PET honey bear bottle has a yellow flip-top cap and a 37 mm induction liner. Request a sample to test a fill of about 350 g."
       : p.slug === "180ml-pet-honey-squeeze-bottle-flip-top-cap"
-      ? "Wholesale 180 mL clear PET honey squeeze bottle with a yellow flip-top cap, 37-400 neck, induction liner, custom decoration and export packing."
+      ? "Our 180 mL PET honey squeeze bottle has a yellow flip-top cap and a 37 mm induction liner. Request a sample to test a fill of about 250 g."
       : p.slug === "360ml-pet-inverted-honey-squeeze-bottle-stand-up-cap"
-      ? "Review the restricted G-105 360 mL clear PET inverted honey bottle with yellow stand-up cap, approximate 500 g honey fill and export packing data."
+      ? "Our 360 mL PET inverted honey bottle with a yellow stand-up cap requires authorisation. Ask us about access or a similar design."
       : p.slug === "320ml-pet-inverted-honey-squeeze-bottle-valve-cap"
       ? "Wholesale 320 mL clear PET inverted honey squeeze bottle with a black stand-up silicone valve cap, 28-400 neck, custom decoration and export packing."
       : p.slug === "720ml-ldpe-honey-squeeze-bottle-flip-top-cap"
@@ -2479,7 +2479,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
               ) : (
                 <div className="a71-hero-inquiry">
                   <Link className="button" href={`/contact/?product=${encodeURIComponent(p.title)}`}>{isLdpeHoneySqueezeBottle720 || isPetInvertedHoneyBottle360 ? "Check Availability" : "Request a Quote"}</Link>
-                  <p>{isPetHoneyBearBottle240BlackFlipTop ? "Ask us for a bear bottle sample to check your label and cap fit. Include your order quantity and destination for pricing." : isPeHoneyJug3kg ? "Need a sample for a pouring or filling trial? Tell us how many jugs you need and where to send them. We’ll confirm pricing and sample availability." : isLdpeHoneySqueezeBottle720 || isPetInvertedHoneyBottle360 ? "This private-mould model is not a standard open-sale item. Tell us your application and we can confirm access or suggest a comparable open-sale bottle." : isRoundedSquareGlassHoneyJar100 || isSquareGlassHoneyJar100 || isSquareGlassHoneyJar80 || isHexagonalGlassHoneyJar180 || isHexagonalGlassHoneyJar100 ? "Ask us for a jar and lid sample to test with your honey. Include your target fill weight and order quantity so we can quote the right size." : isHexagonalGlassHoneyJar85 ? "Tell us how many 85 mL jars you need and where to ship them. We’ll quote the jars, lids and protective packing." : isGlassBeehiveJarRange ? "Tell us your target honey weight and quantity. We’ll help you compare jar sizes and quote matching lids." : ["YGS-SPP1229", "YGS-SPP0833", "YGS-SPP0832", "YGS-SPP0010", "GF-030", "GF-025", "G-32"].includes(p.model) ? <>Ask us for a sample of {p.model} to try with your honey. For pricing, tell us your order quantity and delivery destination.</> : <>Include your target fill, quantity, cap colour, decoration and destination so we can confirm the complete {p.model} pack.</>}</p>
+                  <p>{isPetHoneyBearBottle240BlackFlipTop ? "Ask us for a bear bottle sample to check your label and cap fit. Include your order quantity and destination for pricing." : isPeHoneyJug3kg ? "Need a sample for a pouring or filling trial? Tell us how many jugs you need and where to send them. We’ll confirm pricing and sample availability." : isPetInvertedHoneyBottle360 ? "Tell us how much honey you want to pack and whether you need a tamper-evident cap. We’ll help you compare options." : isLdpeHoneySqueezeBottle720 ? "This private-mould model is not a standard open-sale item. Tell us your application and we can confirm access or suggest a comparable open-sale bottle." : isRoundedSquareGlassHoneyJar100 || isSquareGlassHoneyJar100 || isSquareGlassHoneyJar80 || isHexagonalGlassHoneyJar180 || isHexagonalGlassHoneyJar100 ? "Ask us for a jar and lid sample to test with your honey. Include your target fill weight and order quantity so we can quote the right size." : isHexagonalGlassHoneyJar85 ? "Tell us how many 85 mL jars you need and where to ship them. We’ll quote the jars, lids and protective packing." : isGlassBeehiveJarRange ? "Tell us your target honey weight and quantity. We’ll help you compare jar sizes and quote matching lids." : ["YGS-SPP1229", "YGS-SPP0833", "YGS-SPP0832", "YGS-SPP0010", "GF-030", "GF-025", "G-32"].includes(p.model) ? <>Ask us for a sample of {p.model} to try with your honey. For pricing, tell us your order quantity and delivery destination.</> : <>Include your target fill, quantity, cap colour, decoration and destination so we can confirm the complete {p.model} pack.</>}</p>
                 </div>
               )
             ) : (

@@ -6,7 +6,7 @@ const relatedProducts = [
     image: "/assets/honey-gallery/320ml-pet-inverted-honey-squeeze-bottle-valve-cap/full.webp",
     meta: "PET · 320 mL",
     title: "320 mL Inverted Honey Bottle with Valve Cap",
-    text: "An open-sale cap-down alternative with a silicone valve and approximately 450 g reference honey fill.",
+    text: "An standard cap-down alternative with a silicone valve and approximately 450 g reference honey fill.",
   },
   {
     href: "/products/oval-inverted-honey-bottle/",
@@ -33,7 +33,7 @@ const relatedProducts = [
 
 const additionalInformation = [
   ["Part Number", "G-105"],
-  ["Supply Status", "Restricted private mould; not a standard open-sale item"],
+  ["Supply Status", "Private mould – supply authorisation required"],
   ["Water Capacity", "360 mL"],
   ["Brimful Capacity", "367 mL"],
   ["Reference Honey Fill", "Approximately 500 g; confirm with the actual honey and fill level"],
@@ -51,7 +51,7 @@ const additionalInformation = [
   ["Closure Dimensions", "Approximately 76 mm × 34 mm"],
   ["Closure Styles", "Supporting stand-up cap; tamper-evident supporting stand-up cap"],
   ["Standard Closure Colour", "Yellow"],
-  ["Liner", "No separate liner recorded"],
+  ["Liner", "Ask us to confirm the liner for your cap."],
   ["Label Area", "Shaped panel; confirm the artwork template on a current sample"],
   ["Recommended Contents", "Honey and other high-viscosity liquids"],
   ["Recommended Filling Temperature", "Below 60°C / 140°F"],
@@ -63,8 +63,8 @@ const additionalInformation = [
   ["Cap Case Dimensions", "50 × 40 × 28 cm"],
   ["Cap Case Net / Gross Weight", "11 kg / 12.5 kg"],
   ["Reference Container Loading", "20GP: 36,504 sets; 40HQ: 88,344 sets"],
-  ["Minimum Order Quantity", "5,000 matched sets, subject to supply authorization"],
-  ["Sample Lead Time", "Approximately 3 days when an authorized stock sample is available"],
+  ["Minimum Order Quantity", "5,000 matched sets, subject to supply authorisation"],
+  ["Sample Lead Time", "Approximately 3 days when an authorised stock sample is available"],
 ] as const;
 
 const keyBenefits = [
@@ -73,14 +73,14 @@ const keyBenefits = [
   "Cap-down format keeps viscous honey ready at the dispensing outlet",
   "Broad yellow stand-up cap supports an inverted retail presentation",
   "Approximately 500 g reference honey fill for early pack planning",
-  "Matched bottle and closure route for high-viscosity products",
+  "Matching bottle and cap for high-viscosity products",
   "Shaped decoration panel supports distinctive branded presentation",
   "Carton and container-loading references support wholesale export planning",
 ] as const;
 
 const quotationDetails = [
   "Target honey fill weight, viscosity and operating temperature",
-  "Required quantity, programme timing and authorization status",
+  "Required quantity, programme timing and authorisation status",
   "Preferred standard or tamper-evident stand-up closure",
   "Filling, capping, inversion and leak-testing process",
   "Label, printing or shrink-sleeve artwork",
@@ -96,9 +96,9 @@ export default function PetInvertedHoneyBottle360Detail() {
           <article className="a71-product-copy">
             <section>
               <h2 id="g105-specifications-heading">Product Specifications</h2>
-              <p><strong>Supply note:</strong> Model G-105 is a restricted private-mould product and is not offered as a standard open-sale item. Availability, sampling and production require confirmation. If it is unavailable for your programme, ask us to recommend a comparable open-sale inverted bottle.</p>
-              <p>G-105 combines a clear 360 mL PET inverted honey squeeze bottle with a matched yellow PP stand-up closure. Its cap-down format keeps viscous honey near the outlet and gives the filled pack a distinctive retail presentation.</p>
-              <p>The stated 360 mL capacity is measured with water; brimful capacity is approximately 367 mL. A reference honey fill is approximately 500 g, but the final saleable net weight must be confirmed with the customer&apos;s honey density, temperature, headspace and approved fill level.</p>
+              <p>We use a private mould for G-105. We’ll check authorisation and availability before arranging samples or production.</p>
+              <p>The wide yellow stand-up cap supports the bottle upside down, keeping thick honey close to the opening.</p>
+              <p>This bottle holds 360 mL of water at the nominal fill level and about 367 mL to the brim. For honey, start with about 500 g. Check the net weight and headspace at your filling temperature before printing labels.</p>
             </section>
             <section><h3>Key Benefits</h3><ul>{keyBenefits.map((benefit)=><li key={benefit}>{benefit}</li>)}</ul></section>
             <section>
@@ -108,29 +108,29 @@ export default function PetInvertedHoneyBottle360Detail() {
             </section>
             <section>
               <h3>Matched Yellow Stand-Up Closure</h3>
-              <p>The product record lists a yellow PP supporting closure, approximately 76 mm × 34 mm, with standard and tamper-evident routes. The neck is recorded as a 28 mm reference; approve the complete thread geometry, closure application and sealing performance from a current physical sample.</p>
-              <p>Testing should cover cap application, inversion, standing stability, leakage, dispensing, reclosure, drop handling and transport vibration using the actual honey.</p>
+              <p>The yellow PP cap measures about 76 mm wide by 34 mm high. We’ll check the cap threads and seal against the 28 mm neck on an authorised sample. Ask us about standard and tamper-evident options.</p>
+              <p>We’ll confirm the sealing method with you. Test the filled bottle upside down for leaks and stability, then check how easily the cap opens and reseals.</p>
             </section>
             <section>
               <h3>Clear PET and Temperature Limits</h3>
-              <p>The clear PET body weighs approximately 30 g and provides good product visibility. The record recommends a filling temperature below <strong>60°C / 140°F</strong> and lists an approximate maximum bottle-temperature reference of <strong>67°C / 153°F</strong>.</p>
-              <p>This bottle is not intended for hot filling. Avoid prolonged direct-sunlight exposure above approximately 35°C / 95°F because excessive heat may deform the PET body. Validate the complete filled pack under the intended process, storage and distribution conditions.</p>
+              <p>The clear PET body weighs approximately 30 g and provides good product visibility.</p>
+              <p>Do not hot-fill this bottle. Keep machine filling below <strong>60°C / 140°F</strong>. The maximum bottle temperature is approximately 67°C / 153°F. Protect empty bottles from prolonged sunlight and temperatures above 35°C / 95°F.</p>
             </section>
             <section>
               <h3>Labels and Custom Decoration</h3>
-              <p>The body has a shaped label and decoration area. Available customization routes may include pressure-sensitive labels, silk-screen printing, heat-transfer decoration, shrink sleeves and selected bottle or cap colours.</p>
+              <p>Subject to authorisation, we can discuss custom colours, pressure-sensitive labels, screen printing, heat transfers and shrink sleeves for your order.</p>
               <p>Approve final artwork dimensions, label orientation and adhesion on a current sample, including the cap-down display position, before bulk printing.</p>
             </section>
             <section>
               <h3>Carton Packing and Export Planning</h3>
-              <p>Bottles and caps are packed separately: 216 bottles per carton and 550 caps per carton. Reference loading is 36,504 matched sets in a 20GP container or 88,344 sets in a 40HQ container. Final shipment quantities depend on the approved component combination and loading plan.</p>
-              <p>For an availability review or comparable-product recommendation, please include:</p><ul>{quotationDetails.map((detail)=><li key={detail}>{detail}</li>)}</ul>
+              <p>We pack bottles and caps separately, with 216 bottles per carton and 550 caps per carton. We’ll confirm container quantities once we agree on the packing plan.</p>
+              <p>To check availability or find a similar bottle, please send us the following details.</p><ul>{quotationDetails.map((detail)=><li key={detail}>{detail}</li>)}</ul>
             </section>
             <section>
-              <h3>Confirm the Complete Filled Pack</h3>
-              <p>Approve the bottle, closure and decoration as one filled package. Trials should cover fill weight, headspace, squeeze performance, cap-down leakage, standing stability, label adhesion, storage temperature and transportation. Dimensions, capacities and component weights may have normal manufacturing tolerances.</p>
+              <h3>Test Your Sample Before Production</h3>
+              <p>Before production, check the fill weight, dispensing, seal and label adhesion with your own honey. Let us know if you need to adjust the cap or label.</p>
             </section>
-            <div className="a71-detail-cta" id="ordering"><p>Tell us your honey viscosity, target fill, quantity, closure preference, decoration and destination. We will check whether G-105 can be supplied or recommend the closest open-sale alternative.</p><div><a href="#product-inquiry">Check Availability</a><a href="#product-inquiry">Ask for a Comparable Bottle</a><a href="#product-inquiry">Discuss Closure Testing</a><a href="#product-inquiry">Discuss Labels and Packing</a></div></div>
+            <div className="a71-detail-cta" id="ordering"><p>If you don’t have authorisation for G-105, tell us your target fill weight and preferred cap. We’ll suggest a similar bottle you can order.</p><div><a href="#product-inquiry">Check Availability</a><a href="#product-inquiry">Ask for a Comparable Bottle</a><a href="#product-inquiry">Discuss Closure Testing</a><a href="#product-inquiry">Discuss Labels and Packing</a></div></div>
           </article>
           <aside className="a71-additional-information" aria-labelledby="g105-additional-heading"><h2 id="g105-additional-heading">Additional Information</h2><div className="a71-spec-table-wrap"><table><tbody>{additionalInformation.map(([label,value])=><tr key={label}><th scope="row">{label}</th><td>{value}</td></tr>)}</tbody></table></div></aside>
         </div>

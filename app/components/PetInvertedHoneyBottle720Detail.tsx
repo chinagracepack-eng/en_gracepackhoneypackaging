@@ -33,7 +33,7 @@ const relatedProducts = [
 
 const additionalInformation = [
   ["Part Number", "G-112"],
-  ["Supply Status", "Restricted private-mould reference; not offered as a standard open-sale item"],
+  ["Supply Status", "Private mould – permission from the mould owner required"],
   ["Water Capacity", "720 mL"],
   ["Brimful Capacity", "730 mL"],
   ["Reference Honey Fill", "Approximately 1 kg; confirm with the actual honey and fill level"],
@@ -51,7 +51,7 @@ const additionalInformation = [
   ["Assembled Profile", "Approximately 91 mm diameter × 196 mm high"],
   ["Closure Dimensions", "Approximately 93 mm diameter × 37 mm high"],
   ["Closure Style", "Orange stand-up tamper-evident cap for inverted presentation"],
-  ["Liner", "No separate liner recorded; confirm the complete sealing route"],
+  ["Liner", "Ask us to confirm the liner and seal for your cap."],
   ["Maximum Label Area", "Approximately 78 mm wide × 130 mm high; confirm on a current sample"],
   ["Recommended Contents", "Honey and other high-viscosity liquids"],
   ["Recommended Filling Temperature", "Below 60°C / 140°F"],
@@ -71,7 +71,7 @@ const keyBenefits = [
   "Large 720 mL water capacity for approximately 1 kg reference honey fills",
   "Cap-down presentation keeps viscous honey close to the dispensing outlet",
   "Wide orange stand-up closure creates a stable inverted display base",
-  "Tamper-evident closure route supports visible first-opening control",
+  "The cap shows whether the bottle has been opened",
   "Clear PET body presents the honey colour and remaining quantity",
   "37-400 neck and closure must be approved as one matched assembly",
   "Large label panel supports retail branding and product information",
@@ -96,41 +96,41 @@ export default function PetInvertedHoneyBottle720Detail() {
           <article className="a71-product-copy">
             <section>
               <h2 id="g112-specifications-heading">Product Specifications</h2>
-              <p>Model G-112 is a large 720 mL clear PET inverted honey bottle with a wide orange PP stand-up tamper-evident cap. The cap-down format keeps high-viscosity honey close to the dispensing outlet and creates a broad base for inverted retail display.</p>
-              <p><strong>G-112 is recorded as a restricted private-mould item and is not offered as a standard open-sale product.</strong> Availability, mould ownership and programme authorisation must be confirmed before samples, quotation or production. The alternative products below may be more suitable for open-sale enquiries.</p>
-              <p>The stated 720 mL capacity is measured with water; brimful capacity is approximately 730 mL. Approximately 1 kg is a useful reference honey fill, but the final saleable net weight must be confirmed with the customer&apos;s honey density, temperature, headspace and approved fill level.</p>
+              <p>We use a private mould for G-112. We need the mould owner’s permission before we can quote, send samples or start production.</p>
+              <p>The wide orange tamper-evident cap supports the bottle upside down, keeping thick honey close to the opening.</p>
+              <p>This bottle holds 720 mL of water at the nominal fill level and about 730 mL to the brim. For honey, start with about 1 kg. Check the net weight and headspace at your filling temperature before printing labels.</p>
             </section>
             <section><h3>Key Benefits</h3><ul>{keyBenefits.map((benefit)=><li key={benefit}>{benefit}</li>)}</ul></section>
             <section>
               <h3>Large Cap-Down Format</h3>
               <p>The assembled G-112 is approximately 196 mm high with an approximately 91 mm maximum diameter. Its cap-down orientation uses gravity to keep honey near the outlet, supporting convenient dispensing of high-viscosity products.</p>
-              <p>The recorded maximum label area is approximately 78 mm wide × 130 mm high. Confirm the final label outline, orientation and barcode position on an authorised current sample before artwork approval.</p>
+              <p>The maximum label area is approximately 78 mm wide × 130 mm high. Send us your artwork so we can check the label outline and barcode position on a sample.</p>
             </section>
             <section>
               <h3>Wide Stand-Up Tamper-Evident Cap</h3>
-              <p>The orange PP closure measures approximately 93 mm in diameter and 37 mm high, forming a wide base for inverted presentation. The bottle and closure use a 37-400 neck reference, but the full component geometry, tamper-evident function and dispensing route must be confirmed together.</p>
-              <p>No separate liner is recorded in the supplied specification. Establish the approved sealing system, cap application, first-opening evidence, flow, cutoff, reclosure and leakage performance with the complete filled pack.</p>
+              <p>The orange PP closure measures approximately 93 mm in diameter and 37 mm high, forming a wide base for inverted presentation. We’ll check the cap threads and seal against the 37-400 neck on an authorised sample.</p>
+              <p>We’ll confirm the sealing method with you. Test the filled bottle upside down for leaks and stability, then check how easily the cap opens and reseals.</p>
             </section>
             <section>
               <h3>Clear PET and Temperature Limits</h3>
-              <p>The clear PET bottle weighs approximately 47 g and presents the colour and clarity of the honey. Bottle height is approximately 188 mm, with a shoulder height of 172 mm and an assembled height of 196 mm.</p>
-              <p>This bottle is not intended for hot filling. Keep machine filling below <strong>60°C / 140°F</strong>. The recorded maximum bottle-temperature reference is approximately <strong>67°C / 153°F</strong>. Protect empty PET bottles from prolonged direct sunlight and temperatures above approximately 35°C / 95°F.</p>
+              <p>The clear PET bottle weighs approximately 47 g and presents the colour and clarity of the honey.</p>
+              <p>Do not hot-fill this bottle. Keep machine filling below <strong>60°C / 140°F</strong>. The maximum bottle temperature is approximately 67°C / 153°F. Protect empty bottles from prolonged sunlight and temperatures above 35°C / 95°F.</p>
             </section>
             <section>
               <h3>Labels and Custom Decoration</h3>
-              <p>Subject to mould-owner approval, customisation routes may include labels, silk-screen printing, heat-transfer decoration, shrink sleeves and selected bottle or cap colours.</p>
+              <p>Subject to authorisation, we can discuss custom colours, pressure-sensitive labels, screen printing, heat transfers and shrink sleeves for your order.</p>
               <p>Approve artwork dimensions, label position, adhesion and barcode scanning on an authorised current sample before bulk printing.</p>
             </section>
             <section>
               <h3>Carton Packing and Export Planning</h3>
-              <p>Bottles and caps are packed separately: 72 bottles per carton and 500 caps per carton. Reference loading is 18,936 matched sets in a 20GP container or 45,936 sets in a 40HQ container. Final quantities depend on the approved closure, carton arrangement and loading plan.</p>
-              <p>For an availability review, please include:</p><ul>{quotationDetails.map((detail)=><li key={detail}>{detail}</li>)}</ul>
+              <p>We pack bottles and caps separately, with 72 bottles per carton and 500 caps per carton. We’ll confirm container quantities once we agree on the packing plan.</p>
+              <p>To check availability or find a similar bottle, please send us the following details.</p><ul>{quotationDetails.map((detail)=><li key={detail}>{detail}</li>)}</ul>
             </section>
             <section>
-              <h3>Confirm the Complete Filled Pack</h3>
-              <p>When programme authorisation is confirmed, approve the bottle, closure and decoration as one filled package. Trials should cover net weight, headspace, squeeze force, flow, clean cutoff, reclosure, tamper evidence, seal integrity, label adhesion, storage and transport.</p>
+              <h3>Test Your Sample Before Production</h3>
+              <p>Before production, check the fill weight, dispensing, seal and label adhesion with your own honey. Let us know if you need to adjust the cap or label.</p>
             </section>
-            <div className="a71-detail-cta" id="ordering"><p>G-112 is a restricted private-mould reference. Tell us your application and required quantity so we can confirm whether authorised supply is possible or recommend an open-sale alternative.</p><div><a href="#product-inquiry">Check Availability</a><a href="#g112-related-heading">View Alternatives</a><a href="#product-inquiry">Discuss Closure Requirements</a></div></div>
+            <div className="a71-detail-cta" id="ordering"><p>If you don’t have authorisation for G-112, tell us your target fill weight and preferred cap. We’ll suggest a similar bottle you can order.</p><div><a href="#product-inquiry">Check Availability</a><a href="#g112-related-heading">View Alternatives</a><a href="#product-inquiry">Discuss Closure Requirements</a></div></div>
           </article>
           <aside className="a71-additional-information" aria-labelledby="g112-additional-heading"><h2 id="g112-additional-heading">Additional Information</h2><div className="a71-spec-table-wrap"><table><tbody>{additionalInformation.map(([label,value])=><tr key={label}><th scope="row">{label}</th><td>{value}</td></tr>)}</tbody></table></div></aside>
         </div>

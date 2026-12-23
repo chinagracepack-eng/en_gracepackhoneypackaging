@@ -2,162 +2,162 @@
   {
     "id": "selection",
     "title": "Choosing bottles & jars",
-    "intro": "We start by understanding how you will fill, serve and present the honey.",
+    "intro": "Tell us how much honey goes into each container and how your customers like to serve it. We’ll help you choose a size and shape.",
     "items": [
       [
-        "Do you supply honey or empty packaging?",
-        "We supply empty bottles, jars and packaging components in wholesale quantities. The honey and decoration in our photographs show how the packaging can look in use; filling the finished pack remains with your operation."
+        "Do you sell honey or just the packaging?",
+        "We supply empty bottles and jars, along with caps, lids and other packaging components, in wholesale quantities. You fill them with your own honey."
       ],
       [
         "Should I choose a squeeze bottle or a wide-mouth jar?",
-        "We normally start with the way your customer will use the honey. A dispensing bottle suits honey served through a cap, while a wide-mouth jar allows spoon access. We can send samples so you can try the opening, handling and your actual honey before ordering."
+        "A squeeze bottle works well for drizzling honey. A wide-mouth jar makes it easier to scoop thicker honey with a spoon. We can send samples so you can try both with your honey."
       ],
       [
-        "Does a 250 ml bottle hold 250 g of honey?",
-        "No. Milliliters measure volume, while grams measure weight. Our 250 ml bear bottle has an approximate 350 g reference honey fill, but you should confirm the final weight and headspace with your own honey and fill line."
+        "How much honey fits in a 250 mL bottle?",
+        "Our 250 mL bear bottle holds about 350 g of honey. Milliliters measure volume, while grams measure weight. Try a sample on your filling line to check the net weight and the space you need above the honey."
       ],
       [
-        "Are the listed capacities nominal or brimful?",
-        "The volumes shown in our catalog are water capacities. Ask us for the dimensioned drawing if you need to confirm whether a figure is nominal or brimful, then use your honey to approve the working fill level and headspace."
+        "Do your capacity figures refer to the fill line or the rim?",
+        "We measure capacity with water. Ask us for the drawing for your model to see whether the figure is nominal capacity or brimful capacity, measured to the rim. Your working fill level will depend on how much headspace you need."
       ],
       [
-        "Do the listed options differ in shape, size or closure?",
-        "Yes. Options can differ in capacity, body shape or closure even when they belong to the same product family. We recommend comparing each specification and checking an assembled sample before you order."
+        "What varies between models in the same range?",
+        "The capacity, shape and cap can all vary. Send us the models you’re considering and we’ll help you compare their dimensions and try a sample with the matching cap."
       ]
     ]
   },
   {
     "id": "closures",
     "title": "Caps, liners & dispensing",
-    "intro": "We match the container and closure as one working assembly.",
+    "intro": "We’ll help you find a cap that fits your bottle and dispenses your honey the way you want.",
     "items": [
       [
-        "Can I reuse a cap I already buy?",
-        "Possibly. Send us the cap drawing or a physical sample together with the bottle you want to use. We will compare the full neck finish, sealing surface, liner and application method, because the apparent diameter alone cannot confirm a match."
+        "Can I use caps from my current supplier?",
+        "Possibly. Send us a cap sample or drawing and tell us which bottle you want to use. We’ll check the threads, sealing surface, liner and how you apply the cap. Two caps with the same diameter can fit differently."
       ],
       [
-        "Does every inverted bottle have a silicone valve?",
-        "No. A silicone valve is available only with certain closures. We will identify what is included in the proposed cap, and you should test the complete bottle-and-valve assembly with your honey."
+        "Does every inverted bottle come with a silicone valve?",
+        "No. Some caps have an open outlet. We’ll tell you which caps have a silicone valve so you can try the bottle and cap together with your honey."
       ],
       [
         "Can I order bottles and caps separately?",
-        "Yes. Tell us how many bottles and caps you need and whether they should be packed separately or assembled. We will list the packing arrangement and any liner or seal in the quotation."
+        "Yes. Tell us how many of each you need and whether you want us to fit the caps or pack them separately. We’ll include the packing details and any liners or seals in your quote."
       ],
       [
-        "Are induction seals or tamper bands included?",
-        "Only when they are specified in the agreed assembly. Tell us which seal, liner or tamper-evident feature you need, and we will check it with the selected container; your filling team should also confirm it works with the equipment."
+        "Do you include induction seals or tamper-evident bands?",
+        "We include them when they’re listed in your quote. Tell us which type you need and we’ll check that it fits your bottle or jar. We recommend trying it on your sealing equipment before production."
       ],
       [
-        "How should I assess dispensing and leakage?",
-        "We recommend testing the assembled bottle and closure with your honey under the intended filling, serving and transport conditions. Before production, we can agree with you how flow, reclosure and leakage will be checked for the order."
+        "How can I test a sample for flow and leaks?",
+        "Fill it with your honey at your usual filling temperature. At serving temperature, check how easily the honey flows and whether it drips when you stop squeezing. Close the cap again and check for leaks during storage and transport."
       ]
     ]
   },
   {
     "id": "orders",
-    "title": "MOQ, samples & timing",
-    "intro": "We confirm order terms after we know the model and customization you need.",
+    "title": "Minimum orders, samples & lead times",
+    "intro": "Send us a model number and your estimated quantity. We’ll confirm availability, sample costs and production time.",
     "items": [
       [
-        "What is the minimum order quantity?",
-        "MOQ depends on the container size, closure and decoration. You can find reference figures in our product specifications, and our team will confirm the current MOQ and availability for the exact pack you choose."
+        "What’s your minimum order quantity (MOQ)?",
+        "The minimum depends on the container size, cap and decoration. Our product pages give you a starting point. We’ll confirm the MOQ for your combination when we quote."
       ],
       [
-        "Can I request samples before a production order?",
-        "Yes. Send us the model references and tell us how you plan to use the pack. Before dispatch, we will confirm sample availability, any sample or customization charge and the courier arrangement."
+        "Can I get samples before placing a bulk order?",
+        "Yes. Tell us which bottles, jars or caps you’d like to try. We’ll confirm availability, any sample or customization fees and the shipping arrangements before we send them."
       ],
       [
-        "Can I use my own courier account?",
-        "Yes. You can arrange collection with your own courier account. Once the sample parcel is ready, our team will give you the pickup details."
+        "Can I use my own courier account for samples?",
+        "Yes. We’ll send you the pickup details when your samples are ready so you can book collection with your courier."
       ],
       [
         "How long does production take?",
-        "We use 15–20 days as a general planning reference. The final lead time depends on the product, quantity, decoration, sample approval and our production schedule, so we confirm it in your quotation."
+        "Allow about 15–20 days for planning. We’ll confirm the lead time in your quote based on the model, quantity, decoration, sample approval and our production schedule."
       ],
       [
         "Can I place a small trial order?",
-        "Sometimes. Tell us the exact model and quantity so we can check stock, packing limits and any small-order charge. A trial quantity available for one product may not be available for another."
+        "We may be able to supply a smaller quantity depending on stock and how we pack the model. Tell us how many you need and we’ll check availability and any extra charges."
       ]
     ]
   },
   {
     "id": "custom",
-    "title": "Labels, colors & custom development",
-    "intro": "We develop the branding and custom details around the actual container and closure.",
+    "title": "Labels, colors & custom designs",
+    "intro": "Share your artwork, a sketch or a sample. We’ll show you what we can customize on an existing container and when you might need a new mold.",
     "items": [
       [
-        "Can the label and cap color be customized?",
-        "Often, yes. Send us the selected pack, artwork, color references and quantity. We will explain which label, printing and cap-color options are available, together with the MOQ and any additional charge."
+        "Can I customize the label and cap color?",
+        "For many models, yes. Send us your artwork, color reference and order quantity. We’ll confirm the label, printing and cap color options for your model, along with minimum quantities and extra costs."
       ],
       [
-        "Can one label fit several sizes?",
-        "The visual design can stay consistent, but each bottle or jar needs its own label dimensions. Molded bear details, ribs, shoulders and corners change the usable area, so we check the artwork on every selected size."
+        "Can I use the same label on different sizes?",
+        "You can often keep the same design, but the label dimensions may need to change. We check each size because ribs, curved shoulders and molded details such as a bear’s paws can reduce the space for your label."
       ],
       [
-        "Can you develop a new honey bottle shape?",
-        "Yes. We can start from your brief, sketch or reference sample and work through the drawing, prototype, tooling quotation and sample approval with you. We set out design rights and tooling terms separately."
+        "Can you make a new plastic honey bottle shape?",
+        "Yes. We can start with your sketch or a sample bottle. We’ll work with you on the drawing and prototype, quote the mold and prepare samples for approval. We agree on design rights and tooling terms separately."
       ],
       [
-        "How long does a custom project take?",
-        "We use 4–6 weeks as a general planning reference for development. New tooling, sample revisions, decoration and production quantity can change the timing, so we prepare a project schedule covering development, approval and production."
+        "How long does custom bottle development take?",
+        "Allow roughly 4–6 weeks for development. New molds and sample revisions can affect that estimate. We’ll outline the timing for design, approval and production based on your decoration and order quantity."
       ],
       [
-        "Can you supply mini jars for hospitality portions?",
-        "Yes. We can coordinate suitable jars, lids and outer packing through our supply partners. We will prepare the assembled jar, label size, insert and protective packing as one set for approval; decorations shown in photographs are not automatically included."
+        "Can you supply single-serving honey jars for hotels?",
+        "Yes. We work with our partners to supply mini jars and matching lids. We’ll confirm the label size, inserts and protective packing with you. If you like a decoration shown in a photo, ask us to include it in the quote."
       ]
     ]
   },
   {
     "id": "quality",
-    "title": "Materials, filling & documentation",
-    "intro": "We help you find the available reports and filling information for the pack you select.",
+    "title": "Materials, filling & test reports",
+    "intro": "Tell us which container you’re considering, how you fill it and where you sell your honey. We’ll help you find the relevant specifications and reports.",
     "items": [
       [
-        "Do you manufacture glass as well as plastic?",
-        "We manufacture plastic bottles and caps, and we supply selected glass jars through our packaging partners. Tell us the target honey weight, jar model, lid finish, quantity and destination, and we will confirm the jar, matching lid, carton quantity and protective export packing."
+        "Do you make both plastic bottles and glass jars?",
+        "We manufacture plastic bottles and caps. We source selected glass jars through our packaging partners and can supply matching lids and protective export cartons."
       ],
       [
-        "Can I hot-fill honey into these PET bottles?",
-        "That depends on the exact bottle, closure and filling process. Share your filling temperature, holding time and cooling method with us so we can provide the available specifications; the complete assembly should then be tested in your process."
+        "Can I hot-fill honey into your PET bottles?",
+        "It depends on the bottle, cap and filling process. Send us your filling temperature, holding time and cooling method. We’ll share the available specifications so you can check suitability and test the bottle and cap on your line before production."
       ],
       [
-        "Which documents can I review?",
-        "Our Quality page contains the certificates and sample reports currently available for download. Tell us the proposed material, bottle or jar, closure and destination, and we will help identify the relevant documents. A report for one tested sample does not certify every model."
+        "Which certificates and test reports can I download?",
+        "You’ll find our ISO 22000 certificate and available sample reports on our Quality page. Send us the container model, cap, material and destination market and we’ll help you identify which documents apply."
       ],
       [
-        "Do the PET and PP PPWR reports cover the whole package?",
-        "No. The reports cover the named PET and PP samples and the specified heavy-metal and total-fluorine tests. They do not certify every model or every PPWR requirement, so we match the report scope to the pack you are considering."
+        "What do your PPWR test reports cover?",
+        "We had a PET bottle sample and a PP cap sample tested for four heavy metals and total fluorine. The results apply to those samples and tests only. They don’t establish compliance with every requirement of the EU Packaging and Packaging Waste Regulation (PPWR)."
       ],
       [
-        "Can a recycled-material option be quoted?",
-        "Tell us the recycled-content target, appearance and destination, and we will check what can be offered and which food-contact documents are available for that material. Our standard PET listings do not state a recycled percentage."
+        "Can you quote packaging with recycled content?",
+        "Tell us the recycled content percentage you want, the appearance you prefer and where you’ll sell your honey. We’ll check material availability and food contact documentation. Our standard PET listings don’t specify a recycled content percentage."
       ]
     ]
   },
   {
     "id": "shipping",
-    "title": "Packing, shipping & quotation",
-    "intro": "We quote the components, protective packing and delivery around your complete order.",
+    "title": "Packing, shipping & quotes",
+    "intro": "Let us know where to ship your order and how you want it packed. We’ll include the packing and delivery details in your quote.",
     "items": [
       [
-        "What does the carton quantity include?",
-        "It depends on whether the order is packed as bottle bodies, separate caps or assembled units. Catalog quantities and weights are references; decoration, bags, dividers and separately packed closures can change the final packing list. We show the agreed arrangement in your quotation."
+        "How many bottles or jars come in a carton?",
+        "The count depends on the model, protective packing and whether we fit the caps or pack them separately. We’ll confirm the number of units per carton in your quote, including separate counts for loose caps."
       ],
       [
-        "Can you arrange pallets or glass protection?",
-        "Yes. We can quote pallets and additional transit protection. For glass jars, we match the dividers and protective materials to the selected model; extra protection can increase shipment volume and freight cost."
+        "Can you supply pallets and protect glass jars during shipping?",
+        "Yes. We can quote pallets, dividers and protective inserts sized for your jars. We’ll let you know how extra protection affects shipment volume and freight costs."
       ],
       [
-        "Can goods go to another supplier for consolidation?",
-        "Yes. Send us the consolidation address, receiving contact, required arrival date and carton-marking instructions. We will include the available delivery arrangement and related cost in the quotation."
+        "Can you ship to another supplier so I can combine orders?",
+        "Yes. Send us the delivery address, receiving contact, required arrival date and carton markings. We’ll include delivery options and costs in your quote."
       ],
       [
-        "What should a complete quotation include?",
-        "Our quotation should clearly list the bottle or jar, cap, liner or seal, decoration, any tooling, packing and transport. It should also state the currency, quantity, delivery terms, payment schedule and validity so you can compare the options on the same basis."
+        "What’s included in your quote?",
+        "We list the bottles or jars, caps or lids, any liners or seals, decoration, tooling, packing and freight that apply to your order. We also specify the quantity, currency, delivery terms, payment schedule and how long the quote is valid."
       ],
       [
-        "Are your case studies all completed orders?",
-        "No. We say what stage each case reached. The bottle-and-cap sourcing enquiry remained at quotation stage, while the bear-bottle and mini-jar cases describe the product and export-packing decisions we completed with those customers."
+        "Do all your case studies describe completed orders?",
+        "No. We quoted a PET bottle to fit a customer’s existing cap, but that project stopped at the quote stage. Our other cases show how we selected two honey bear bottle sizes and planned protective export packing for mini glass jars."
       ]
     ]
   }

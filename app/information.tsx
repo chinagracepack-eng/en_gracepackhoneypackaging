@@ -8,7 +8,7 @@ export const information:Record<string,{title:string;description:string;image?:s
 'quality':{title:'Our Honey Packaging Certificates & Test Reports',description:'Download our manufacturing certificate and available material reports, and ask our team which documents relate to your selected container and closure.'},
 'custom-honey-packaging':{title:'Custom Honey Packaging for Brands & Packers',description:'Customize honey bottles and jars with your labels, caps and lids. We also design custom PET bottles. Request samples and a wholesale quote from Gracepack.',image:'/assets/honey/custom-honey-squeeze-bottle-design-sketch.webp'},
 'contact':{title:'Talk to Our Honey Packaging Team',description:'Tell us the model or packaging idea, target honey weight, order quantity and destination. We will help you prepare the right product and quotation details.'},
-'faq':{title:'Honey Packaging Questions, Answered by Our Team',description:'Straightforward answers from Gracepack about containers, closures, samples, customization, order quantities, documents and delivery.'},
+'faq':{title:'Honey Packaging FAQs',description:'Find answers about honey bottle and jar sizes, cap fit, minimum orders, samples and custom labels. Learn how we pack and ship wholesale orders.',image:'/assets/honey/empty-honey-bottles-glass-jar-caps.webp'},
 'privacy-policy':{title:'Privacy policy',description:'How this website and the Gracepack team handle information when you browse or make a packaging inquiry.'},
 'cookie-policy':{title:'Cookies & Website Storage',description:'How this website uses cookies, embedded services and local browser storage.'}
 };
